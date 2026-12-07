@@ -1,0 +1,19 @@
+The code in this package is MIT licensed (see LICENSE). The dataset bundled in
+world_geo/data/world.json is built from two sources under their own licences:
+
+- Country names and codes (ISO 3166-1) and subdivisions (ISO 3166-2):
+  Debian iso-codes 4.20.1, https://salsa.debian.org/iso-codes-team/iso-codes
+  Licensed under the GNU Lesser General Public License, version 2.1 or later.
+  The full text is in LICENSES/LGPL-2.1-or-later.txt.
+
+- Capital, continent, top-level domain, currency, dialling code, postal-code
+  format and pattern, languages, population, area and neighbours:
+  GeoNames, https://www.geonames.org/ (countryInfo.txt, downloaded 2026-12-07).
+  Licensed under Creative Commons Attribution 4.0,
+  https://creativecommons.org/licenses/by/4.0/
+
+tools/build_data.py combined the two. Changes made: the common name is used as
+the display name where iso-codes gives one (the ISO name is kept in iso_name);
+alternative names in square brackets were dropped from subdivision names
+(e.g. "Wales [Cymru GB-CYM]" became "Wales"); dialling codes were given a
+leading "+"; and neighbours that are not ISO 3166-1 countries were left out.

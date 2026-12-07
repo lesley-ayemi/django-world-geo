@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-world-geo"
+version = "0.1.0"
+description = "Every country and ISO 3166-2 state/province for Django, as real models with dial codes, currencies and chained dropdowns."
+readme = "README.md"
+license = "MIT AND LGPL-2.1-or-later AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+authors = [{ name = "Lesley Ayemi", email = "leeayemi@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = ["Django>=4.2"]
+keywords = ["django", "countries", "iso-3166", "subdivisions", "states", "provinces", "address", "dropdown"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Web Environment",
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.2",
+  "Framework :: Django :: 6.0",
+  "Framework :: Django :: 6.1",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.urls]
+Homepage = "https://github.com/lesley-ayemi/django-world-geo"
+Changelog = "https://github.com/lesley-ayemi/django-world-geo/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-django>=4.8"]
+
+[tool.setuptools.packages.find]
+include = ["world_geo*"]
+
+[tool.setuptools.package-data]
+world_geo = ["data/*.json", "static/world_geo/*.js"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "tests.settings"
+pythonpath = ["."]

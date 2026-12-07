@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to django-world-geo are listed here.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0]
+
+First release.
+
+### Added
+
+- `Country` model for all 249 ISO 3166-1 countries, keyed by alpha-2 code, with alpha-3 and numeric codes, common and official names, flag emoji, capital, continent, TLD, currency, dialling code, languages, postal-code format and pattern, population, area and neighbours.
+- `Subdivision` model for all 5,046 ISO 3166-2 subdivisions, with type and parent for two-level countries.
+- Data loads during `migrate`. `load_world_geo` refreshes it, and entries ISO withdraws are marked `retired` instead of deleted.
+- `CountryField` and `CountriesField` shortcuts, and an abstract `Address` model with country and state.
+- `ChainedLocationMixin` and `LocationForm`: country → state dropdowns without jQuery, with server-side validation.
+- `WORLD_GEO_ONLY` and `WORLD_GEO_FIRST` settings.
+- JSON endpoints: `countries/`, `countries/<code>/` and `states/?country=<code>`.
+- Admin pages for both models.
+- A guide to moving from django-countries.
+- Support for Django 4.2, 5.2, 6.0 and 6.1 on Python 3.10 to 3.14.
+
+[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/lesley-ayemi/django-world-geo/releases/tag/v0.1.0

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>django-world-geo example</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 32rem; margin: 3rem auto; padding: 0 1rem; }
+    label { display: block; margin-top: 1rem; font-weight: 600; }
+    input, select { width: 100%; padding: .4rem; font: inherit; }
+    button { margin-top: 1.5rem; padding: .5rem 1.2rem; font: inherit; }
+    .ok { background: #e7f6ec; padding: .6rem .8rem; border-radius: 6px; }
+    .errorlist { color: #b00020; margin: .2rem 0; padding: 0; list-style: none; }
+  </style>
+  {{ form.media }}
+</head>
+<body>
+  <h1>New customer</h1>
+  {% for m in messages %}<p class="ok">{{ m }}</p>{% endfor %}
+  <form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+      <label for="{{ field.auto_id }}">{{ field.label }}</label>
+      {{ field.errors }}{{ field }}
+    {% endfor %}
+    <button type="submit">Save</button>
+  </form>
+</body>
+</html>

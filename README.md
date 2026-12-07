@@ -1,0 +1,198 @@
+# django-world-geo
+
+Every country and **ISO 3166-2 state, province and region** for Django, as real database models with dial codes, currencies and chained dropdowns that need no jQuery.
+
+The sister package to [django-naija-geo](https://github.com/lesley-ayemi/django-naija-geo), which goes down to LGAs and wards for Nigeria.
+
+## Why not django-countries?
+
+[django-countries](https://github.com/SmileyChris/django-countries) is excellent at one thing: storing a two-letter code in a `CharField`. Address forms usually need more:
+
+| | django-countries | django-world-geo |
+|---|---|---|
+| States / provinces | None: bring another package | 5,046 ISO 3166-2 subdivisions, chained to the country |
+| Several countries per row | `multiple=True` stores `"NG,GH,KE"` in one text column | A real many-to-many: filter, join and index it |
+| Country details | Names, codes, flag | Plus capital, continent, currency, dial code, TLD, languages, postal-code regex, population, area, neighbours |
+| Database integrity | Any two letters are accepted | Foreign keys: the database rejects unknown codes |
+| JSON for frontends | DRF field only | `/countries/`, `/countries/NG/`, `/states/?country=NG` |
+| Codes ISO withdraws | Vanish from the list | Kept and marked `retired`, so your records never break |
+
+The country primary key is still the two-letter code, so a foreign key column holds `"NG"`, exactly what django-countries stores. That makes [switching over](#moving-from-django-countries) a schema change, not a data rewrite.
+
+What django-countries does better: it translates country names into many languages. Names here are English only for now.
+
+## Install
+
+```bash
+pip install django-world-geo
+```
+
+```python
+# settings.py
+INSTALLED_APPS = [..., "world_geo"]
+
+# urls.py
+path("world-geo/", include("world_geo.urls")),
+```
+
+```bash
+python manage.py migrate        # creates the tables and loads all the data (about a second)
+```
+
+After upgrading the package, run `migrate` again, or run `python manage.py load_world_geo` to refresh the data. Both are safe to re-run.
+
+## Use it in a model
+
+```python
+from world_geo.fields import CountriesField, CountryField
+from world_geo.models import Address
+
+class Customer(Address):            # adds country and state foreign keys
+    street = models.CharField(max_length=200)
+
+class Supplier(models.Model):
+    country = CountryField()        # a ForeignKey to Country, on_delete=PROTECT
+    ships_to = CountriesField()     # a ManyToManyField to Country
+```
+
+```python
+Supplier.objects.filter(ships_to="GH")
+Supplier.objects.filter(ships_to__continent="AF").distinct()
+supplier.country.phone_code         # "+234"
+supplier.country.currency_code      # "NGN"
+```
+
+`CountryField` and `CountriesField` only set defaults (`related_name="+"`, `PROTECT`). Any `ForeignKey` or `ManyToManyField` argument still works, and so does a plain `ForeignKey("world_geo.Country", ...)`.
+
+## Chained form
+
+```python
+from world_geo.forms import ChainedLocationMixin
+
+class CustomerForm(ChainedLocationMixin, forms.ModelForm):
+    class Meta:
+        model = Customer
+        fields = ["street", "country", "state"]
+```
+
+```html
+{{ form.media }}   {# loads world_geo/chained.js #}
+{{ form }}
+```
+
+What the mixin does:
+
+- Choosing a country reloads the state list.
+- On the server it narrows the state queryset to the chosen country, so a tampered POST (Texas under Nigeria, say) fails validation.
+- When editing an existing record, the state list is pre-filtered from the instance.
+- Different field names: `world_geo_fields = {"country": "ship_country", "state": "ship_state"}`.
+- The same form works in the Django admin, including inlines, and after HTMX swaps.
+- There's a ready-made `world_geo.forms.LocationForm` for non-model forms.
+
+### Which subdivisions appear
+
+Some countries have two levels: French regions contain departments, and England contains counties. The dropdown shows the **top level** by default: US states, Nigerian states, German Länder, Italian regions, the four UK nations. For both levels, set `world_geo_all_levels = True` on the form. Each `Subdivision` has a `parent` and a `type` ("State", "Province", "Metropolitan department" and so on).
+
+About 49 countries, mostly small territories such as Aruba, have no subdivisions, so `Address.state` is optional.
+
+### Limit or reorder the countries
+
+```python
+# settings.py
+WORLD_GEO_ONLY = ["NG", "GH", "KE", "ZA"]   # offer only these (forms and endpoints)
+WORLD_GEO_FIRST = ["NG", "GH"]              # list these first, then the rest A–Z
+```
+
+## JSON endpoints
+
+| URL | Returns |
+|---|---|
+| `/world-geo/countries/` | `{"results": [{"id": "NG", "name": "Nigeria", "flag": "🇳🇬"}, ...]}` |
+| `/world-geo/countries/?continent=AF` | Countries in one continent (`AF AN AS EU NA OC SA`) |
+| `/world-geo/countries/NG/` | Every detail: capital, currency, dial code, languages, neighbours and so on |
+| `/world-geo/states/?country=NG` | `{"results": [{"id": 3, "name": "Lagos", "code": "NG-LA", "type": "State"}, ...]}` |
+| `/world-geo/states/?country=FR&all=1` | Every level, not just the top |
+
+## Model fields
+
+- `Country`: `code` (primary key, `"NG"`), `alpha3`, `numeric`, `name` (common name, e.g. "Taiwan"), `iso_name`, `official_name`, `slug`, `flag`, `capital`, `continent`, `tld`, `currency_code`, `currency_name`, `phone_code`, `languages`, `postal_code_format`, `postal_code_regex`, `population`, `area_km2`, `neighbours`, `retired`
+  - helpers: `language_list`, `phone_codes`, `postal_code_is_valid("100001")`
+- `Subdivision`: `country`, `code` (`"NG-LA"`), `name`, `type`, `parent`, `retired`
+- Both have `.objects.current()`, which leaves out retired rows.
+
+## Moving from django-countries
+
+Because both packages store the same two-letter codes, existing data carries over. Keep `django-countries` installed until the migration has run everywhere, since your earlier migrations import it.
+
+1. Add `world_geo` to `INSTALLED_APPS` and run `migrate`.
+2. Change the model. Keep the column name with `db_column`:
+
+   ```python
+   from world_geo.fields import CountriesField, CountryField
+
+   country = CountryField(null=True, blank=True, db_column="country")
+   markets = CountriesField()     # was CountryField(multiple=True)
+   ```
+
+3. Write the migration by hand rather than with `makemigrations`. django-countries stores a blank value as `""`, which a foreign key can't hold, so it becomes `NULL` first:
+
+   ```python
+   from django.db import migrations, models
+   import world_geo.fields
+
+
+   def blanks_to_null(apps, schema_editor):
+       apps.get_model("shop", "Shop").objects.filter(country="").update(country=None)
+
+
+   def copy_markets(apps, schema_editor):
+       Shop = apps.get_model("shop", "Shop")
+       for shop in Shop.objects.exclude(old_markets=""):
+           shop.markets.set([c.code for c in shop.old_markets])
+
+
+   class Migration(migrations.Migration):
+       dependencies = [("shop", "0007_previous"), ("world_geo", "0002_load_data")]
+
+       operations = [
+           # A single country: allow NULL, blank -> NULL, then make it a foreign key.
+           migrations.AlterField("shop", "country", models.CharField(max_length=2, null=True, blank=True)),
+           migrations.RunPython(blanks_to_null, migrations.RunPython.noop),
+           migrations.AlterField("shop", "country", world_geo.fields.CountryField(
+               null=True, blank=True, db_column="country",
+               on_delete=models.PROTECT, related_name="+", to="world_geo.country")),
+           # multiple=True: add the join table, copy "GH,KE" into it, drop the text column.
+           migrations.RenameField("shop", "markets", "old_markets"),
+           migrations.AddField("shop", "markets", world_geo.fields.CountriesField(
+               blank=True, related_name="+", to="world_geo.country")),
+           migrations.RunPython(copy_markets, migrations.RunPython.noop),
+           migrations.RemoveField("shop", "old_markets"),
+       ]
+   ```
+
+   Run `makemigrations --check` afterwards: it should report no changes.
+
+4. Swap `country.name` and `country.code` lookups as needed. Both still exist; `country.flag` is now the emoji, not an image URL.
+
+If a row holds a code that isn't in ISO 3166-1 (for example a custom `XK` for Kosovo), add that country to `Country` before migrating, or the foreign key will refuse it.
+
+## Development
+
+```bash
+pip install -e ".[test]" && pytest
+```
+
+The tests check the counts against ISO 3166, metadata for sample countries, that the import is idempotent and retires rather than deletes, the fields, the endpoints, the settings, form validation and the admin.
+
+To rebuild the dataset from source, follow the steps at the top of `tools/build_data.py`.
+
+## Roadmap
+
+- Translated country and subdivision names (iso-codes ships them)
+- Cities, as an optional download from GeoNames
+- A Django REST Framework serializer field
+- Plugging django-naija-geo's LGAs and wards in under Nigeria's states
+
+## Licence
+
+The code is MIT. The bundled data is LGPL-2.1-or-later (ISO 3166 lists from Debian iso-codes) and CC-BY 4.0 (country details from GeoNames). See `NOTICE`.
