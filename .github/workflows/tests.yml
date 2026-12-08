@@ -88,9 +88,12 @@ jobs:
           python-version: ${{ matrix.python }}
           cache: pip
 
+      # The runner image already ships these. --no-upgrade keeps apt from upgrading them,
+      # which also upgrades the runner's own MySQL server, whose setup then fails because
+      # the service container holds port 3306.
       - name: Install MySQL client headers
         if: matrix.db == 'MySQL'
-        run: sudo apt-get update && sudo apt-get install -y libmysqlclient-dev pkg-config
+        run: sudo apt-get install -y --no-upgrade libmysqlclient-dev pkg-config
 
       - name: Install
         run: pip install -e ".[test]" "Django~=${{ matrix.django }}.0" "${{ matrix.driver }}"
