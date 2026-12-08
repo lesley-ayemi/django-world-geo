@@ -1,0 +1,1308 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Afganistan"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Aljeria"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Amerikar Samoa"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antartika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua eta Barbuda"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Bahamak"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Bielorrusia"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgika"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius eta Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia eta Herzegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Bouvet uhartea"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Indiar Ozeanoko Lurralde Britainiarra"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kanbodia"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kaiman uharteak"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Afrika Erdiko Errepublika"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Txad"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Txile"
+
+msgctxt "country"
+msgid "China"
+msgstr "Txina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Christmas uhartea"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Cocos (Keeling) uharteak"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolonbia"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komoreak"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Kongo"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Kongoko Herri Errepublika Demokratikoa"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Cook uharteak"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroazia"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Zipre"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Txekia"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Boli Kosta"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danimarka"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Djibuti"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominika"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Dominikar Errepublika"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekuador"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Egipto"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ekuatore Ginea"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Falkland uharteak (Malvina uharteak)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Faroe uharteak"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Finlandia"
+
+msgctxt "country"
+msgid "France"
+msgstr "Frantzia"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Guyana Frantsesa"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Frantziar Polinesia"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Hegoaldeko Lurralde Frantsesak"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Alemania"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Grezia"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Groenlandia"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Guadalupe"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Ginea"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Ginea Bissau"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard eta McDonald uharteak"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Egoitza Santua (Vatikano Hiria)"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hungaria"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Islandia"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Irlanda"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Man uhartea"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italia"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Japonia"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Jordania"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizistan"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Letonia"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Libano"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Libia"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lituania"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Luxenburgo"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Macau"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Malasia"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldivak"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Marshall uharteak"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Martinika"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Maurizio"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Mexiko"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mikronesia, Estatu Federatuak"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Moldavia"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monako"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Maroko"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozanbike"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Herbehereak"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Kaledonia Berria"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Zeelanda Berria"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaragua"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Norfolk uhartea"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Ipar Korea"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Ipar Mazedonia"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Iparraldeko Mariana Uharteak"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norvegia"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestinako Estatua"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Ginea Berria"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Paraguai"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipinak"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polonia"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Errumania"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Errusiar Federakundea"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "Ruanda"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Santa Helena, Ascension eta Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts eta Nevis"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "Santa Luzia"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (Frantziar zatia)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre eta Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent eta Grenadinak"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome eta Principe"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Seychelleak"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Sierra Leona"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapur"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Saint Martin (Holandar zatia)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Eslovakia"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Eslovenia"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Salomon uharteak"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Hegoafrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Hegoaldeko Georgia eta Hegoaldeko Sandwich uharteak"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Hego Korea"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Hegoaldeko Sudan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Espainia"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard eta Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Suedia"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Suitza"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Tailandia"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Ekialdeko Timor"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad eta Tobago"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Turk eta Caicos uharteak"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukrania"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Arabiar Emirerri Batuak"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Erresuma Batua"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Estatu Batuak"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Ameriketako Estatu Batuetako itsasoz haraindiko uharteak"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Uruguai"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Birjina uharteak, Britainiarrak"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Birjina uharteak, A.E.B."
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis eta Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Mendebaldeko Sahara"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Åland uharteak"
+
+msgctxt "subdivision"
+msgid "Aargau"
+msgstr "Argovia"
+
+msgctxt "subdivision"
+msgid "Abşeron"
+msgstr "Absheron"
+
+msgctxt "subdivision"
+msgid "Al Fujayrah"
+msgstr "Fujaira"
+
+msgctxt "subdivision"
+msgid "Al Karak"
+msgstr "Karak"
+
+msgctxt "subdivision"
+msgid "Al Mafraq"
+msgstr "Mafraq"
+
+msgctxt "subdivision"
+msgid "Al Muḩarraq"
+msgstr "Al-Muharraq"
+
+msgctxt "subdivision"
+msgid "Al Wusţá"
+msgstr "Al Wusta"
+
+msgctxt "subdivision"
+msgid "Al ‘Aqabah"
+msgstr "Aqaba"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Amerikar Samoa"
+
+msgctxt "subdivision"
+msgid "Ash Shāriqah"
+msgstr "Xarja"
+
+msgctxt "subdivision"
+msgid "Atlántico"
+msgstr "Atlantiko"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "Australiako Hiriburuaren Lurraldea"
+
+msgctxt "subdivision"
+msgid "Ağcabədi"
+msgstr "Aghjabadi"
+
+msgctxt "subdivision"
+msgid "Ağdam"
+msgstr "Agdam"
+
+msgctxt "subdivision"
+msgid "Ağdaş"
+msgstr "Agdash"
+
+msgctxt "subdivision"
+msgid "Ağstafa"
+msgstr "Agstafa"
+
+msgctxt "subdivision"
+msgid "Ağsu"
+msgstr "Agsu"
+
+msgctxt "subdivision"
+msgid "Aţ Ţafīlah"
+msgstr "Tafilah"
+
+msgctxt "subdivision"
+msgid "Babək"
+msgstr "Babek"
+
+msgctxt "subdivision"
+msgid "Badakhshān"
+msgstr "Badakhxan"
+
+msgctxt "subdivision"
+msgid "Baghlān"
+msgstr "Baghlan"
+
+msgctxt "subdivision"
+msgid "Bakı"
+msgstr "Bakú"
+
+msgctxt "subdivision"
+msgid "Basel-Landschaft"
+msgstr "Basilea Herrialdea"
+
+msgctxt "subdivision"
+msgid "Basel-Stadt"
+msgstr "Basilea Hiria"
+
+msgctxt "subdivision"
+msgid "Beyləqan"
+msgstr "Beylagan"
+
+msgctxt "subdivision"
+msgid "Biləsuvar"
+msgstr "Bilasuvar"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "Columbia Britainiarra"
+
+msgctxt "subdivision"
+msgid "Brunei-Muara"
+msgstr "Brunei eta Muara"
+
+msgctxt "subdivision"
+msgid "Bādghīs"
+msgstr "Badghis"
+
+msgctxt "subdivision"
+msgid "Bāmyān"
+msgstr "Bamijan"
+
+msgctxt "subdivision"
+msgid "Bərdə"
+msgstr "Barda"
+
+msgctxt "subdivision"
+msgid "Central"
+msgstr "Erdialdea"
+
+msgctxt "subdivision"
+msgid "Chhukha"
+msgstr "Txukha"
+
+msgctxt "subdivision"
+msgid "City of Freeport"
+msgstr "Freeport hiria"
+
+msgctxt "subdivision"
+msgid "Ciudad Autónoma de Buenos Aires"
+msgstr "Buenos Airesko Hiri Autonomoa"
+
+msgctxt "subdivision"
+msgid "Culfa"
+msgstr "Julfa"
+
+msgctxt "subdivision"
+msgid "Cəbrayıl"
+msgstr "Jabrayil"
+
+msgctxt "subdivision"
+msgid "Daşkəsən"
+msgstr "Dashkasan"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Columbiako Barrutia"
+
+msgctxt "subdivision"
+msgid "Distrito Federal"
+msgstr "Barruti Federala"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "Djituti"
+
+msgctxt "subdivision"
+msgid "Dobrich"
+msgstr "Dobritx"
+
+msgctxt "subdivision"
+msgid "Dubayy"
+msgstr "Dubai"
+
+msgctxt "subdivision"
+msgid "Dāykundī"
+msgstr "Daikondi"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Ekialdea"
+
+msgctxt "subdivision"
+msgid "El Beni"
+msgstr "Beni"
+
+msgctxt "subdivision"
+msgid "Elbasan"
+msgstr "Elbasanera"
+
+msgctxt "subdivision"
+msgid "Farāh"
+msgstr "Farah"
+
+msgctxt "subdivision"
+msgid "Federacija Bosne i Hercegovine"
+msgstr "Bosnia-Herzegovinako Federazioa"
+
+msgctxt "subdivision"
+msgid "Füzuli"
+msgstr "Fizuli"
+
+msgctxt "subdivision"
+msgid "Fāryāb"
+msgstr "Fariab"
+
+msgctxt "subdivision"
+msgid "Gansu Sheng"
+msgstr "Gansu"
+
+msgctxt "subdivision"
+msgid "Genève"
+msgstr "Geneva"
+
+msgctxt "subdivision"
+msgid "Ghaznī"
+msgstr "Gazni"
+
+msgctxt "subdivision"
+msgid "Ghōr"
+msgstr "Ghor"
+
+msgctxt "subdivision"
+msgid "Glarus"
+msgstr "Glaris"
+
+msgctxt "subdivision"
+msgid "Graubünden"
+msgstr "Grisonia"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "Guadalupe"
+
+msgctxt "subdivision"
+msgid "Göygöl"
+msgstr "Goygol"
+
+msgctxt "subdivision"
+msgid "Göyçay"
+msgstr "Goychay"
+
+msgctxt "subdivision"
+msgid "Gədəbəy"
+msgstr "Gadabay"
+
+msgctxt "subdivision"
+msgid "Gəncə"
+msgstr "Ganja"
+
+msgctxt "subdivision"
+msgid "Hacıqabul"
+msgstr "Hajigabul"
+
+msgctxt "subdivision"
+msgid "Hainan Sheng"
+msgstr "Hainan"
+
+msgctxt "subdivision"
+msgid "Harbour Island"
+msgstr "Harbour uhartea"
+
+msgctxt "subdivision"
+msgid "Hebei Sheng"
+msgstr "Hebei"
+
+msgctxt "subdivision"
+msgid "Henan Sheng"
+msgstr "Henan"
+
+msgctxt "subdivision"
+msgid "Herāt"
+msgstr "Herat"
+
+msgctxt "subdivision"
+msgid "Hubei Sheng"
+msgstr "Hubei"
+
+msgctxt "subdivision"
+msgid "Hunan Sheng"
+msgstr "Hunan"
+
+msgctxt "subdivision"
+msgid "Hyogo"
+msgstr "Hyōgo"
+
+msgctxt "subdivision"
+msgid "Jarash"
+msgstr "Jerax"
+
+msgctxt "subdivision"
+msgid "Jowzjān"
+msgstr "Jowzjan"
+
+msgctxt "subdivision"
+msgid "Kandahār"
+msgstr "Kandahar"
+
+msgctxt "subdivision"
+msgid "Khōst"
+msgstr "Khost"
+
+msgctxt "subdivision"
+msgid "Kochi"
+msgstr "Kōchi"
+
+msgctxt "subdivision"
+msgid "Kotayk'"
+msgstr "Kotaik"
+
+msgctxt "subdivision"
+msgid "Kyustendil"
+msgstr "Kiustendil"
+
+msgctxt "subdivision"
+msgid "Kärnten"
+msgstr "Karintia"
+
+msgctxt "subdivision"
+msgid "Kürdəmir"
+msgstr "Kurdamir"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "Kabul"
+
+msgctxt "subdivision"
+msgid "Kāpīsā"
+msgstr "Kapisa"
+
+msgctxt "subdivision"
+msgid "Kǝngǝrli"
+msgstr "Kangarli"
+
+msgctxt "subdivision"
+msgid "Kəlbəcər"
+msgstr "Kalbajar"
+
+msgctxt "subdivision"
+msgid "Laghmān"
+msgstr "Laghman"
+
+msgctxt "subdivision"
+msgid "Laçın"
+msgstr "Lachin"
+
+msgctxt "subdivision"
+msgid "Lhuentse"
+msgstr "Lhuntse"
+
+msgctxt "subdivision"
+msgid "Liège"
+msgstr "Lieja"
+
+msgctxt "subdivision"
+msgid "Lovech"
+msgstr "Lovetx"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Luxenburgo"
+
+msgctxt "subdivision"
+msgid "Luzern"
+msgstr "Luzerna"
+
+msgctxt "subdivision"
+msgid "Lōgar"
+msgstr "Logar"
+
+msgctxt "subdivision"
+msgid "Lənkəran"
+msgstr "Lankaran"
+
+msgctxt "subdivision"
+msgid "Malange"
+msgstr "Malanje"
+
+msgctxt "subdivision"
+msgid "Masallı"
+msgstr "Masalli"
+
+msgctxt "subdivision"
+msgid "Ma‘ān"
+msgstr "Ma'an"
+
+msgctxt "subdivision"
+msgid "Mingəçevir"
+msgstr "Mingachevir"
+
+msgctxt "subdivision"
+msgid "Mādabā"
+msgstr "Madaba"
+
+msgctxt "subdivision"
+msgid "Nangarhār"
+msgstr "Nangarhar"
+
+msgctxt "subdivision"
+msgid "Naxçıvan"
+msgstr "Nakhitxevan"
+
+msgctxt "subdivision"
+msgid "Neftçala"
+msgstr "Neftchala"
+
+msgctxt "subdivision"
+msgid "New Brunswick"
+msgstr "Brunswick Berria"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "Mexiko Berria"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "Hegoaldeko Gales Berria"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "Ternua eta Labrador"
+
+msgctxt "subdivision"
+msgid "Niederösterreich"
+msgstr "Austria Beherea"
+
+msgctxt "subdivision"
+msgid "Nord-Kivu"
+msgstr "Ipar Kivu"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Iparraldea"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "Ipar Carolina"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "Ipar Dakota"
+
+msgctxt "subdivision"
+msgid "North-West"
+msgstr "Ipar-mendebaldea"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Iparraldeko Mariana Uharteak"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Ipar Lurraldea"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "Ipar-mendebaldeko Lurraldeak"
+
+msgctxt "subdivision"
+msgid "Nova Scotia"
+msgstr "Ezkozia Berria"
+
+msgctxt "subdivision"
+msgid "Nīmrōz"
+msgstr "Nimruz"
+
+msgctxt "subdivision"
+msgid "Nūristān"
+msgstr "Nuristan"
+
+msgctxt "subdivision"
+msgid "Oberösterreich"
+msgstr "Austria Garaia"
+
+msgctxt "subdivision"
+msgid "Oita"
+msgstr "Ōita"
+
+msgctxt "subdivision"
+msgid "Osh"
+msgstr "Ox"
+
+msgctxt "subdivision"
+msgid "Oğuz"
+msgstr "Oguz"
+
+msgctxt "subdivision"
+msgid "Paktiyā"
+msgstr "Paktia"
+
+msgctxt "subdivision"
+msgid "Paktīkā"
+msgstr "Paktika"
+
+msgctxt "subdivision"
+msgid "Panjshayr"
+msgstr "Panjshir"
+
+msgctxt "subdivision"
+msgid "Parwān"
+msgstr "Parwan"
+
+msgctxt "subdivision"
+msgid "Potosí"
+msgstr "Potosi"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Eduardo Printzearen Uhartea"
+
+msgctxt "subdivision"
+msgid "Qubadlı"
+msgstr "Qubadli"
+
+msgctxt "subdivision"
+msgid "Qəbələ"
+msgstr "Qabala"
+
+msgctxt "subdivision"
+msgid "Ra’s al Khaymah"
+msgstr "Ras al-Khaima"
+
+msgctxt "subdivision"
+msgid "Región Metropolitana de Santiago"
+msgstr "Santiagoko metropolitar eskualdea"
+
+msgctxt "subdivision"
+msgid "Republika Srpska"
+msgstr "Bosniako Serbiar Errepublika"
+
+msgctxt "subdivision"
+msgid "Saatlı"
+msgstr "Saatli"
+
+msgctxt "subdivision"
+msgid "Saint Mary"
+msgstr "Andra Mari"
+
+msgctxt "subdivision"
+msgid "Samangān"
+msgstr "Samangan"
+
+msgctxt "subdivision"
+msgid "San José"
+msgstr "San Jose"
+
+msgctxt "subdivision"
+msgid "Sar-e Pul"
+msgstr "Sar-e Pol"
+
+msgctxt "subdivision"
+msgid "Shanghai Shi"
+msgstr "Shanghai"
+
+msgctxt "subdivision"
+msgid "Shumen"
+msgstr "Xumen"
+
+msgctxt "subdivision"
+msgid "Sichuan Sheng"
+msgstr "Sichuan"
+
+msgctxt "subdivision"
+msgid "Sint Eustatius"
+msgstr "San Eustakio"
+
+msgctxt "subdivision"
+msgid "Siyəzən"
+msgstr "Siyazan"
+
+msgctxt "subdivision"
+msgid "Smolyan"
+msgstr "Smolian"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Hegoaldea"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Hego Australia"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "Hego Carolina"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "Hego Dakota"
+
+msgctxt "subdivision"
+msgid "South-West"
+msgstr "Hegomendebaldea"
+
+msgctxt "subdivision"
+msgid "Southern"
+msgstr "Hegoaldea"
+
+msgctxt "subdivision"
+msgid "Steiermark"
+msgstr "Estiria"
+
+msgctxt "subdivision"
+msgid "Sud-Kivu"
+msgstr "Hego Kivu"
+
+msgctxt "subdivision"
+msgid "Sumqayıt"
+msgstr "Sumqayit"
+
+msgctxt "subdivision"
+msgid "Syunik'"
+msgstr "Siunik"
+
+msgctxt "subdivision"
+msgid "Sədərək"
+msgstr "Sadarak"
+
+msgctxt "subdivision"
+msgid "Takhār"
+msgstr "Takhar"
+
+msgctxt "subdivision"
+msgid "Thurgau"
+msgstr "Turgovia"
+
+msgctxt "subdivision"
+msgid "Tierra del Fuego"
+msgstr "Suaren Lurraldea"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "Tirana"
+
+msgctxt "subdivision"
+msgid "Tokyo"
+msgstr "Tokio"
+
+msgctxt "subdivision"
+msgid "Trashi Yangtse"
+msgstr "Trashiyangtse"
+
+msgctxt "subdivision"
+msgid "Tərtər"
+msgstr "Tartar"
+
+msgctxt "subdivision"
+msgid "Umm al Qaywayn"
+msgstr "Umm al-Qaiwain"
+
+msgctxt "subdivision"
+msgid "Uruzgān"
+msgstr "Oruzgan"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Mendebaldea"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "Mendebaldeko Virginia"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Mendebaldeko Australia"
+
+msgctxt "subdivision"
+msgid "Wien"
+msgstr "Viena"
+
+msgctxt "subdivision"
+msgid "Xankəndi"
+msgstr "Khankendi"
+
+msgctxt "subdivision"
+msgid "Xaçmaz"
+msgstr "Khachmaz"
+
+msgctxt "subdivision"
+msgid "Xocalı"
+msgstr "Khojali"
+
+msgctxt "subdivision"
+msgid "Xocavənd"
+msgstr "Khojavend"
+
+msgctxt "subdivision"
+msgid "Xızı"
+msgstr "Khizi"
+
+msgctxt "subdivision"
+msgid "Yardımlı"
+msgstr "Yardimli"
+
+msgctxt "subdivision"
+msgid "Zābul"
+msgstr "Zabul"
+
+msgctxt "subdivision"
+msgid "Zərdab"
+msgstr "Zardab"
+
+msgctxt "subdivision"
+msgid "İmişli"
+msgstr "Imishli"
+
+msgctxt "subdivision"
+msgid "İsmayıllı"
+msgstr "Ismailli"
+
+msgctxt "subdivision"
+msgid "Şabran"
+msgstr "Shabran"
+
+msgctxt "subdivision"
+msgid "Şahbuz"
+msgstr "Shahbuz"
+
+msgctxt "subdivision"
+msgid "Şamaxı"
+msgstr "Shamakhi"
+
+msgctxt "subdivision"
+msgid "Şirvan"
+msgstr "Shirvan"
+
+msgctxt "subdivision"
+msgid "Şuşa"
+msgstr "Shusha"
+
+msgctxt "subdivision"
+msgid "Şəki"
+msgstr "Shaki"
+
+msgctxt "subdivision"
+msgid "Şəmkir"
+msgstr "Shamkir"
+
+msgctxt "subdivision"
+msgid "Şərur"
+msgstr "Sharur"
+
+msgctxt "subdivision"
+msgid "‘Ajlūn"
+msgstr "Ajlun"

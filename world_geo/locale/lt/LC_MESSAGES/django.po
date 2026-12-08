@@ -1,0 +1,7004 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Afganistanas"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Albanija"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Alžyras"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Amerikos Samoa"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "Andora"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "Angilija"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antarktida"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigva ir Barbuda"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Armėnija"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Australija"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Austrija"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azerbaidžanas"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Bahamos"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Bahreinas"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Bangladešas"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "Barbadosas"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Baltarusija"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgija"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Belizas"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "Beninas"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Butanas"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Bolivija"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonairė, Sint Eustatijus ir Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnija ir Hercegovina"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "Botsvana"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Buvė sala"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brazilija"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Indijos Vandenyno Britų sritis"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "Brunėjaus Darusalamas"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bulgarija"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "Burkina Fasas"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "Burundis"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Žaliasis Kyšulys"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kambodža"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerūnas"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kaimanų salos"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Centrinės Afrikos Respublika"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Čadas"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Čilė"
+
+msgctxt "country"
+msgid "China"
+msgstr "Kinija"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Kalėdų sala"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kokosų (Kilingo) salos"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolumbija"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komorai"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Kongas"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Kongo Demokratinė Respublika"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Kuko salos"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Kosta Rika"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroatija"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "Kiurasao"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Kipras"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Čekija"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Dramblio Kaulo Krantas"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danija"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Džibutis"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominika"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Dominikos Respublika"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekvadoras"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Egiptas"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "Salvadoras"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Pusiaujo Gvinėja"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Eritrėja"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Estija"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "Esvatinis"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etiopija"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Folklando (Malvinų) salos"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Farerų salos"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Fidžis"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Suomija"
+
+msgctxt "country"
+msgid "France"
+msgstr "Prancūzija"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Prancūzijos Gviana"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Prancūzijos Polinezija"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Prancūzijos Pietų Sritys"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "Gabonas"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "Gambija"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Gruzija"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Vokietija"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Gana"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "Gibraltaras"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Graikija"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Grenlandija"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Gvadelupa"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "Guamas"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Gvatemala"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "Gernsis"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Gvinėja"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Bisau Gvinėja"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "Gajana"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "Haitis"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Herdo ir Makdonaldo salos"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Šventasis Sostas (Vatikano Miesto Valstybė)"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "Hondūras"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Honkongas"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Vengrija"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Islandija"
+
+msgctxt "country"
+msgid "India"
+msgstr "Indija"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Indonezija"
+
+msgctxt "country"
+msgid "Iran"
+msgstr "Iranas"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irakas"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Airija"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Meno sala"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "Izraelis"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italija"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Japonija"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "Džersis"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Jordanija"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kazachstanas"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "Kenija"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "Kiribatis"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Kuveitas"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizija"
+
+msgctxt "country"
+msgid "Laos"
+msgstr "Laosas"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Latvija"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Libanas"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "Lesotas"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Liberija"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Libija"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "Lichtenšteinas"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lietuva"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Liuksemburgas"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Makao"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskaras"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "Malavis"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Malaizija"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldyvai"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "Malis"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Maršalo salos"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Martinika"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Mauritanija"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Mauricijus"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "Majotas"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksika"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mikronezijos Federacinės Valstijos"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monakas"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Mongolija"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "Juodkalnija"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "Montseratas"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Marokas"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozambikas"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "Mianmaras"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Namibija"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "Nepalas"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Nyderlandai"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Naujoji Kaledonija"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Naujoji Zelandija"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaragva"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "Nigeris"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Nigerija"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "Niujė"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Norfolko sala"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Šiaurės Korėja"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Šiaurės Makedonija"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Marianos šiaurinės salos"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norvegija"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "Omanas"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "Pakistanas"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestinos valstybė"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Naujoji Gvinėja"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Paragvajus"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipinai"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "Pitkernas"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Lenkija"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Portugalija"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Puerto Rikas"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Kataras"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rumunija"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Rusijos Federacija"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "Ruanda"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "Reunjonas"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "San Bartelemis"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Šv. Elenos, Dangun Žengimo ir Tristano da Kunjos salos"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Sent Kitsas ir Nevis"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "Sent Lusija"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "San Martenas (Prancūzijos dalis)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Sen Pjeras ir Mikelonas"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Sent Vinsentas ir Grenadinai"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "San Marinas"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "San Tomė ir Prinsipė"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Saudo Arabija"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "Senegalas"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Serbija"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Seišeliai"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Siera Leonė"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapūras"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sin Martenas (Nyderalandų dalis)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slovakija"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Slovėnija"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Saliamono salos"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Somalis"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Pietų Afrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Pietų Džordžijos ir Pietų Sandvičo salos"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Pietų Korėja"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Pietų Sudanas"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Ispanija"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "Šri Lanka"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Sudanas"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinamas"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbardas ir Jan Majenas"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Švedija"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Šveicarija"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "Sirija"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "Taivanas"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadžikija"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "Tanzanija"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Tailandas"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Rytų Timoras"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "Togas"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidadas ir Tobagas"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tunisas"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "Turkmėnija"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Terkso ir Kaikoso salos"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Turkija"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Jungtiniai Arabų Emyratai"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Jungtinė Karalystė"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Jungtinės Amerikos Valstijos"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Jungtinių Valstijų Mažosios Tolimosios Salos"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Urugvajus"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Uzbekija"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "Venesuela"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "Vietnamas"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Mergelių salos (Britų)"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Mergelių salos (JAV)"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Volisas ir Futūna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Vakarų Sachara"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Jemenas"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Zambija"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "Zimbabvė"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Alandai"
+
+msgctxt "subdivision"
+msgid "Aberdeen City"
+msgstr "Aberdino miestas"
+
+msgctxt "subdivision"
+msgid "Aberdeenshire"
+msgstr "Aberdinširas"
+
+msgctxt "subdivision"
+msgid "Abia"
+msgstr "Abijos valstija"
+
+msgctxt "subdivision"
+msgid "Abkhazia"
+msgstr "Abchazija"
+
+msgctxt "subdivision"
+msgid "Abruzzo"
+msgstr "Abrucis"
+
+msgctxt "subdivision"
+msgid "Abşeron"
+msgstr "Abšeronas"
+
+msgctxt "subdivision"
+msgid "Aceh"
+msgstr "Ačehas"
+
+msgctxt "subdivision"
+msgid "Acre"
+msgstr "Akrė"
+
+msgctxt "subdivision"
+msgid "Adamaoua"
+msgstr "Adamava"
+
+msgctxt "subdivision"
+msgid "Adamawa"
+msgstr "Adamavos valstija"
+
+msgctxt "subdivision"
+msgid "Adrar"
+msgstr "Adraro vilaja"
+
+msgctxt "subdivision"
+msgid "Adıyaman"
+msgstr "Adyjamanas"
+
+msgctxt "subdivision"
+msgid "Agadez"
+msgstr "Agadeso departamentas"
+
+msgctxt "subdivision"
+msgid "Aguascalientes"
+msgstr "Aguaskaljentesas"
+
+msgctxt "subdivision"
+msgid "Aichi"
+msgstr "Aičio prefektūra"
+
+msgctxt "subdivision"
+msgid "Aileu"
+msgstr "Aileu apskritis"
+
+msgctxt "subdivision"
+msgid "Ain"
+msgstr "Enas"
+
+msgctxt "subdivision"
+msgid "Ainaro"
+msgstr "Ainaru"
+
+msgctxt "subdivision"
+msgid "Aisne"
+msgstr "Esnas"
+
+msgctxt "subdivision"
+msgid "Ajaria"
+msgstr "Adžarija"
+
+msgctxt "subdivision"
+msgid "Akita"
+msgstr "Akitos prefektūra"
+
+msgctxt "subdivision"
+msgid "Aksaray"
+msgstr "Aksarajus"
+
+msgctxt "subdivision"
+msgid "Akwa Ibom"
+msgstr "Akva Ibomo valstija"
+
+msgctxt "subdivision"
+msgid "Al Buţnān"
+msgstr "Butnano savivaldybė"
+
+msgctxt "subdivision"
+msgid "Al Fujayrah"
+msgstr "Fudžaira"
+
+msgctxt "subdivision"
+msgid "Al Jufrah"
+msgstr "Džufros savivaldybė"
+
+msgctxt "subdivision"
+msgid "Al Kufrah"
+msgstr "Kufros savivaldybė"
+
+msgctxt "subdivision"
+msgid "Al Marj"
+msgstr "Mardžo savivaldybė"
+
+msgctxt "subdivision"
+msgid "Al Marqab"
+msgstr "Murgubo savivaldybė"
+
+msgctxt "subdivision"
+msgid "Al Muḩarraq"
+msgstr "Muharraq gubernija"
+
+msgctxt "subdivision"
+msgid "Alagoas"
+msgstr "Alagoasas"
+
+msgctxt "subdivision"
+msgid "Alaska"
+msgstr "Aliaska"
+
+msgctxt "subdivision"
+msgid "Albacete"
+msgstr "Albasetės provincija"
+
+msgctxt "subdivision"
+msgid "Alessandria"
+msgstr "Alesandrija"
+
+msgctxt "subdivision"
+msgid "Alger"
+msgstr "Alžyro vilaja"
+
+msgctxt "subdivision"
+msgid "Allier"
+msgstr "Aljė"
+
+msgctxt "subdivision"
+msgid "Almaty"
+msgstr "Almata"
+
+msgctxt "subdivision"
+msgid "Almería"
+msgstr "Almerijos provincija"
+
+msgctxt "subdivision"
+msgid "Alpes-Maritimes"
+msgstr "Pajūrio Alpės"
+
+msgctxt "subdivision"
+msgid "Alpes-de-Haute-Provence"
+msgstr "Aukštutinio Provanso Alpės"
+
+msgctxt "subdivision"
+msgid "Alto Paraguay"
+msgstr "Aukštutinio Paragvajaus departamentas"
+
+msgctxt "subdivision"
+msgid "Amambay"
+msgstr "Amambajaus departamentas"
+
+msgctxt "subdivision"
+msgid "Amapá"
+msgstr "Amapa"
+
+msgctxt "subdivision"
+msgid "Amasya"
+msgstr "Amasija"
+
+msgctxt "subdivision"
+msgid "Amazonas"
+msgstr "Amazonija"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Amerikos Samoa"
+
+msgctxt "subdivision"
+msgid "Anambra"
+msgstr "Anambros valstija"
+
+msgctxt "subdivision"
+msgid "Ancash"
+msgstr "Ankašo departamentas"
+
+msgctxt "subdivision"
+msgid "Ancona"
+msgstr "Ankona"
+
+msgctxt "subdivision"
+msgid "Andalucía"
+msgstr "Andalūzija"
+
+msgctxt "subdivision"
+msgid "Andaman and Nicobar Islands"
+msgstr "Andamanų ir Nikobarų salos"
+
+msgctxt "subdivision"
+msgid "Andhra Pradesh"
+msgstr "Andhra Pradešas"
+
+msgctxt "subdivision"
+msgid "Andorra la Vella"
+msgstr "Andora"
+
+msgctxt "subdivision"
+msgid "Annaba"
+msgstr "Anabos vilaja"
+
+msgctxt "subdivision"
+msgid "Antalya"
+msgstr "Antalija"
+
+msgctxt "subdivision"
+msgid "Antananarivo"
+msgstr "Antananaryvas"
+
+msgctxt "subdivision"
+msgid "Antioquia"
+msgstr "Antiokijos departamentas"
+
+msgctxt "subdivision"
+msgid "Antwerpen"
+msgstr "Antverpenas"
+
+msgctxt "subdivision"
+msgid "Anzoátegui"
+msgstr "Ansoategis"
+
+msgctxt "subdivision"
+msgid "Aomori"
+msgstr "Aomorio prefektūra"
+
+msgctxt "subdivision"
+msgid "Appenzell Ausserrhoden"
+msgstr "Vidinis Rodas"
+
+msgctxt "subdivision"
+msgid "Appenzell Innerrhoden"
+msgstr "Vidinis Rodas"
+
+msgctxt "subdivision"
+msgid "Apure"
+msgstr "Apurė"
+
+msgctxt "subdivision"
+msgid "Aragua"
+msgstr "Aragva"
+
+msgctxt "subdivision"
+msgid "Aragón"
+msgstr "Aragonas"
+
+msgctxt "subdivision"
+msgid "Arauca"
+msgstr "Araukos departamentas"
+
+msgctxt "subdivision"
+msgid "Ardahan"
+msgstr "Ardahanas"
+
+msgctxt "subdivision"
+msgid "Ardennes"
+msgstr "Ardėnai"
+
+msgctxt "subdivision"
+msgid "Ardèche"
+msgstr "Ardešas"
+
+msgctxt "subdivision"
+msgid "Arequipa"
+msgstr "Arekipos regionas"
+
+msgctxt "subdivision"
+msgid "Arezzo"
+msgstr "Arecas"
+
+msgctxt "subdivision"
+msgid "Argyll and Bute"
+msgstr "Ergailas ir Biutas"
+
+msgctxt "subdivision"
+msgid "Arhangay"
+msgstr "Archangajaus provincija"
+
+msgctxt "subdivision"
+msgid "Ariège"
+msgstr "Arježas"
+
+msgctxt "subdivision"
+msgid "Arkansas"
+msgstr "Arkanzasas"
+
+msgctxt "subdivision"
+msgid "Armavir"
+msgstr "Armaviras"
+
+msgctxt "subdivision"
+msgid "Artigas"
+msgstr "Artigasas"
+
+msgctxt "subdivision"
+msgid "Artvin"
+msgstr "Artvinas"
+
+msgctxt "subdivision"
+msgid "Ascoli Piceno"
+msgstr "Askolis-Pičenas"
+
+msgctxt "subdivision"
+msgid "Ash Shāriqah"
+msgstr "Šardža"
+
+msgctxt "subdivision"
+msgid "Assam"
+msgstr "Asamas"
+
+msgctxt "subdivision"
+msgid "Asturias"
+msgstr "Astūrija"
+
+msgctxt "subdivision"
+msgid "Asturias, Principado de"
+msgstr "Astūrijos kunigaikštystė"
+
+msgctxt "subdivision"
+msgid "Atacama"
+msgstr "Atakama"
+
+msgctxt "subdivision"
+msgid "Atlántico"
+msgstr "Atlantiko departamentas"
+
+msgctxt "subdivision"
+msgid "Attapu"
+msgstr "Atapu"
+
+msgctxt "subdivision"
+msgid "Aube"
+msgstr "Obas"
+
+msgctxt "subdivision"
+msgid "Auckland"
+msgstr "Oklendo regionas"
+
+msgctxt "subdivision"
+msgid "Aude"
+msgstr "Odas"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "Australijos sostinės teritorija"
+
+msgctxt "subdivision"
+msgid "Aveiro"
+msgstr "Aveiro apygarda"
+
+msgctxt "subdivision"
+msgid "Aveyron"
+msgstr "Averonas"
+
+msgctxt "subdivision"
+msgid "Ayacucho"
+msgstr "Ajakučo regionas"
+
+msgctxt "subdivision"
+msgid "Aydın"
+msgstr "Aidinas"
+
+msgctxt "subdivision"
+msgid "Ayeyarwady"
+msgstr "Ajejarvadžio provincija"
+
+msgctxt "subdivision"
+msgid "Az Zāwiyah"
+msgstr "Zavijos savivaldybė"
+
+msgctxt "subdivision"
+msgid "Azuay"
+msgstr "Asuajus"
+
+msgctxt "subdivision"
+msgid "Aïn Defla"
+msgstr "Ain Deflos vilaja"
+
+msgctxt "subdivision"
+msgid "Aïn Témouchent"
+msgstr "Ain Temušento vilaja"
+
+msgctxt "subdivision"
+msgid "Ağcabədi"
+msgstr "Agdžabedis"
+
+msgctxt "subdivision"
+msgid "Ağdam"
+msgstr "Agdamas"
+
+msgctxt "subdivision"
+msgid "Ağdaş"
+msgstr "Agdašas"
+
+msgctxt "subdivision"
+msgid "Ağrı"
+msgstr "Agrai"
+
+msgctxt "subdivision"
+msgid "Ağstafa"
+msgstr "Agstafa"
+
+msgctxt "subdivision"
+msgid "Ağsu"
+msgstr "Agsu"
+
+msgctxt "subdivision"
+msgid "Babək"
+msgstr "Babekas"
+
+msgctxt "subdivision"
+msgid "Badajoz"
+msgstr "Badachoso provincija"
+
+msgctxt "subdivision"
+msgid "Badakhshān"
+msgstr "Badachšanas"
+
+msgctxt "subdivision"
+msgid "Baden-Württemberg"
+msgstr "Badenas-Viurtembergas"
+
+msgctxt "subdivision"
+msgid "Baghlān"
+msgstr "Baglan"
+
+msgctxt "subdivision"
+msgid "Bago"
+msgstr "Bago provincija"
+
+msgctxt "subdivision"
+msgid "Bahia"
+msgstr "Bahija"
+
+msgctxt "subdivision"
+msgid "Baja California"
+msgstr "Žemutinė Kalifornija"
+
+msgctxt "subdivision"
+msgid "Baja California Sur"
+msgstr "Pietų Žemutinė Kalifornija"
+
+msgctxt "subdivision"
+msgid "Bakı"
+msgstr "Baku"
+
+msgctxt "subdivision"
+msgid "Balakən"
+msgstr "Balakanas"
+
+msgctxt "subdivision"
+msgid "Bali"
+msgstr "Balis"
+
+msgctxt "subdivision"
+msgid "Balkh"
+msgstr "Balchas"
+
+msgctxt "subdivision"
+msgid "Balzers"
+msgstr "Balzeris"
+
+msgctxt "subdivision"
+msgid "Bamako"
+msgstr "Bamakas"
+
+msgctxt "subdivision"
+msgid "Bamingui-Bangoran"
+msgstr "Bamingis-Bangoranas"
+
+msgctxt "subdivision"
+msgid "Banghāzī"
+msgstr "Bengazis"
+
+msgctxt "subdivision"
+msgid "Bangui"
+msgstr "Bangis"
+
+msgctxt "subdivision"
+msgid "Banjul"
+msgstr "Bandžulis"
+
+msgctxt "subdivision"
+msgid "Banskobystrický kraj"
+msgstr "# Banska Bystricos kraštas"
+
+msgctxt "subdivision"
+msgid "Banten"
+msgstr "Bantenas"
+
+msgctxt "subdivision"
+msgid "Barahona"
+msgstr "Bornholmas"
+
+msgctxt "subdivision"
+msgid "Bari"
+msgstr "Bario provincija"
+
+msgctxt "subdivision"
+msgid "Barinas"
+msgstr "Barinasas"
+
+msgctxt "subdivision"
+msgid "Barnsley"
+msgstr "Bernslis"
+
+msgctxt "subdivision"
+msgid "Bas-Rhin"
+msgstr "Žemutinis Reinas"
+
+msgctxt "subdivision"
+msgid "Basel-Landschaft"
+msgstr "Bazelio apskritis"
+
+msgctxt "subdivision"
+msgid "Basel-Stadt"
+msgstr "Bazelio miestas"
+
+msgctxt "subdivision"
+msgid "Bashkortostan, Respublika"
+msgstr "Baškirija, Respublika"
+
+msgctxt "subdivision"
+msgid "Basilicata"
+msgstr "Bazilikata"
+
+msgctxt "subdivision"
+msgid "Basse-Kotto"
+msgstr "Žemutinis Kotas"
+
+msgctxt "subdivision"
+msgid "Bath and North East Somerset"
+msgstr "Batas ir šiaurės rytų Somersetas"
+
+msgctxt "subdivision"
+msgid "Batken"
+msgstr "Batkeno sritis"
+
+msgctxt "subdivision"
+msgid "Batna"
+msgstr "Batnos vilaja"
+
+msgctxt "subdivision"
+msgid "Baucau"
+msgstr "Baukau"
+
+msgctxt "subdivision"
+msgid "Bauchi"
+msgstr "Bauči valstija"
+
+msgctxt "subdivision"
+msgid "Bay of Plenty"
+msgstr "Gausybės įlankos regionas"
+
+msgctxt "subdivision"
+msgid "Bayanhongor"
+msgstr "Bajanchongoro provincija"
+
+msgctxt "subdivision"
+msgid "Bayelsa"
+msgstr "Bajelsa valstija"
+
+msgctxt "subdivision"
+msgid "Bayern"
+msgstr "Bavarija"
+
+msgctxt "subdivision"
+msgid "Beja"
+msgstr "Bežos apygarda"
+
+msgctxt "subdivision"
+msgid "Belait"
+msgstr "Belaitas"
+
+msgctxt "subdivision"
+msgid "Belize"
+msgstr "Belizas"
+
+msgctxt "subdivision"
+msgid "Bengkulu"
+msgstr "Benkulu"
+
+msgctxt "subdivision"
+msgid "Benue"
+msgstr "Benue valstija"
+
+msgctxt "subdivision"
+msgid "Beograd"
+msgstr "Belgradas"
+
+msgctxt "subdivision"
+msgid "Berat"
+msgstr "Beračio apygarda"
+
+msgctxt "subdivision"
+msgid "Bergamo"
+msgstr "Bergamas"
+
+msgctxt "subdivision"
+msgid "Berlin"
+msgstr "Berlynas"
+
+msgctxt "subdivision"
+msgid "Beyləqan"
+msgstr "Beilaganas"
+
+msgctxt "subdivision"
+msgid "Biləsuvar"
+msgstr "Bilasuvaras"
+
+msgctxt "subdivision"
+msgid "Birmingham"
+msgstr "Birmingemas"
+
+msgctxt "subdivision"
+msgid "Biskra"
+msgstr "Biskros vilaja"
+
+msgctxt "subdivision"
+msgid "Bissau"
+msgstr "Bisau"
+
+msgctxt "subdivision"
+msgid "Bjelovarsko-bilogorska županija"
+msgstr "Bjelovaras-Bilogora"
+
+msgctxt "subdivision"
+msgid "Blackburn with Darwen"
+msgstr "Blekbernas ir Darvenas"
+
+msgctxt "subdivision"
+msgid "Blackpool"
+msgstr "Blekpulas"
+
+msgctxt "subdivision"
+msgid "Blaenau Gwent"
+msgstr "Bleno Gventas"
+
+msgctxt "subdivision"
+msgid "Blagoevgrad"
+msgstr "Blagojevgradas"
+
+msgctxt "subdivision"
+msgid "Blansko"
+msgstr "Blanskas"
+
+msgctxt "subdivision"
+msgid "Blantyre"
+msgstr "Blantairas"
+
+msgctxt "subdivision"
+msgid "Blida"
+msgstr "Blidos vilaja"
+
+msgctxt "subdivision"
+msgid "Boa Vista"
+msgstr "Boa Vistos sala"
+
+msgctxt "subdivision"
+msgid "Bobonaro"
+msgstr "Bobonaru apskritis"
+
+msgctxt "subdivision"
+msgid "Bokèo"
+msgstr "Bokeo"
+
+msgctxt "subdivision"
+msgid "Bolikhamxai"
+msgstr "Bolikhamksai"
+
+msgctxt "subdivision"
+msgid "Bologna"
+msgstr "Bolonija"
+
+msgctxt "subdivision"
+msgid "Bolton"
+msgstr "Boltonas"
+
+msgctxt "subdivision"
+msgid "Bolzano"
+msgstr "Bocenas"
+
+msgctxt "subdivision"
+msgid "Bolívar"
+msgstr "Bolívaras"
+
+msgctxt "subdivision"
+msgid "Bordj Bou Arréridj"
+msgstr "Bordž Bu Areridžo vilaja"
+
+msgctxt "subdivision"
+msgid "Borno"
+msgstr "Borno valstija"
+
+msgctxt "subdivision"
+msgid "Bouches-du-Rhône"
+msgstr "Ronos delta"
+
+msgctxt "subdivision"
+msgid "Bouenza"
+msgstr "Buenza"
+
+msgctxt "subdivision"
+msgid "Bouira"
+msgstr "Buiros vilaja"
+
+msgctxt "subdivision"
+msgid "Boumerdès"
+msgstr "Bumerdeso vilaja"
+
+msgctxt "subdivision"
+msgid "Boyacá"
+msgstr "Bojaka departamentas"
+
+msgctxt "subdivision"
+msgid "Bradford"
+msgstr "Bredfordas"
+
+msgctxt "subdivision"
+msgid "Braga"
+msgstr "Bragos apygarda"
+
+msgctxt "subdivision"
+msgid "Bragança"
+msgstr "Bragansos apygarda"
+
+msgctxt "subdivision"
+msgid "Brandenburg"
+msgstr "Brandenburgas"
+
+msgctxt "subdivision"
+msgid "Bratislavský kraj"
+msgstr "Bratislavos kraštas"
+
+msgctxt "subdivision"
+msgid "Brava"
+msgstr "Bravos sala"
+
+msgctxt "subdivision"
+msgid "Brazzaville"
+msgstr "Brazavilis"
+
+msgctxt "subdivision"
+msgid "Bremen"
+msgstr "Brėmenas"
+
+msgctxt "subdivision"
+msgid "Brescia"
+msgstr "Brešija"
+
+msgctxt "subdivision"
+msgid "Bretagne"
+msgstr "Bretanė"
+
+msgctxt "subdivision"
+msgid "Brighton and Hove"
+msgstr "Braitonas ir Hovas"
+
+msgctxt "subdivision"
+msgid "Brindisi"
+msgstr "Brindizio provincija"
+
+msgctxt "subdivision"
+msgid "Bristol, City of"
+msgstr "Bristolio miestas"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "Britų Kolumbija"
+
+msgctxt "subdivision"
+msgid "Brodsko-posavska županija"
+msgstr "Brodas-Posavina"
+
+msgctxt "subdivision"
+msgid "Brokopondo"
+msgstr "Brokopondo apygarda"
+
+msgctxt "subdivision"
+msgid "Buckinghamshire"
+msgstr "Bekingemšyras"
+
+msgctxt "subdivision"
+msgid "Budapest"
+msgstr "Budapeštas"
+
+msgctxt "subdivision"
+msgid "Buenos Aires"
+msgstr "Buenos Airės"
+
+msgctxt "subdivision"
+msgid "Bulawayo"
+msgstr "Bulavajus"
+
+msgctxt "subdivision"
+msgid "Bulgan"
+msgstr "Bulgano provincija"
+
+msgctxt "subdivision"
+msgid "Bumthang"
+msgstr "Bumtangas"
+
+msgctxt "subdivision"
+msgid "Burgas"
+msgstr "Burgasas"
+
+msgctxt "subdivision"
+msgid "Burgenland"
+msgstr "Burgenlandas"
+
+msgctxt "subdivision"
+msgid "Burgos"
+msgstr "Burgoso provincija"
+
+msgctxt "subdivision"
+msgid "Buri Ram"
+msgstr "Buriramas"
+
+msgctxt "subdivision"
+msgid "Bury"
+msgstr "Beris"
+
+msgctxt "subdivision"
+msgid "Béchar"
+msgstr "Bešaro vilaja"
+
+msgctxt "subdivision"
+msgid "Bādghīs"
+msgstr "Badgis"
+
+msgctxt "subdivision"
+msgid "Bərdə"
+msgstr "Berdė"
+
+msgctxt "subdivision"
+msgid "Cabo Delgado"
+msgstr "Kabo Delgado provincija"
+
+msgctxt "subdivision"
+msgid "Cagliari"
+msgstr "Kaljaris"
+
+msgctxt "subdivision"
+msgid "Cajamarca"
+msgstr "Kachamarkos regionas"
+
+msgctxt "subdivision"
+msgid "Calabria"
+msgstr "Kalabrija"
+
+msgctxt "subdivision"
+msgid "Caldas"
+msgstr "Kaldas"
+
+msgctxt "subdivision"
+msgid "Calderdale"
+msgstr "Kolderdeilas"
+
+msgctxt "subdivision"
+msgid "California"
+msgstr "Kalifornija"
+
+msgctxt "subdivision"
+msgid "Calvados"
+msgstr "Kalvadosas"
+
+msgctxt "subdivision"
+msgid "Cambridgeshire"
+msgstr "Kembridžšyras"
+
+msgctxt "subdivision"
+msgid "Campania"
+msgstr "Kampanija"
+
+msgctxt "subdivision"
+msgid "Campeche"
+msgstr "Kampečė"
+
+msgctxt "subdivision"
+msgid "Campobasso"
+msgstr "Kampobasas"
+
+msgctxt "subdivision"
+msgid "Canarias"
+msgstr "Kanarų salos"
+
+msgctxt "subdivision"
+msgid "Canelones"
+msgstr "Kanelonesas"
+
+msgctxt "subdivision"
+msgid "Canillo"
+msgstr "Kaniljo parapija"
+
+msgctxt "subdivision"
+msgid "Cantabria"
+msgstr "Kantabrija"
+
+msgctxt "subdivision"
+msgid "Cantal"
+msgstr "Kantalis"
+
+msgctxt "subdivision"
+msgid "Canterbury"
+msgstr "Kenterberio regionas"
+
+msgctxt "subdivision"
+msgid "Caquetá"
+msgstr "Kaketos departamentas"
+
+msgctxt "subdivision"
+msgid "Carabobo"
+msgstr "Karabobas"
+
+msgctxt "subdivision"
+msgid "Carchi"
+msgstr "Karčis"
+
+msgctxt "subdivision"
+msgid "Carlow"
+msgstr "Karlou grafystė"
+
+msgctxt "subdivision"
+msgid "Casanare"
+msgstr "Kasanarės departamentas"
+
+msgctxt "subdivision"
+msgid "Castelo Branco"
+msgstr "Kastelo Branko apygarda"
+
+msgctxt "subdivision"
+msgid "Castilla y León"
+msgstr "Kastilija ir Leonas"
+
+msgctxt "subdivision"
+msgid "Castilla-La Mancha"
+msgstr "Kastilija ir La Manča"
+
+msgctxt "subdivision"
+msgid "Catamarca"
+msgstr "Katamarka"
+
+msgctxt "subdivision"
+msgid "Catania"
+msgstr "Katanija"
+
+msgctxt "subdivision"
+msgid "Catanzaro"
+msgstr "Katandzaras"
+
+msgctxt "subdivision"
+msgid "Cauca"
+msgstr "Kaukos departamentas"
+
+msgctxt "subdivision"
+msgid "Cavan"
+msgstr "Kavanas"
+
+msgctxt "subdivision"
+msgid "Cayo"
+msgstr "Kajo apygarda"
+
+msgctxt "subdivision"
+msgid "Cañar"
+msgstr "Kanjaras"
+
+msgctxt "subdivision"
+msgid "Ceará"
+msgstr "Seara"
+
+msgctxt "subdivision"
+msgid "Central"
+msgstr "Centrinis rajonas"
+
+msgctxt "subdivision"
+msgid "Centre"
+msgstr "Centras"
+
+msgctxt "subdivision"
+msgid "Cerro Largo"
+msgstr "Sero Largas"
+
+msgctxt "subdivision"
+msgid "Cesar"
+msgstr "Sesaro departamentas"
+
+msgctxt "subdivision"
+msgid "Cetinje"
+msgstr "Cetinjė"
+
+msgctxt "subdivision"
+msgid "Ceuta"
+msgstr "Seuta"
+
+msgctxt "subdivision"
+msgid "Chaco"
+msgstr "Čiakas"
+
+msgctxt "subdivision"
+msgid "Chai Nat"
+msgstr "Chainat"
+
+msgctxt "subdivision"
+msgid "Champasak"
+msgstr "Champasakas"
+
+msgctxt "subdivision"
+msgid "Charente"
+msgstr "Šarantas"
+
+msgctxt "subdivision"
+msgid "Charente-Maritime"
+msgstr "Pajūrio Šarantas"
+
+msgctxt "subdivision"
+msgid "Cheb"
+msgstr "Chebas"
+
+msgctxt "subdivision"
+msgid "Chechenskaya Respublika"
+msgstr "Čečėnijos Respublika"
+
+msgctxt "subdivision"
+msgid "Chelyabinskaya oblast'"
+msgstr "Čeliabinsko sritis"
+
+msgctxt "subdivision"
+msgid "Cher"
+msgstr "Šeras"
+
+msgctxt "subdivision"
+msgid "Chhukha"
+msgstr "Čukcha"
+
+msgctxt "subdivision"
+msgid "Chiang Mai"
+msgstr "Čiangmajus"
+
+msgctxt "subdivision"
+msgid "Chiapas"
+msgstr "Čiapas"
+
+msgctxt "subdivision"
+msgid "Chiba"
+msgstr "Čibos prefektūra"
+
+msgctxt "subdivision"
+msgid "Chieti"
+msgstr "Kjetis"
+
+msgctxt "subdivision"
+msgid "Chihuahua"
+msgstr "Čiuaua"
+
+msgctxt "subdivision"
+msgid "Chikwawa"
+msgstr "Čikvava"
+
+msgctxt "subdivision"
+msgid "Chimborazo"
+msgstr "Čimborasas"
+
+msgctxt "subdivision"
+msgid "Chimbu"
+msgstr "Simbu"
+
+msgctxt "subdivision"
+msgid "Chin"
+msgstr "Činų valstija"
+
+msgctxt "subdivision"
+msgid "Chiradzulu"
+msgstr "Čiradzulus"
+
+msgctxt "subdivision"
+msgid "Chitipa"
+msgstr "Čitipa"
+
+msgctxt "subdivision"
+msgid "Chlef"
+msgstr "Šelifo vilaja"
+
+msgctxt "subdivision"
+msgid "Chocó"
+msgstr "Čioko departamentas"
+
+msgctxt "subdivision"
+msgid "Chomutov"
+msgstr "Chomutovas"
+
+msgctxt "subdivision"
+msgid "Chon Buri"
+msgstr "Chonburi"
+
+msgctxt "subdivision"
+msgid "Christ Church"
+msgstr "Kristaus bažnyčios parapija"
+
+msgctxt "subdivision"
+msgid "Chrudim"
+msgstr "Chrudimas"
+
+msgctxt "subdivision"
+msgid "Chubut"
+msgstr "Čiubutas"
+
+msgctxt "subdivision"
+msgid "Chukotskiy avtonomnyy okrug"
+msgstr "Čiukčių autonominė apygarda"
+
+msgctxt "subdivision"
+msgid "Chumphon"
+msgstr "Čumphonas"
+
+msgctxt "subdivision"
+msgid "Chuuk"
+msgstr "Čiukas"
+
+msgctxt "subdivision"
+msgid "Chuvashskaya Respublika"
+msgstr "Čiuvašijos Respublika"
+
+msgctxt "subdivision"
+msgid "Ciudad Real"
+msgstr "Siudad Realio provincija"
+
+msgctxt "subdivision"
+msgid "Clackmannanshire"
+msgstr "Klakmananširas"
+
+msgctxt "subdivision"
+msgid "Clare"
+msgstr "Klario grafystė"
+
+msgctxt "subdivision"
+msgid "Clipperton"
+msgstr "Klipertonas"
+
+msgctxt "subdivision"
+msgid "Cluj"
+msgstr "Klužas"
+
+msgctxt "subdivision"
+msgid "Coimbra"
+msgstr "Koimbros apygarda"
+
+msgctxt "subdivision"
+msgid "Cojedes"
+msgstr "Kochedesas"
+
+msgctxt "subdivision"
+msgid "Colima"
+msgstr "Kolima"
+
+msgctxt "subdivision"
+msgid "Colonia"
+msgstr "Kolonija"
+
+msgctxt "subdivision"
+msgid "Colorado"
+msgstr "Koloradas"
+
+msgctxt "subdivision"
+msgid "Commewijne"
+msgstr "Komeveino apygarda"
+
+msgctxt "subdivision"
+msgid "Comoé"
+msgstr "Komoė"
+
+msgctxt "subdivision"
+msgid "Conakry"
+msgstr "Konakris"
+
+msgctxt "subdivision"
+msgid "Connecticut"
+msgstr "Konektikutas"
+
+msgctxt "subdivision"
+msgid "Constantine"
+msgstr "Konstantinos vilaja"
+
+msgctxt "subdivision"
+msgid "Conwy"
+msgstr "Konvėjus"
+
+msgctxt "subdivision"
+msgid "Coquimbo"
+msgstr "Kokimbas"
+
+msgctxt "subdivision"
+msgid "Cordillera"
+msgstr "Kordiljeros departamentas"
+
+msgctxt "subdivision"
+msgid "Cork"
+msgstr "Korko grafystė"
+
+msgctxt "subdivision"
+msgid "Cornwall"
+msgstr "Kornvalis"
+
+msgctxt "subdivision"
+msgid "Coronie"
+msgstr "Korono apygarda"
+
+msgctxt "subdivision"
+msgid "Corozal"
+msgstr "Korozalio apygarda"
+
+msgctxt "subdivision"
+msgid "Corrientes"
+msgstr "Korientesas"
+
+msgctxt "subdivision"
+msgid "Corrèze"
+msgstr "Korezas"
+
+msgctxt "subdivision"
+msgid "Corse"
+msgstr "Korsika"
+
+msgctxt "subdivision"
+msgid "Corse-du-Sud"
+msgstr "Pietų Korsika"
+
+msgctxt "subdivision"
+msgid "Cosenza"
+msgstr "Kozenca"
+
+msgctxt "subdivision"
+msgid "Cotopaxi"
+msgstr "Kotopaksis"
+
+msgctxt "subdivision"
+msgid "Cova Lima"
+msgstr "Kovalima"
+
+msgctxt "subdivision"
+msgid "Covasna"
+msgstr "Kovasna"
+
+msgctxt "subdivision"
+msgid "Coventry"
+msgstr "Koventris"
+
+msgctxt "subdivision"
+msgid "Creuse"
+msgstr "Krezas"
+
+msgctxt "subdivision"
+msgid "Cross River"
+msgstr "Užupio valstija"
+
+msgctxt "subdivision"
+msgid "Crotone"
+msgstr "Krotonė"
+
+msgctxt "subdivision"
+msgid "Cuenca"
+msgstr "Kuenkos provincija"
+
+msgctxt "subdivision"
+msgid "Culfa"
+msgstr "Džulfa"
+
+msgctxt "subdivision"
+msgid "Cumbria"
+msgstr "Kambrija"
+
+msgctxt "subdivision"
+msgid "Cundinamarca"
+msgstr "Kundinamarkos departamentas"
+
+msgctxt "subdivision"
+msgid "Cuneo"
+msgstr "Kuneo"
+
+msgctxt "subdivision"
+msgid "Curaçao"
+msgstr "Kiurasao"
+
+msgctxt "subdivision"
+msgid "Cuvette"
+msgstr "Kuvetė"
+
+msgctxt "subdivision"
+msgid "Cuvette-Ouest"
+msgstr "Vakarų Kuvetė"
+
+msgctxt "subdivision"
+msgid "Cáceres"
+msgstr "Kasereso provincija"
+
+msgctxt "subdivision"
+msgid "Cádiz"
+msgstr "Kadiso provincija"
+
+msgctxt "subdivision"
+msgid "Córdoba"
+msgstr "Kordoba"
+
+msgctxt "subdivision"
+msgid "Côte-d'Or"
+msgstr "Kot Doras"
+
+msgctxt "subdivision"
+msgid "Côtes-d'Armor"
+msgstr "Kot Darmoras"
+
+msgctxt "subdivision"
+msgid "Cəbrayıl"
+msgstr "Džabrailas"
+
+msgctxt "subdivision"
+msgid "Dagestan, Respublika"
+msgstr "Dagestanas, Respublika"
+
+msgctxt "subdivision"
+msgid "Dakar"
+msgstr "Dakaras"
+
+msgctxt "subdivision"
+msgid "Darhan uul"
+msgstr "Darchan-Ulo provincija"
+
+msgctxt "subdivision"
+msgid "Darlington"
+msgstr "Darlingtonas"
+
+msgctxt "subdivision"
+msgid "Darnah"
+msgstr "Darnos savivaldybė"
+
+msgctxt "subdivision"
+msgid "Daugavpils"
+msgstr "Daugpilis"
+
+msgctxt "subdivision"
+msgid "Daşkəsən"
+msgstr "Daškasanas"
+
+msgctxt "subdivision"
+msgid "Delaware"
+msgstr "Delaveras"
+
+msgctxt "subdivision"
+msgid "Delhi"
+msgstr "Delis"
+
+msgctxt "subdivision"
+msgid "Delta"
+msgstr "Deltos valstija"
+
+msgctxt "subdivision"
+msgid "Delta Amacuro"
+msgstr "Amakuro Delta"
+
+msgctxt "subdivision"
+msgid "Dependencias Federales"
+msgstr "Priklausomos teritorijos"
+
+msgctxt "subdivision"
+msgid "Derby"
+msgstr "Derbis"
+
+msgctxt "subdivision"
+msgid "Derbyshire"
+msgstr "Derbišyras"
+
+msgctxt "subdivision"
+msgid "Deux-Sèvres"
+msgstr "De Sevras"
+
+msgctxt "subdivision"
+msgid "Devon"
+msgstr "Devonas"
+
+msgctxt "subdivision"
+msgid "Dibër"
+msgstr "Dibrė"
+
+msgctxt "subdivision"
+msgid "Diekirch"
+msgstr "Dykirchas"
+
+msgctxt "subdivision"
+msgid "Diffa"
+msgstr "Difos departamentas"
+
+msgctxt "subdivision"
+msgid "Dimashq"
+msgstr "Damaskas"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Kolumbijos apygarda"
+
+msgctxt "subdivision"
+msgid "Distrito Capital de Bogotá"
+msgstr "Bogotá, Federalinė Apygarda"
+
+msgctxt "subdivision"
+msgid "Distrito Federal"
+msgstr "Brazilijos federalinė teritorija"
+
+msgctxt "subdivision"
+msgid "Djelfa"
+msgstr "Dželfos vilaja"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "Džibutis"
+
+msgctxt "subdivision"
+msgid "Dobrich"
+msgstr "Dobričius"
+
+msgctxt "subdivision"
+msgid "Dolnośląskie"
+msgstr "Žemutinės Silezijos vaivadija"
+
+msgctxt "subdivision"
+msgid "Doncaster"
+msgstr "Donkasteris"
+
+msgctxt "subdivision"
+msgid "Donegal"
+msgstr "Donegalo grafystė"
+
+msgctxt "subdivision"
+msgid "Dordogne"
+msgstr "Dordonė"
+
+msgctxt "subdivision"
+msgid "Dornod"
+msgstr "Dornodo provincija"
+
+msgctxt "subdivision"
+msgid "Dorset"
+msgstr "Dorsetas"
+
+msgctxt "subdivision"
+msgid "Dosso"
+msgstr "Doso departamentas"
+
+msgctxt "subdivision"
+msgid "Doubs"
+msgstr "Dubsas"
+
+msgctxt "subdivision"
+msgid "Dowa"
+msgstr "Dova"
+
+msgctxt "subdivision"
+msgid "Drenthe"
+msgstr "Drentė"
+
+msgctxt "subdivision"
+msgid "Drôme"
+msgstr "Dromas"
+
+msgctxt "subdivision"
+msgid "Dubayy"
+msgstr "Dubajus"
+
+msgctxt "subdivision"
+msgid "Dublin"
+msgstr "Dublinas"
+
+msgctxt "subdivision"
+msgid "Dubrovačko-neretvanska županija"
+msgstr "Dubrovnikas-Neretva"
+
+msgctxt "subdivision"
+msgid "Dudley"
+msgstr "Dadlis"
+
+msgctxt "subdivision"
+msgid "Dumfries and Galloway"
+msgstr "Demfris ir Goluvėjus"
+
+msgctxt "subdivision"
+msgid "Dundee City"
+msgstr "Dandžio miestas"
+
+msgctxt "subdivision"
+msgid "Durango"
+msgstr "Durangas"
+
+msgctxt "subdivision"
+msgid "Durazno"
+msgstr "Durasnas"
+
+msgctxt "subdivision"
+msgid "Durrës"
+msgstr "Duresis"
+
+msgctxt "subdivision"
+msgid "Dzavhan"
+msgstr "Zabchano provincija"
+
+msgctxt "subdivision"
+msgid "Děčín"
+msgstr "Dečynas"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Rytai"
+
+msgctxt "subdivision"
+msgid "East Ayrshire"
+msgstr "Rytų Eirširas"
+
+msgctxt "subdivision"
+msgid "East Dunbartonshire"
+msgstr "Rytų Danbartonširas"
+
+msgctxt "subdivision"
+msgid "East Lothian"
+msgstr "Rytų Lotianas"
+
+msgctxt "subdivision"
+msgid "East New Britain"
+msgstr "Rytų Naujoji Britanija"
+
+msgctxt "subdivision"
+msgid "East Renfrewshire"
+msgstr "Rytų Renfruširas"
+
+msgctxt "subdivision"
+msgid "East Riding of Yorkshire"
+msgstr "Jorkšyro Rytų apskritis"
+
+msgctxt "subdivision"
+msgid "East Sepik"
+msgstr "Rytų Sepikas"
+
+msgctxt "subdivision"
+msgid "East Sussex"
+msgstr "Rytų Saseksas"
+
+msgctxt "subdivision"
+msgid "Eastern"
+msgstr "Rytinis Fidžio padalinys"
+
+msgctxt "subdivision"
+msgid "Eastern Cape"
+msgstr "Rytų Kapas"
+
+msgctxt "subdivision"
+msgid "Eastern Highlands"
+msgstr "Rytų Hailandas"
+
+msgctxt "subdivision"
+msgid "Ebonyi"
+msgstr "Eboni valstija"
+
+msgctxt "subdivision"
+msgid "Edinburgh, City of"
+msgstr "Edinburgo miestas"
+
+msgctxt "subdivision"
+msgid "Edo"
+msgstr "Edo valstija"
+
+msgctxt "subdivision"
+msgid "Ehime"
+msgstr "Ehimės prefektūra"
+
+msgctxt "subdivision"
+msgid "Ekiti"
+msgstr "Ekiti valstija"
+
+msgctxt "subdivision"
+msgid "El Bayadh"
+msgstr "Bajado vilaja"
+
+msgctxt "subdivision"
+msgid "El Beni"
+msgstr "Beni"
+
+msgctxt "subdivision"
+msgid "El Callao"
+msgstr "Kaljao regionas"
+
+msgctxt "subdivision"
+msgid "El Oro"
+msgstr "# El Oras"
+
+msgctxt "subdivision"
+msgid "El Oued"
+msgstr "Uedo vilaja"
+
+msgctxt "subdivision"
+msgid "El Tarf"
+msgstr "Tarefo vilaja"
+
+msgctxt "subdivision"
+msgid "Elbasan"
+msgstr "Elbasanis"
+
+msgctxt "subdivision"
+msgid "Emilia-Romagna"
+msgstr "Emilija-Romanija"
+
+msgctxt "subdivision"
+msgid "Encamp"
+msgstr "Enkampas"
+
+msgctxt "subdivision"
+msgid "Enugu"
+msgstr "Enugu valstija"
+
+msgctxt "subdivision"
+msgid "Erevan"
+msgstr "Jerevanas"
+
+msgctxt "subdivision"
+msgid "Escaldes-Engordany"
+msgstr "Eskaldesas"
+
+msgctxt "subdivision"
+msgid "Eschen"
+msgstr "Eschenas"
+
+msgctxt "subdivision"
+msgid "Esmeraldas"
+msgstr "Esmeraldasas"
+
+msgctxt "subdivision"
+msgid "Espírito Santo"
+msgstr "Espirito Santas"
+
+msgctxt "subdivision"
+msgid "Essex"
+msgstr "Eseksas"
+
+msgctxt "subdivision"
+msgid "Essonne"
+msgstr "Esonas"
+
+msgctxt "subdivision"
+msgid "Estuaire"
+msgstr "Estuarijos provincija"
+
+msgctxt "subdivision"
+msgid "Eure"
+msgstr "Eras"
+
+msgctxt "subdivision"
+msgid "Eure-et-Loir"
+msgstr "Eras ir Luara"
+
+msgctxt "subdivision"
+msgid "Extremadura"
+msgstr "Estremadūra"
+
+msgctxt "subdivision"
+msgid "Faetano"
+msgstr "Faetanas"
+
+msgctxt "subdivision"
+msgid "Falcón"
+msgstr "Falkonas"
+
+msgctxt "subdivision"
+msgid "Falkirk"
+msgstr "Folkerkas"
+
+msgctxt "subdivision"
+msgid "Far North"
+msgstr "Tolimoji Šiaurė"
+
+msgctxt "subdivision"
+msgid "Faro"
+msgstr "Faro apygarda"
+
+msgctxt "subdivision"
+msgid "Farāh"
+msgstr "Farah"
+
+msgctxt "subdivision"
+msgid "Ferrara"
+msgstr "Ferara"
+
+msgctxt "subdivision"
+msgid "Fier"
+msgstr "Fieris"
+
+msgctxt "subdivision"
+msgid "Fife"
+msgstr "Faifas"
+
+msgctxt "subdivision"
+msgid "Finistère"
+msgstr "Finisteras"
+
+msgctxt "subdivision"
+msgid "Fiorentino"
+msgstr "Fiorentinas"
+
+msgctxt "subdivision"
+msgid "Firenze"
+msgstr "Florencija"
+
+msgctxt "subdivision"
+msgid "Flevoland"
+msgstr "Flevolandas"
+
+msgctxt "subdivision"
+msgid "Flores"
+msgstr "Floresas"
+
+msgctxt "subdivision"
+msgid "Foggia"
+msgstr "Fodžija"
+
+msgctxt "subdivision"
+msgid "Free State"
+msgstr "Fristeitas (Laisvoji valstija)"
+
+msgctxt "subdivision"
+msgid "Fukui"
+msgstr "Fukujaus prefektūra"
+
+msgctxt "subdivision"
+msgid "Fukuoka"
+msgstr "Fukuokos prefektūra"
+
+msgctxt "subdivision"
+msgid "Fukushima"
+msgstr "Fukušimos prefektūra"
+
+msgctxt "subdivision"
+msgid "Füzuli"
+msgstr "Fizulis"
+
+msgctxt "subdivision"
+msgid "Fāryāb"
+msgstr "Farjabas"
+
+msgctxt "subdivision"
+msgid "Gabrovo"
+msgstr "Gabrovas"
+
+msgctxt "subdivision"
+msgid "Galway"
+msgstr "Golvėjaus grafystė"
+
+msgctxt "subdivision"
+msgid "Galápagos"
+msgstr "Galapagai"
+
+msgctxt "subdivision"
+msgid "Gamprin"
+msgstr "Gamprinas"
+
+msgctxt "subdivision"
+msgid "Gard"
+msgstr "Gardas"
+
+msgctxt "subdivision"
+msgid "Gauteng"
+msgstr "Gautengas"
+
+msgctxt "subdivision"
+msgid "Gaza"
+msgstr "Gasos provincija"
+
+msgctxt "subdivision"
+msgid "Gelderland"
+msgstr "Gelderlandas"
+
+msgctxt "subdivision"
+msgid "Genova"
+msgstr "Genuja"
+
+msgctxt "subdivision"
+msgid "Genève"
+msgstr "Ženeva"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "Džordžija"
+
+msgctxt "subdivision"
+msgid "Gers"
+msgstr "Žeras"
+
+msgctxt "subdivision"
+msgid "Ghanzi"
+msgstr "Ganzis"
+
+msgctxt "subdivision"
+msgid "Ghardaïa"
+msgstr "Gardajos vilaja"
+
+msgctxt "subdivision"
+msgid "Ghaznī"
+msgstr "Gaznis"
+
+msgctxt "subdivision"
+msgid "Ghāt"
+msgstr "Gato savivaldybė"
+
+msgctxt "subdivision"
+msgid "Gifu"
+msgstr "Gifu prefektūra"
+
+msgctxt "subdivision"
+msgid "Gilbert Islands"
+msgstr "Gilberto salos"
+
+msgctxt "subdivision"
+msgid "Gironde"
+msgstr "Žironda"
+
+msgctxt "subdivision"
+msgid "Gjirokastër"
+msgstr "Girokasteris"
+
+msgctxt "subdivision"
+msgid "Glasgow City"
+msgstr "Glazgo miestas"
+
+msgctxt "subdivision"
+msgid "Gloucestershire"
+msgstr "Gloučesteršyras"
+
+msgctxt "subdivision"
+msgid "Goiás"
+msgstr "Gojasas"
+
+msgctxt "subdivision"
+msgid "Gombe"
+msgstr "Gombės valstija"
+
+msgctxt "subdivision"
+msgid "Goranboy"
+msgstr "Goranbojus"
+
+msgctxt "subdivision"
+msgid "Gorizia"
+msgstr "Goricija"
+
+msgctxt "subdivision"
+msgid "Gorontalo"
+msgstr "Gorontalas"
+
+msgctxt "subdivision"
+msgid "Grad Zagreb"
+msgstr "Zagrebo miestas"
+
+msgctxt "subdivision"
+msgid "Granada"
+msgstr "Granados provincija"
+
+msgctxt "subdivision"
+msgid "Graubünden"
+msgstr "Graubiundenas"
+
+msgctxt "subdivision"
+msgid "Greenwich"
+msgstr "Grinvičas"
+
+msgctxt "subdivision"
+msgid "Grenadines"
+msgstr "Grenadinai"
+
+msgctxt "subdivision"
+msgid "Groningen"
+msgstr "Groningeno provincija"
+
+msgctxt "subdivision"
+msgid "Guadalajara"
+msgstr "Gvadalacharos provincija"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "Gvadelupė"
+
+msgctxt "subdivision"
+msgid "Guainía"
+msgstr "Guainija"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "Guamas"
+
+msgctxt "subdivision"
+msgid "Guanajuato"
+msgstr "Guanachuatas"
+
+msgctxt "subdivision"
+msgid "Guantánamo"
+msgstr "Guantanamas"
+
+msgctxt "subdivision"
+msgid "Guarda"
+msgstr "Gvardos apygarda"
+
+msgctxt "subdivision"
+msgid "Guatemala"
+msgstr "Gvatemala"
+
+msgctxt "subdivision"
+msgid "Guaviare"
+msgstr "Guavjarės departamentas"
+
+msgctxt "subdivision"
+msgid "Guayas"
+msgstr "Gvajas"
+
+msgctxt "subdivision"
+msgid "Guelma"
+msgstr "Gelmos vilaja"
+
+msgctxt "subdivision"
+msgid "Guerrero"
+msgstr "Gereras"
+
+msgctxt "subdivision"
+msgid "Gulf"
+msgstr "Įlanka"
+
+msgctxt "subdivision"
+msgid "Gunma"
+msgstr "Gunmos prefektūra"
+
+msgctxt "subdivision"
+msgid "Guria"
+msgstr "Goris"
+
+msgctxt "subdivision"
+msgid "Guárico"
+msgstr "Guarikas"
+
+msgctxt "subdivision"
+msgid "Gwynedd"
+msgstr "Gvinetas"
+
+msgctxt "subdivision"
+msgid "Göyçay"
+msgstr "Goičiajus"
+
+msgctxt "subdivision"
+msgid "Gədəbəy"
+msgstr "Gadabajus"
+
+msgctxt "subdivision"
+msgid "Gəncə"
+msgstr "Gendžė"
+
+msgctxt "subdivision"
+msgid "Hacıqabul"
+msgstr "Hajigabulis"
+
+msgctxt "subdivision"
+msgid "Hainaut"
+msgstr "Henas"
+
+msgctxt "subdivision"
+msgid "Halton"
+msgstr "Haltonas"
+
+msgctxt "subdivision"
+msgid "Hamburg"
+msgstr "Hamburgas"
+
+msgctxt "subdivision"
+msgid "Hampshire"
+msgstr "Hempšyras"
+
+msgctxt "subdivision"
+msgid "Harare"
+msgstr "Hararė"
+
+msgctxt "subdivision"
+msgid "Harjumaa"
+msgstr "Harju apskritis"
+
+msgctxt "subdivision"
+msgid "Hartlepool"
+msgstr "Hartlpulis"
+
+msgctxt "subdivision"
+msgid "Haskovo"
+msgstr "Chaskovas"
+
+msgctxt "subdivision"
+msgid "Haut-Mbomou"
+msgstr "Aukštutinis Mbomu"
+
+msgctxt "subdivision"
+msgid "Haut-Ogooué"
+msgstr "Aukštutinės Ogovės provincija"
+
+msgctxt "subdivision"
+msgid "Haut-Rhin"
+msgstr "Aukštutinis Reinas"
+
+msgctxt "subdivision"
+msgid "Haute-Corse"
+msgstr "Aukštutinė Korsika"
+
+msgctxt "subdivision"
+msgid "Haute-Garonne"
+msgstr "Aukštutinė Garona"
+
+msgctxt "subdivision"
+msgid "Haute-Kotto"
+msgstr "Aukštutinis Kotas"
+
+msgctxt "subdivision"
+msgid "Haute-Loire"
+msgstr "Aukštutinė Luara"
+
+msgctxt "subdivision"
+msgid "Haute-Marne"
+msgstr "Aukštutinė Marna"
+
+msgctxt "subdivision"
+msgid "Haute-Savoie"
+msgstr "Aukštutinė Savoja"
+
+msgctxt "subdivision"
+msgid "Haute-Saône"
+msgstr "Aukštutinė Sona"
+
+msgctxt "subdivision"
+msgid "Haute-Vienne"
+msgstr "Aukštutinė Vjena"
+
+msgctxt "subdivision"
+msgid "Hautes-Alpes"
+msgstr "Aukštutinės Alpės"
+
+msgctxt "subdivision"
+msgid "Hautes-Pyrénées"
+msgstr "Aukštutiniai Pirėnai"
+
+msgctxt "subdivision"
+msgid "Hauts-de-Seine"
+msgstr "Aukštutinė Sena"
+
+msgctxt "subdivision"
+msgid "Havlíčkův Brod"
+msgstr "Havličkūv Brodas"
+
+msgctxt "subdivision"
+msgid "Hawaii"
+msgstr "Havajai"
+
+msgctxt "subdivision"
+msgid "Helmand"
+msgstr "Helmandas"
+
+msgctxt "subdivision"
+msgid "Hentiy"
+msgstr "Chento provincija"
+
+msgctxt "subdivision"
+msgid "Hertfordshire"
+msgstr "Hertfordšyras"
+
+msgctxt "subdivision"
+msgid "Herāt"
+msgstr "Heratas"
+
+msgctxt "subdivision"
+msgid "Hessen"
+msgstr "Hesenas"
+
+msgctxt "subdivision"
+msgid "Hidalgo"
+msgstr "Idalgas"
+
+msgctxt "subdivision"
+msgid "Highland"
+msgstr "Hailendas"
+
+msgctxt "subdivision"
+msgid "Hiiumaa"
+msgstr "Hyjuma"
+
+msgctxt "subdivision"
+msgid "Hiroshima"
+msgstr "Hirosimos prefektūra"
+
+msgctxt "subdivision"
+msgid "Hodonín"
+msgstr "Hodonynas"
+
+msgctxt "subdivision"
+msgid "Hokkaido"
+msgstr "Hokaido prefektūra"
+
+msgctxt "subdivision"
+msgid "Houaphan"
+msgstr "Houafanas"
+
+msgctxt "subdivision"
+msgid "Hovd"
+msgstr "Chobdo provincija"
+
+msgctxt "subdivision"
+msgid "Hovedstaden"
+msgstr "Hovedstadenas"
+
+msgctxt "subdivision"
+msgid "Huancavelica"
+msgstr "Huankavelikos regionas"
+
+msgctxt "subdivision"
+msgid "Huelva"
+msgstr "Huelvos provincija"
+
+msgctxt "subdivision"
+msgid "Huesca"
+msgstr "Hueskos provincija"
+
+msgctxt "subdivision"
+msgid "Huila"
+msgstr "Uila"
+
+msgctxt "subdivision"
+msgid "Hyogo"
+msgstr "Hiogo prefektūra"
+
+msgctxt "subdivision"
+msgid "Hérault"
+msgstr "Heras"
+
+msgctxt "subdivision"
+msgid "Ibaraki"
+msgstr "Ibarakio prefektūra"
+
+msgctxt "subdivision"
+msgid "Ica"
+msgstr "Ikos regionas"
+
+msgctxt "subdivision"
+msgid "Ida-Virumaa"
+msgstr "Rytų Viru apskritis"
+
+msgctxt "subdivision"
+msgid "Idaho"
+msgstr "Aidahas"
+
+msgctxt "subdivision"
+msgid "Ille-et-Vilaine"
+msgstr "Ilis ir Vilenas"
+
+msgctxt "subdivision"
+msgid "Illinois"
+msgstr "Ilinojus"
+
+msgctxt "subdivision"
+msgid "Illizi"
+msgstr "Ilizio vilaja"
+
+msgctxt "subdivision"
+msgid "Imo"
+msgstr "Imo valstija"
+
+msgctxt "subdivision"
+msgid "Imperia"
+msgstr "Imperija"
+
+msgctxt "subdivision"
+msgid "Indre"
+msgstr "Endras"
+
+msgctxt "subdivision"
+msgid "Indre-et-Loire"
+msgstr "Endras ir Luara"
+
+msgctxt "subdivision"
+msgid "Inhambane"
+msgstr "Injambanės provincija"
+
+msgctxt "subdivision"
+msgid "Inverclyde"
+msgstr "Inverklaidas"
+
+msgctxt "subdivision"
+msgid "Iowa"
+msgstr "Ajova"
+
+msgctxt "subdivision"
+msgid "Isernia"
+msgstr "Izernija"
+
+msgctxt "subdivision"
+msgid "Ishikawa"
+msgstr "Išikavos prefektūra"
+
+msgctxt "subdivision"
+msgid "Islamabad"
+msgstr "Islamabado sostinės teritorija"
+
+msgctxt "subdivision"
+msgid "Isle of Wight"
+msgstr "Vaito sala"
+
+msgctxt "subdivision"
+msgid "Istarska županija"
+msgstr "Istros apskritis"
+
+msgctxt "subdivision"
+msgid "Isère"
+msgstr "Izeras"
+
+msgctxt "subdivision"
+msgid "Iwate"
+msgstr "Ivatės prefektūra"
+
+msgctxt "subdivision"
+msgid "Jablonec nad Nisou"
+msgstr "Jablonecas prie Nisos"
+
+msgctxt "subdivision"
+msgid "Jakarta Raya"
+msgstr "Džakarta"
+
+msgctxt "subdivision"
+msgid "Jalisco"
+msgstr "Chaliskas"
+
+msgctxt "subdivision"
+msgid "Jambi"
+msgstr "Džambis"
+
+msgctxt "subdivision"
+msgid "Jawa"
+msgstr "Java"
+
+msgctxt "subdivision"
+msgid "Jawa Barat"
+msgstr "Vakarų Java"
+
+msgctxt "subdivision"
+msgid "Jawa Tengah"
+msgstr "Vidurio Java"
+
+msgctxt "subdivision"
+msgid "Jawa Timur"
+msgstr "Rytų Java"
+
+msgctxt "subdivision"
+msgid "Jaén"
+msgstr "Chaeno provincija"
+
+msgctxt "subdivision"
+msgid "Jigawa"
+msgstr "Džigavos valstija"
+
+msgctxt "subdivision"
+msgid "Jihomoravský kraj"
+msgstr "Pietų Moravijos kraštas"
+
+msgctxt "subdivision"
+msgid "Jihočeský kraj"
+msgstr "Pietų Čekijos kraštas"
+
+msgctxt "subdivision"
+msgid "Jijel"
+msgstr "Džidželio vilaja"
+
+msgctxt "subdivision"
+msgid "Jindřichův Hradec"
+msgstr "Jindržichūv Hradecas"
+
+msgctxt "subdivision"
+msgid "Jičín"
+msgstr "Jičynas"
+
+msgctxt "subdivision"
+msgid "Johnston Atoll"
+msgstr "Džonstono atolas"
+
+msgctxt "subdivision"
+msgid "Johor"
+msgstr "Džohoro sultonatas"
+
+msgctxt "subdivision"
+msgid "Jujuy"
+msgstr "Žužujus"
+
+msgctxt "subdivision"
+msgid "Järvamaa"
+msgstr "Jervos apskritis"
+
+msgctxt "subdivision"
+msgid "Jõgevamaa"
+msgstr "Jegevos apskritis"
+
+msgctxt "subdivision"
+msgid "Kachin"
+msgstr "Kačinų valstija"
+
+msgctxt "subdivision"
+msgid "Kaduna"
+msgstr "Kadunos valstija"
+
+msgctxt "subdivision"
+msgid "Kagawa"
+msgstr "Kagavos prefektūra"
+
+msgctxt "subdivision"
+msgid "Kagoshima"
+msgstr "Kagošimos prefektūra"
+
+msgctxt "subdivision"
+msgid "Kalasin"
+msgstr "Kalasinas"
+
+msgctxt "subdivision"
+msgid "Kalimantan"
+msgstr "Kalimantanas"
+
+msgctxt "subdivision"
+msgid "Kalimantan Barat"
+msgstr "Vakarų Kalimantanas"
+
+msgctxt "subdivision"
+msgid "Kalimantan Selatan"
+msgstr "Pietų Kalimantanas"
+
+msgctxt "subdivision"
+msgid "Kalimantan Tengah"
+msgstr "Centrinis Kalimantanas"
+
+msgctxt "subdivision"
+msgid "Kalimantan Timur"
+msgstr "Rytų Kalimantanas"
+
+msgctxt "subdivision"
+msgid "Kaluzhskaya oblast'"
+msgstr "Kalugos sritis"
+
+msgctxt "subdivision"
+msgid "Kamchatskiy kray"
+msgstr "Kamčiatkos kraštas"
+
+msgctxt "subdivision"
+msgid "Kanagawa"
+msgstr "Kanagavos prefektūra"
+
+msgctxt "subdivision"
+msgid "Kandahār"
+msgstr "Kandaharas"
+
+msgctxt "subdivision"
+msgid "Kano"
+msgstr "Kano valstija"
+
+msgctxt "subdivision"
+msgid "Kansas"
+msgstr "Kanzasas"
+
+msgctxt "subdivision"
+msgid "Karachayevo-Cherkesskaya Respublika"
+msgstr "Karačiajų Čerkesijos Respublika"
+
+msgctxt "subdivision"
+msgid "Kardzhali"
+msgstr "Kerdžalai"
+
+msgctxt "subdivision"
+msgid "Karlovarský kraj"
+msgstr "Karlovi Varų kraštas"
+
+msgctxt "subdivision"
+msgid "Karlovačka županija"
+msgstr "Karlovaco apskritis"
+
+msgctxt "subdivision"
+msgid "Karlovy Vary"
+msgstr "Karlovi Varai"
+
+msgctxt "subdivision"
+msgid "Karviná"
+msgstr "Karvina"
+
+msgctxt "subdivision"
+msgid "Kasungu"
+msgstr "Kasungus"
+
+msgctxt "subdivision"
+msgid "Katsina"
+msgstr "Kacinos valstija"
+
+msgctxt "subdivision"
+msgid "Kayah"
+msgstr "Kajahų valstija"
+
+msgctxt "subdivision"
+msgid "Kayin"
+msgstr "Kajinų valstija"
+
+msgctxt "subdivision"
+msgid "Kebbi"
+msgstr "Kebi valstija"
+
+msgctxt "subdivision"
+msgid "Kedah"
+msgstr "Kedaho sultonatas"
+
+msgctxt "subdivision"
+msgid "Kelantan"
+msgstr "Kelantano sultonatas"
+
+msgctxt "subdivision"
+msgid "Kent"
+msgstr "Kentas"
+
+msgctxt "subdivision"
+msgid "Kentucky"
+msgstr "Kentukis"
+
+msgctxt "subdivision"
+msgid "Kepulauan Riau"
+msgstr "Riau Salos"
+
+msgctxt "subdivision"
+msgid "Kerry"
+msgstr "Kerio grafystė"
+
+msgctxt "subdivision"
+msgid "Kgalagadi"
+msgstr "Kgalagadis"
+
+msgctxt "subdivision"
+msgid "Kgatleng"
+msgstr "Kgatlengas"
+
+msgctxt "subdivision"
+msgid "Khammouan"
+msgstr "Khamouanas"
+
+msgctxt "subdivision"
+msgid "Khatlon"
+msgstr "Chatlono provincija"
+
+msgctxt "subdivision"
+msgid "Khenchela"
+msgstr "Chenšelos vilaja"
+
+msgctxt "subdivision"
+msgid "Kildare"
+msgstr "Kildero grafystė"
+
+msgctxt "subdivision"
+msgid "Kilkenny"
+msgstr "Kilkenio grafystė"
+
+msgctxt "subdivision"
+msgid "Kinshasa"
+msgstr "Kinšasa"
+
+msgctxt "subdivision"
+msgid "Kirklees"
+msgstr "Kirklis"
+
+msgctxt "subdivision"
+msgid "Kié-Ntem"
+msgstr "Ke Ntemo provincija"
+
+msgctxt "subdivision"
+msgid "Kladno"
+msgstr "Kladnas"
+
+msgctxt "subdivision"
+msgid "Klatovy"
+msgstr "Klatovai"
+
+msgctxt "subdivision"
+msgid "Kochi"
+msgstr "Kočio prefektūra"
+
+msgctxt "subdivision"
+msgid "Kogi"
+msgstr "Kogi valstija"
+
+msgctxt "subdivision"
+msgid "Kolín"
+msgstr "Kolynas"
+
+msgctxt "subdivision"
+msgid "Komi, Respublika"
+msgstr "Komija, Respublika"
+
+msgctxt "subdivision"
+msgid "Koprivničko-križevačka županija"
+msgstr "Koprivnica-Križevcai"
+
+msgctxt "subdivision"
+msgid "Koror"
+msgstr "Kororas"
+
+msgctxt "subdivision"
+msgid "Korçë"
+msgstr "Korčė"
+
+msgctxt "subdivision"
+msgid "Kotayk'"
+msgstr "Kotaikas"
+
+msgctxt "subdivision"
+msgid "Kouilou"
+msgstr "Kvilu"
+
+msgctxt "subdivision"
+msgid "Košický kraj"
+msgstr "Košicės kraštas"
+
+msgctxt "subdivision"
+msgid "Krapinsko-zagorska županija"
+msgstr "Krapina-Zagorjė"
+
+msgctxt "subdivision"
+msgid "Královéhradecký kraj"
+msgstr "Hradec Kralovės kraštas"
+
+msgctxt "subdivision"
+msgid "Kukës"
+msgstr "Kukesis"
+
+msgctxt "subdivision"
+msgid "Kumamoto"
+msgstr "Kumamoto prefektūra"
+
+msgctxt "subdivision"
+msgid "Kutná Hora"
+msgstr "Kutna Hora"
+
+msgctxt "subdivision"
+msgid "Kwara"
+msgstr "Kvaros valstija"
+
+msgctxt "subdivision"
+msgid "Kwazulu-Natal"
+msgstr "Kvazulu-Natalis"
+
+msgctxt "subdivision"
+msgid "Kweneng"
+msgstr "Kvenengas"
+
+msgctxt "subdivision"
+msgid "Kyoto"
+msgstr "Kioto prefektūra"
+
+msgctxt "subdivision"
+msgid "Kyustendil"
+msgstr "Kiustendilas"
+
+msgctxt "subdivision"
+msgid "Kärnten"
+msgstr "Karintija"
+
+msgctxt "subdivision"
+msgid "Kürdəmir"
+msgstr "Kiurdamiras"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "Kabulas"
+
+msgctxt "subdivision"
+msgid "Kāpīsā"
+msgstr "Kapisa"
+
+msgctxt "subdivision"
+msgid "Kəlbəcər"
+msgstr "Kalbadžaras"
+
+msgctxt "subdivision"
+msgid "La Guajira"
+msgstr "Guachiros departamentas"
+
+msgctxt "subdivision"
+msgid "La Libertad"
+msgstr "La Libertado regionas"
+
+msgctxt "subdivision"
+msgid "La Massana"
+msgstr "La Masanos parapija"
+
+msgctxt "subdivision"
+msgid "La Paz"
+msgstr "La Paso departamentas"
+
+msgctxt "subdivision"
+msgid "La Rioja"
+msgstr "La Riochos provincija"
+
+msgctxt "subdivision"
+msgid "La Spezia"
+msgstr "Specija"
+
+msgctxt "subdivision"
+msgid "Laghmān"
+msgstr "Lagmanas"
+
+msgctxt "subdivision"
+msgid "Laghouat"
+msgstr "Laguato vilaja"
+
+msgctxt "subdivision"
+msgid "Lagos"
+msgstr "Lagoso valstija"
+
+msgctxt "subdivision"
+msgid "Lakshadweep"
+msgstr "Lakšadvipa"
+
+msgctxt "subdivision"
+msgid "Lambayeque"
+msgstr "Lambajekės regionas"
+
+msgctxt "subdivision"
+msgid "Lampang"
+msgstr "Lampangas"
+
+msgctxt "subdivision"
+msgid "Lampung"
+msgstr "Lampungas"
+
+msgctxt "subdivision"
+msgid "Lancashire"
+msgstr "Lankašyras"
+
+msgctxt "subdivision"
+msgid "Landes"
+msgstr "Landai"
+
+msgctxt "subdivision"
+msgid "Laois"
+msgstr "Laoišo grafystė"
+
+msgctxt "subdivision"
+msgid "Las Palmas"
+msgstr "Las Palmo provincija"
+
+msgctxt "subdivision"
+msgid "Lavalleja"
+msgstr "Lavaljecha"
+
+msgctxt "subdivision"
+msgid "Lazio"
+msgstr "Lacijus"
+
+msgctxt "subdivision"
+msgid "Laçın"
+msgstr "Lačinas"
+
+msgctxt "subdivision"
+msgid "Lecce"
+msgstr "Lečė"
+
+msgctxt "subdivision"
+msgid "Leeds"
+msgstr "Lydsas"
+
+msgctxt "subdivision"
+msgid "Leicester"
+msgstr "Leičesteris"
+
+msgctxt "subdivision"
+msgid "Leicestershire"
+msgstr "Leičesteršyras"
+
+msgctxt "subdivision"
+msgid "Leinster"
+msgstr "Lensteris"
+
+msgctxt "subdivision"
+msgid "Leiria"
+msgstr "Leirijos apygarda"
+
+msgctxt "subdivision"
+msgid "Leitrim"
+msgstr "Leitrimo grafystė"
+
+msgctxt "subdivision"
+msgid "Lerik"
+msgstr "Lerikas"
+
+msgctxt "subdivision"
+msgid "Lezhë"
+msgstr "Ležė"
+
+msgctxt "subdivision"
+msgid "León"
+msgstr "Leono provincija"
+
+msgctxt "subdivision"
+msgid "Lhuentse"
+msgstr "Lhuncė"
+
+msgctxt "subdivision"
+msgid "Liberec"
+msgstr "Liberecas"
+
+msgctxt "subdivision"
+msgid "Liberecký kraj"
+msgstr "Libereco kraštas"
+
+msgctxt "subdivision"
+msgid "Libertador General Bernardo O'Higgins"
+msgstr "Išvaduotojo Generolo Bernardo O'Higinso regionas"
+
+msgctxt "subdivision"
+msgid "Liguria"
+msgstr "Ligūrija"
+
+msgctxt "subdivision"
+msgid "Likouala"
+msgstr "Likuala"
+
+msgctxt "subdivision"
+msgid "Lilongwe"
+msgstr "Lilongvė"
+
+msgctxt "subdivision"
+msgid "Limburg"
+msgstr "Limburgas"
+
+msgctxt "subdivision"
+msgid "Limerick"
+msgstr "Limeriko grafystė"
+
+msgctxt "subdivision"
+msgid "Limpopo"
+msgstr "Limpopas"
+
+msgctxt "subdivision"
+msgid "Limón"
+msgstr "Limonas"
+
+msgctxt "subdivision"
+msgid "Lincolnshire"
+msgstr "Linkolnšyras"
+
+msgctxt "subdivision"
+msgid "Line Islands"
+msgstr "Linijinės salos"
+
+msgctxt "subdivision"
+msgid "Lisboa"
+msgstr "Lisabona"
+
+msgctxt "subdivision"
+msgid "Liverpool"
+msgstr "Liverpulis"
+
+msgctxt "subdivision"
+msgid "Livorno"
+msgstr "Livornas"
+
+msgctxt "subdivision"
+msgid "Ličko-senjska županija"
+msgstr "Lika-Senis"
+
+msgctxt "subdivision"
+msgid "Ljubljana"
+msgstr "Liubliana"
+
+msgctxt "subdivision"
+msgid "Lobaye"
+msgstr "Lobajė"
+
+msgctxt "subdivision"
+msgid "Loir-et-Cher"
+msgstr "Luara ir Šeras"
+
+msgctxt "subdivision"
+msgid "Loire"
+msgstr "Luara"
+
+msgctxt "subdivision"
+msgid "Loire-Atlantique"
+msgstr "Atlanto Luara"
+
+msgctxt "subdivision"
+msgid "Loiret"
+msgstr "Luarė"
+
+msgctxt "subdivision"
+msgid "Loja"
+msgstr "Locha"
+
+msgctxt "subdivision"
+msgid "Lombardia"
+msgstr "Lombardija"
+
+msgctxt "subdivision"
+msgid "London, City of"
+msgstr "Londonas (miestas)"
+
+msgctxt "subdivision"
+msgid "Longford"
+msgstr "Longfordo grafystė"
+
+msgctxt "subdivision"
+msgid "Lop Buri"
+msgstr "Lopburi"
+
+msgctxt "subdivision"
+msgid "Loreto"
+msgstr "Loreto regionas"
+
+msgctxt "subdivision"
+msgid "Los Lagos"
+msgstr "Los Lagos regionas"
+
+msgctxt "subdivision"
+msgid "Los Ríos"
+msgstr "Los Riosas"
+
+msgctxt "subdivision"
+msgid "Lot"
+msgstr "Lo"
+
+msgctxt "subdivision"
+msgid "Lot-et-Garonne"
+msgstr "Lo ir Garona"
+
+msgctxt "subdivision"
+msgid "Louang Namtha"
+msgstr "Loung Namthas"
+
+msgctxt "subdivision"
+msgid "Louangphabang"
+msgstr "Louangfabangas"
+
+msgctxt "subdivision"
+msgid "Louisiana"
+msgstr "Luiziana"
+
+msgctxt "subdivision"
+msgid "Louth"
+msgstr "Louto grafystė"
+
+msgctxt "subdivision"
+msgid "Lovech"
+msgstr "Lovečas"
+
+msgctxt "subdivision"
+msgid "Lozère"
+msgstr "Lozeras"
+
+msgctxt "subdivision"
+msgid "Lubelskie"
+msgstr "Liublino vaivadija"
+
+msgctxt "subdivision"
+msgid "Lubombo"
+msgstr "Lobamba"
+
+msgctxt "subdivision"
+msgid "Lubuskie"
+msgstr "Liubušo vaivadija"
+
+msgctxt "subdivision"
+msgid "Luton"
+msgstr "Lutonas"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Liuksemburgas"
+
+msgctxt "subdivision"
+msgid "Luzern"
+msgstr "Liucerna"
+
+msgctxt "subdivision"
+msgid "Lääne-Virumaa"
+msgstr "Vakarų Viru apskritis"
+
+msgctxt "subdivision"
+msgid "Läänemaa"
+msgstr "Lenės apskritis"
+
+msgctxt "subdivision"
+msgid "Lékoumou"
+msgstr "Lekumu"
+
+msgctxt "subdivision"
+msgid "Léraba"
+msgstr "Leraba"
+
+msgctxt "subdivision"
+msgid "Lənkəran"
+msgstr "Lenkoranė"
+
+msgctxt "subdivision"
+msgid "Machinga"
+msgstr "Mačinga"
+
+msgctxt "subdivision"
+msgid "Madang"
+msgstr "Madangas"
+
+msgctxt "subdivision"
+msgid "Madhya Pradesh"
+msgstr "Madhja Pradešas"
+
+msgctxt "subdivision"
+msgid "Madre de Dios"
+msgstr "Madre de Dios regionas"
+
+msgctxt "subdivision"
+msgid "Madrid"
+msgstr "Madridas"
+
+msgctxt "subdivision"
+msgid "Madrid, Comunidad de"
+msgstr "Madrido regionas"
+
+msgctxt "subdivision"
+msgid "Mae Hong Son"
+msgstr "Mehongsonas"
+
+msgctxt "subdivision"
+msgid "Magdalena"
+msgstr "Magdalenos departamentas"
+
+msgctxt "subdivision"
+msgid "Magway"
+msgstr "Magvajaus provincija"
+
+msgctxt "subdivision"
+msgid "Maine"
+msgstr "Meinas"
+
+msgctxt "subdivision"
+msgid "Maine-et-Loire"
+msgstr "Menas ir Luara"
+
+msgctxt "subdivision"
+msgid "Maio"
+msgstr "Majo sala"
+
+msgctxt "subdivision"
+msgid "Majuro"
+msgstr "Madžūras"
+
+msgctxt "subdivision"
+msgid "Malange"
+msgstr "Malanje"
+
+msgctxt "subdivision"
+msgid "Maldonado"
+msgstr "Maldonadas"
+
+msgctxt "subdivision"
+msgid "Male"
+msgstr "Malė"
+
+msgctxt "subdivision"
+msgid "Mali"
+msgstr "Malis"
+
+msgctxt "subdivision"
+msgid "Maluku"
+msgstr "Molukai"
+
+msgctxt "subdivision"
+msgid "Maluku Utara"
+msgstr "Šiaurės Molukai"
+
+msgctxt "subdivision"
+msgid "Manabí"
+msgstr "Manabi"
+
+msgctxt "subdivision"
+msgid "Managua"
+msgstr "Managva"
+
+msgctxt "subdivision"
+msgid "Manatuto"
+msgstr "Manatutu"
+
+msgctxt "subdivision"
+msgid "Manche"
+msgstr "Manšas"
+
+msgctxt "subdivision"
+msgid "Manchester"
+msgstr "Mančesteris"
+
+msgctxt "subdivision"
+msgid "Mandalay"
+msgstr "Mandalajaus provincija"
+
+msgctxt "subdivision"
+msgid "Mangochi"
+msgstr "Mangočis"
+
+msgctxt "subdivision"
+msgid "Manica"
+msgstr "Manikos provincija"
+
+msgctxt "subdivision"
+msgid "Manicaland"
+msgstr "Manikija"
+
+msgctxt "subdivision"
+msgid "Manipur"
+msgstr "Manipūras"
+
+msgctxt "subdivision"
+msgid "Manus"
+msgstr "Manusas"
+
+msgctxt "subdivision"
+msgid "Maputo"
+msgstr "Maputu provincija"
+
+msgctxt "subdivision"
+msgid "Maradi"
+msgstr "Maradžio departamentas"
+
+msgctxt "subdivision"
+msgid "Maranhão"
+msgstr "Maranjanas"
+
+msgctxt "subdivision"
+msgid "Marche"
+msgstr "Markė"
+
+msgctxt "subdivision"
+msgid "Marne"
+msgstr "Marna"
+
+msgctxt "subdivision"
+msgid "Marowijne"
+msgstr "Maroveino apygarda"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "Martinika"
+
+msgctxt "subdivision"
+msgid "Masallı"
+msgstr "Masalis"
+
+msgctxt "subdivision"
+msgid "Mascara"
+msgstr "Maskaros vilaja"
+
+msgctxt "subdivision"
+msgid "Mashonaland Central"
+msgstr "Vidurio Mašonija"
+
+msgctxt "subdivision"
+msgid "Mashonaland East"
+msgstr "Rytų Mašonija"
+
+msgctxt "subdivision"
+msgid "Mashonaland West"
+msgstr "Vakarų Mašonija"
+
+msgctxt "subdivision"
+msgid "Massachusetts"
+msgstr "Masačusetsas"
+
+msgctxt "subdivision"
+msgid "Masvingo"
+msgstr "Masvingas"
+
+msgctxt "subdivision"
+msgid "Matabeleland North"
+msgstr "Šiaurės Matabelija"
+
+msgctxt "subdivision"
+msgid "Matabeleland South"
+msgstr "Pietų Matabelija"
+
+msgctxt "subdivision"
+msgid "Mato Grosso"
+msgstr "Mato Grosas"
+
+msgctxt "subdivision"
+msgid "Mato Grosso do Sul"
+msgstr "Pietų Mato Grosas"
+
+msgctxt "subdivision"
+msgid "Maule"
+msgstr "Maulis"
+
+msgctxt "subdivision"
+msgid "Mauren"
+msgstr "Maurenas"
+
+msgctxt "subdivision"
+msgid "Mayenne"
+msgstr "Majenas"
+
+msgctxt "subdivision"
+msgid "Mayo"
+msgstr "Majaus grafystė"
+
+msgctxt "subdivision"
+msgid "Mayotte"
+msgstr "Majotas"
+
+msgctxt "subdivision"
+msgid "Mazowieckie"
+msgstr "Mazovijos vaivadija"
+
+msgctxt "subdivision"
+msgid "Małopolskie"
+msgstr "Mažosios Lenkijos vaivadija"
+
+msgctxt "subdivision"
+msgid "Mbomou"
+msgstr "Mbomu"
+
+msgctxt "subdivision"
+msgid "Mchinji"
+msgstr "Mčinjis"
+
+msgctxt "subdivision"
+msgid "Meath"
+msgstr "Myto grafystė"
+
+msgctxt "subdivision"
+msgid "Mecklenburg-Vorpommern"
+msgstr "Meklenburgas-Pomeranija"
+
+msgctxt "subdivision"
+msgid "Medway"
+msgstr "Medvėjus"
+
+msgctxt "subdivision"
+msgid "Melaka"
+msgstr "Malaka"
+
+msgctxt "subdivision"
+msgid "Melekeok"
+msgstr "Melekeokas"
+
+msgctxt "subdivision"
+msgid "Melilla"
+msgstr "Melilja"
+
+msgctxt "subdivision"
+msgid "Messina"
+msgstr "Mesina"
+
+msgctxt "subdivision"
+msgid "Meta"
+msgstr "Narinjas"
+
+msgctxt "subdivision"
+msgid "Meurthe-et-Moselle"
+msgstr "Merta ir Mozelis"
+
+msgctxt "subdivision"
+msgid "Meuse"
+msgstr "Mezas"
+
+msgctxt "subdivision"
+msgid "Međimurska županija"
+msgstr "Medžimurjės apskritis"
+
+msgctxt "subdivision"
+msgid "Michigan"
+msgstr "Mičiganas"
+
+msgctxt "subdivision"
+msgid "Middlesbrough"
+msgstr "Midlsbras"
+
+msgctxt "subdivision"
+msgid "Midlands"
+msgstr "Midlandsas"
+
+msgctxt "subdivision"
+msgid "Midlothian"
+msgstr "Midlotianas"
+
+msgctxt "subdivision"
+msgid "Midtjylland"
+msgstr "Midlandsas"
+
+msgctxt "subdivision"
+msgid "Mie"
+msgstr "Mijės prefektūra"
+
+msgctxt "subdivision"
+msgid "Mila"
+msgstr "Milos vilaja"
+
+msgctxt "subdivision"
+msgid "Milano"
+msgstr "Milanas"
+
+msgctxt "subdivision"
+msgid "Milne Bay"
+msgstr "Milne Bėjus"
+
+msgctxt "subdivision"
+msgid "Milton Keynes"
+msgstr "Milton Keinas"
+
+msgctxt "subdivision"
+msgid "Minas Gerais"
+msgstr "Minas Žeraisas"
+
+msgctxt "subdivision"
+msgid "Mingəçevir"
+msgstr "Mingačeviras"
+
+msgctxt "subdivision"
+msgid "Minnesota"
+msgstr "Minesota"
+
+msgctxt "subdivision"
+msgid "Misiones"
+msgstr "Misionesas"
+
+msgctxt "subdivision"
+msgid "Mississippi"
+msgstr "Misisipė"
+
+msgctxt "subdivision"
+msgid "Missouri"
+msgstr "Misūris"
+
+msgctxt "subdivision"
+msgid "Miyagi"
+msgstr "Mijagio prefektūra"
+
+msgctxt "subdivision"
+msgid "Miyazaki"
+msgstr "Mijadzakio prefektūra"
+
+msgctxt "subdivision"
+msgid "Mizoram"
+msgstr "Mizoramas"
+
+msgctxt "subdivision"
+msgid "Mişrātah"
+msgstr "Misratos savivaldybė"
+
+msgctxt "subdivision"
+msgid "Mladá Boleslav"
+msgstr "Mlada Boleslavas"
+
+msgctxt "subdivision"
+msgid "Molise"
+msgstr "Molizė"
+
+msgctxt "subdivision"
+msgid "Mon"
+msgstr "Monų valstija"
+
+msgctxt "subdivision"
+msgid "Monaghan"
+msgstr "Monachano grafystė"
+
+msgctxt "subdivision"
+msgid "Monastir"
+msgstr "Monastyras"
+
+msgctxt "subdivision"
+msgid "Monggar"
+msgstr "Mongaras"
+
+msgctxt "subdivision"
+msgid "Montevideo"
+msgstr "Montevidėjas"
+
+msgctxt "subdivision"
+msgid "Moquegua"
+msgstr "Mokegvos regionas"
+
+msgctxt "subdivision"
+msgid "Moravskoslezský kraj"
+msgstr "Moravijos-Silezijos kraštas"
+
+msgctxt "subdivision"
+msgid "Moray"
+msgstr "Morėjus"
+
+msgctxt "subdivision"
+msgid "Morbihan"
+msgstr "Morbijanas"
+
+msgctxt "subdivision"
+msgid "Morelos"
+msgstr "Moreliosas"
+
+msgctxt "subdivision"
+msgid "Morobe"
+msgstr "Morobis"
+
+msgctxt "subdivision"
+msgid "Moselle"
+msgstr "Mozelis"
+
+msgctxt "subdivision"
+msgid "Moskva"
+msgstr "Maskva"
+
+msgctxt "subdivision"
+msgid "Most"
+msgstr "Mostas"
+
+msgctxt "subdivision"
+msgid "Mostaganem"
+msgstr "Mostaganemo vilaja"
+
+msgctxt "subdivision"
+msgid "Mosteiros"
+msgstr "Mosteirosas"
+
+msgctxt "subdivision"
+msgid "Moyen-Ogooué"
+msgstr "Viduriniosios Ogovės provincija"
+
+msgctxt "subdivision"
+msgid "Mukdahan"
+msgstr "Mukdahanas"
+
+msgctxt "subdivision"
+msgid "Mulanje"
+msgstr "Mulanjė"
+
+msgctxt "subdivision"
+msgid "Munster"
+msgstr "Mansteris"
+
+msgctxt "subdivision"
+msgid "Murcia"
+msgstr "Mursija"
+
+msgctxt "subdivision"
+msgid "Murcia, Región de"
+msgstr "Mursijos regionas"
+
+msgctxt "subdivision"
+msgid "Murzuq"
+msgstr "Murzuko savivaldybė"
+
+msgctxt "subdivision"
+msgid "Mwanza"
+msgstr "Mvanza"
+
+msgctxt "subdivision"
+msgid "Málaga"
+msgstr "Malagos provincija"
+
+msgctxt "subdivision"
+msgid "Médéa"
+msgstr "Medėjos vilaja"
+
+msgctxt "subdivision"
+msgid "Mérida"
+msgstr "Merida"
+
+msgctxt "subdivision"
+msgid "Mělník"
+msgstr "Mėlnikas"
+
+msgctxt "subdivision"
+msgid "Naama"
+msgstr "Naamos vilaja"
+
+msgctxt "subdivision"
+msgid "Naftalan"
+msgstr "Naftalanas"
+
+msgctxt "subdivision"
+msgid "Nagano"
+msgstr "Nagano prefektūra"
+
+msgctxt "subdivision"
+msgid "Nagasaki"
+msgstr "Nagasakio prefektūra"
+
+msgctxt "subdivision"
+msgid "Namur"
+msgstr "Namiūras"
+
+msgctxt "subdivision"
+msgid "Nan"
+msgstr "Nanas"
+
+msgctxt "subdivision"
+msgid "Nana-Mambéré"
+msgstr "Nana-Mamberė"
+
+msgctxt "subdivision"
+msgid "Napo"
+msgstr "Napas"
+
+msgctxt "subdivision"
+msgid "Napoli"
+msgstr "Neapolis"
+
+msgctxt "subdivision"
+msgid "Nara"
+msgstr "Naros prefektūra"
+
+msgctxt "subdivision"
+msgid "Narathiwat"
+msgstr "Narathivatas"
+
+msgctxt "subdivision"
+msgid "Nariño"
+msgstr "Narinjo departamentas"
+
+msgctxt "subdivision"
+msgid "Naryn"
+msgstr "Naryno sritis"
+
+msgctxt "subdivision"
+msgid "National Capital District (Port Moresby)"
+msgstr "Sostinės sritis (Port Morsbis)"
+
+msgctxt "subdivision"
+msgid "Naxçıvan"
+msgstr "Nachičevanė"
+
+msgctxt "subdivision"
+msgid "Nayarit"
+msgstr "Najaritas"
+
+msgctxt "subdivision"
+msgid "Neftçala"
+msgstr "Neftečala"
+
+msgctxt "subdivision"
+msgid "Negeri Sembilan"
+msgstr "Negeri Sembilano monarchija"
+
+msgctxt "subdivision"
+msgid "Neuchâtel"
+msgstr "Nešatelis"
+
+msgctxt "subdivision"
+msgid "New Brunswick"
+msgstr "Naujasis Bransvikas"
+
+msgctxt "subdivision"
+msgid "New Hampshire"
+msgstr "Naujasis Hampšyras"
+
+msgctxt "subdivision"
+msgid "New Ireland"
+msgstr "Naujoji Airija"
+
+msgctxt "subdivision"
+msgid "New Jersey"
+msgstr "Naujasis Džersis"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "Naujoji Meksika"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "Naujasis Pietų Velsas"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "Niujorkas"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "Niufaundlandas ir Labradoras"
+
+msgctxt "subdivision"
+msgid "Ngounié"
+msgstr "Ngunio provincija"
+
+msgctxt "subdivision"
+msgid "Niamey"
+msgstr "Niamėjus"
+
+msgctxt "subdivision"
+msgid "Niari"
+msgstr "Niaris"
+
+msgctxt "subdivision"
+msgid "Niassa"
+msgstr "Njasos provincija"
+
+msgctxt "subdivision"
+msgid "Nickerie"
+msgstr "Nikerio apygarda"
+
+msgctxt "subdivision"
+msgid "Nidwalden"
+msgstr "Nidvaldenas"
+
+msgctxt "subdivision"
+msgid "Niedersachsen"
+msgstr "Žemutinė Saksonija"
+
+msgctxt "subdivision"
+msgid "Niederösterreich"
+msgstr "Žemutinė Austrija"
+
+msgctxt "subdivision"
+msgid "Niger"
+msgstr "Nigerio valstija"
+
+msgctxt "subdivision"
+msgid "Niigata"
+msgstr "Nijigatos prefektūra"
+
+msgctxt "subdivision"
+msgid "Nitriansky kraj"
+msgstr "Nitros kraštas"
+
+msgctxt "subdivision"
+msgid "Nizhegorodskaya oblast'"
+msgstr "Žemutinio Naugardo sritis"
+
+msgctxt "subdivision"
+msgid "Nièvre"
+msgstr "Nievras"
+
+msgctxt "subdivision"
+msgid "Nkhata Bay"
+msgstr "Nkata Bėjus"
+
+msgctxt "subdivision"
+msgid "Nkhotakota"
+msgstr "Nkotakota"
+
+msgctxt "subdivision"
+msgid "Noord-Brabant"
+msgstr "Šiaurės Brabantas"
+
+msgctxt "subdivision"
+msgid "Noord-Holland"
+msgstr "Šiaurės Olandija"
+
+msgctxt "subdivision"
+msgid "Nord"
+msgstr "Šiaurė"
+
+msgctxt "subdivision"
+msgid "Nordjylland"
+msgstr "Nordlandas"
+
+msgctxt "subdivision"
+msgid "Nordland"
+msgstr "Nordlandas"
+
+msgctxt "subdivision"
+msgid "Nordrhein-Westfalen"
+msgstr "Šiaurės Reinas-Vestfalija"
+
+msgctxt "subdivision"
+msgid "Norfolk"
+msgstr "Norfolkas"
+
+msgctxt "subdivision"
+msgid "Norte de Santander"
+msgstr "Šiaurės Santandero departamentas"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Šiaurė"
+
+msgctxt "subdivision"
+msgid "North Ayrshire"
+msgstr "Pietų Eirširas"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "Šiaurės Karolina"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "Šiaurės Dakota"
+
+msgctxt "subdivision"
+msgid "North East Lincolnshire"
+msgstr "Šiaurės rytų Linkolnšyras"
+
+msgctxt "subdivision"
+msgid "North Lanarkshire"
+msgstr "Šiaurės Lanarkširas"
+
+msgctxt "subdivision"
+msgid "North Lincolnshire"
+msgstr "Šiaurės Linkolnšyras"
+
+msgctxt "subdivision"
+msgid "North Somerset"
+msgstr "Šiaurės Somersetas"
+
+msgctxt "subdivision"
+msgid "North Tyneside"
+msgstr "Šiaurės Tainsaidas"
+
+msgctxt "subdivision"
+msgid "North Yorkshire"
+msgstr "Šiaurės Jorkšyras"
+
+msgctxt "subdivision"
+msgid "Northern"
+msgstr "Šiaurinis Fidžio padalinys"
+
+msgctxt "subdivision"
+msgid "Northern Cape"
+msgstr "Šiaurės Kapas"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Marianos šiaurinės salos"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Šiaurinė Teritorija"
+
+msgctxt "subdivision"
+msgid "Northland"
+msgstr "Nortlando regionas"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "Šiaurės Vakarų teritorijos"
+
+msgctxt "subdivision"
+msgid "Nottingham"
+msgstr "Notingemas"
+
+msgctxt "subdivision"
+msgid "Nottinghamshire"
+msgstr "Notingemšyras"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Calédonie"
+msgstr "Naujoji Kaledonija"
+
+msgctxt "subdivision"
+msgid "Nova Scotia"
+msgstr "Naujoji Škotija"
+
+msgctxt "subdivision"
+msgid "Nový Jičín"
+msgstr "Jovy Jičynas"
+
+msgctxt "subdivision"
+msgid "Nsanje"
+msgstr "Nsanjė"
+
+msgctxt "subdivision"
+msgid "Ntcheu"
+msgstr "Nčėjus"
+
+msgctxt "subdivision"
+msgid "Ntchisi"
+msgstr "Nčisis"
+
+msgctxt "subdivision"
+msgid "Nunavut"
+msgstr "Nunavutas"
+
+msgctxt "subdivision"
+msgid "Nusa Tenggara"
+msgstr "Mažosios Sundos Salos"
+
+msgctxt "subdivision"
+msgid "Nusa Tenggara Barat"
+msgstr "Vakarų Mažosios Sundos Salos"
+
+msgctxt "subdivision"
+msgid "Nusa Tenggara Timur"
+msgstr "Rytų Mažosios Sundos Salos"
+
+msgctxt "subdivision"
+msgid "Nyanga"
+msgstr "Niangos provincija"
+
+msgctxt "subdivision"
+msgid "Náchod"
+msgstr "Nachodas"
+
+msgctxt "subdivision"
+msgid "Nālūt"
+msgstr "Naluto savivaldybė"
+
+msgctxt "subdivision"
+msgid "Oaxaca"
+msgstr "Oašaka"
+
+msgctxt "subdivision"
+msgid "Oberösterreich"
+msgstr "Aukštutinė Austrija"
+
+msgctxt "subdivision"
+msgid "Obwalden"
+msgstr "Obvaldenas"
+
+msgctxt "subdivision"
+msgid "Offaly"
+msgstr "Ofalio grafystė"
+
+msgctxt "subdivision"
+msgid "Ogooué-Ivindo"
+msgstr "Ogovės-Ivindo provincija"
+
+msgctxt "subdivision"
+msgid "Ogooué-Lolo"
+msgstr "Ogovės-Lolo provincija"
+
+msgctxt "subdivision"
+msgid "Ogooué-Maritime"
+msgstr "Pajūrio Ogovės provincija"
+
+msgctxt "subdivision"
+msgid "Ogun"
+msgstr "Oguno valstija"
+
+msgctxt "subdivision"
+msgid "Ohio"
+msgstr "Ohajas"
+
+msgctxt "subdivision"
+msgid "Oise"
+msgstr "Uaza"
+
+msgctxt "subdivision"
+msgid "Oita"
+msgstr "Oitos prefektūra"
+
+msgctxt "subdivision"
+msgid "Okayama"
+msgstr "Okajamos prefektūra"
+
+msgctxt "subdivision"
+msgid "Okinawa"
+msgstr "Okinavos prefektūra"
+
+msgctxt "subdivision"
+msgid "Oldham"
+msgstr "Oldhemas"
+
+msgctxt "subdivision"
+msgid "Olomouc"
+msgstr "Olomoucas"
+
+msgctxt "subdivision"
+msgid "Olomoucký kraj"
+msgstr "Olomouco kraštas"
+
+msgctxt "subdivision"
+msgid "Ondo"
+msgstr "Ondo valstija"
+
+msgctxt "subdivision"
+msgid "Ontario"
+msgstr "Ontarijas"
+
+msgctxt "subdivision"
+msgid "Oost-Vlaanderen"
+msgstr "Rytų Flandrijos provincija"
+
+msgctxt "subdivision"
+msgid "Opolskie"
+msgstr "Opolės vaivadija"
+
+msgctxt "subdivision"
+msgid "Oran"
+msgstr "Orano vilaja"
+
+msgctxt "subdivision"
+msgid "Orange Walk"
+msgstr "Orindž Volko apygarda"
+
+msgctxt "subdivision"
+msgid "Ordubad"
+msgstr "Ordubadas"
+
+msgctxt "subdivision"
+msgid "Oregon"
+msgstr "Oregonas"
+
+msgctxt "subdivision"
+msgid "Orellana"
+msgstr "Oreljana"
+
+msgctxt "subdivision"
+msgid "Orhon"
+msgstr "Orchono provincija"
+
+msgctxt "subdivision"
+msgid "Orkney Islands"
+msgstr "Orknio salos"
+
+msgctxt "subdivision"
+msgid "Orne"
+msgstr "Ornas"
+
+msgctxt "subdivision"
+msgid "Osaka"
+msgstr "Osakos prefektūra"
+
+msgctxt "subdivision"
+msgid "Osh"
+msgstr "Ošo sritis"
+
+msgctxt "subdivision"
+msgid "Osječko-baranjska županija"
+msgstr "Osijekas-Barania"
+
+msgctxt "subdivision"
+msgid "Oslo"
+msgstr "Oslas"
+
+msgctxt "subdivision"
+msgid "Osun"
+msgstr "Osuno valstija"
+
+msgctxt "subdivision"
+msgid "Otago"
+msgstr "Otago regionas"
+
+msgctxt "subdivision"
+msgid "Ouaka"
+msgstr "Uaka"
+
+msgctxt "subdivision"
+msgid "Ouargla"
+msgstr "Uarglos vilaja"
+
+msgctxt "subdivision"
+msgid "Oudômxai"
+msgstr "Oudomksai"
+
+msgctxt "subdivision"
+msgid "Ouham"
+msgstr "Uhamas"
+
+msgctxt "subdivision"
+msgid "Ouham-Pendé"
+msgstr "Uhamas-Pendė"
+
+msgctxt "subdivision"
+msgid "Oum el Bouaghi"
+msgstr "Um el Buagio vilaja"
+
+msgctxt "subdivision"
+msgid "Overijssel"
+msgstr "Overeiselis"
+
+msgctxt "subdivision"
+msgid "Oxfordshire"
+msgstr "Oksfordšyras"
+
+msgctxt "subdivision"
+msgid "Oyo"
+msgstr "Ojo valstija"
+
+msgctxt "subdivision"
+msgid "Oğuz"
+msgstr "Oguzas"
+
+msgctxt "subdivision"
+msgid "Padova"
+msgstr "Paduja"
+
+msgctxt "subdivision"
+msgid "Pahang"
+msgstr "Pahango sultonatas"
+
+msgctxt "subdivision"
+msgid "Paktīkā"
+msgstr "Paktika"
+
+msgctxt "subdivision"
+msgid "Palencia"
+msgstr "Palensijos provincija"
+
+msgctxt "subdivision"
+msgid "Palermo"
+msgstr "Palermas"
+
+msgctxt "subdivision"
+msgid "Pando"
+msgstr "Pando departamentas"
+
+msgctxt "subdivision"
+msgid "Paramaribo"
+msgstr "Paramaribas"
+
+msgctxt "subdivision"
+msgid "Paraná"
+msgstr "Parana"
+
+msgctxt "subdivision"
+msgid "Paraíba"
+msgstr "Paraiba"
+
+msgctxt "subdivision"
+msgid "Pardubice"
+msgstr "Pardubicės"
+
+msgctxt "subdivision"
+msgid "Pardubický kraj"
+msgstr "Pardubicių kraštas"
+
+msgctxt "subdivision"
+msgid "Paris"
+msgstr "Paryžius"
+
+msgctxt "subdivision"
+msgid "Parwān"
+msgstr "Parvanas"
+
+msgctxt "subdivision"
+msgid "Pará"
+msgstr "Para"
+
+msgctxt "subdivision"
+msgid "Pas-de-Calais"
+msgstr "Pa de Kalė"
+
+msgctxt "subdivision"
+msgid "Pasco"
+msgstr "Pasko regionas"
+
+msgctxt "subdivision"
+msgid "Pastaza"
+msgstr "Pastasa"
+
+msgctxt "subdivision"
+msgid "Pavlodar oblysy"
+msgstr "Pavlodaro sritis"
+
+msgctxt "subdivision"
+msgid "Paysandú"
+msgstr "Paisandu"
+
+msgctxt "subdivision"
+msgid "Pazardzhik"
+msgstr "Pazardžikas"
+
+msgctxt "subdivision"
+msgid "Pennsylvania"
+msgstr "Pensilvanija"
+
+msgctxt "subdivision"
+msgid "Perak"
+msgstr "Perakas"
+
+msgctxt "subdivision"
+msgid "Perlis"
+msgstr "Perlisas"
+
+msgctxt "subdivision"
+msgid "Pernambuco"
+msgstr "Pernambukas"
+
+msgctxt "subdivision"
+msgid "Pernik"
+msgstr "Pernikas"
+
+msgctxt "subdivision"
+msgid "Perth and Kinross"
+msgstr "Pertas ir Kinrosas"
+
+msgctxt "subdivision"
+msgid "Perugia"
+msgstr "Perudžija"
+
+msgctxt "subdivision"
+msgid "Pescara"
+msgstr "Peskara"
+
+msgctxt "subdivision"
+msgid "Peterborough"
+msgstr "Peterboras"
+
+msgctxt "subdivision"
+msgid "Phayao"
+msgstr "Phajao"
+
+msgctxt "subdivision"
+msgid "Phnom Penh"
+msgstr "Pnompenis"
+
+msgctxt "subdivision"
+msgid "Phoenix Islands"
+msgstr "Fynikso salos"
+
+msgctxt "subdivision"
+msgid "Phrae"
+msgstr "Phrė"
+
+msgctxt "subdivision"
+msgid "Phuket"
+msgstr "Phuketas"
+
+msgctxt "subdivision"
+msgid "Phôngsali"
+msgstr "Fongsali"
+
+msgctxt "subdivision"
+msgid "Piacenza"
+msgstr "Pjačenca"
+
+msgctxt "subdivision"
+msgid "Piauí"
+msgstr "Piaujis"
+
+msgctxt "subdivision"
+msgid "Pichincha"
+msgstr "Pičinča"
+
+msgctxt "subdivision"
+msgid "Piemonte"
+msgstr "Pjemontas"
+
+msgctxt "subdivision"
+msgid "Pisa"
+msgstr "Piza"
+
+msgctxt "subdivision"
+msgid "Piura"
+msgstr "Piuros regionas"
+
+msgctxt "subdivision"
+msgid "Planken"
+msgstr "Plankenas"
+
+msgctxt "subdivision"
+msgid "Plateaux"
+msgstr "Plynaukštė"
+
+msgctxt "subdivision"
+msgid "Pleven"
+msgstr "Plevenas"
+
+msgctxt "subdivision"
+msgid "Plovdiv"
+msgstr "Plovdivas"
+
+msgctxt "subdivision"
+msgid "Plymouth"
+msgstr "Plymutas"
+
+msgctxt "subdivision"
+msgid "Plzeňský kraj"
+msgstr "Pilzeno kraštas"
+
+msgctxt "subdivision"
+msgid "Podkarpackie"
+msgstr "Pakarpatės vaivadija"
+
+msgctxt "subdivision"
+msgid "Podlaskie"
+msgstr "Palenkės vaivadija"
+
+msgctxt "subdivision"
+msgid "Pohnpei"
+msgstr "Ponapė"
+
+msgctxt "subdivision"
+msgid "Polynésie française"
+msgstr "Prancūzijos Polinezija"
+
+msgctxt "subdivision"
+msgid "Pomorskie"
+msgstr "Pamario vaivadija"
+
+msgctxt "subdivision"
+msgid "Pool"
+msgstr "Baseinas"
+
+msgctxt "subdivision"
+msgid "Pordenone"
+msgstr "Pordenonė"
+
+msgctxt "subdivision"
+msgid "Port Louis"
+msgstr "Port Luisas"
+
+msgctxt "subdivision"
+msgid "Port of Spain"
+msgstr "Port of Speinas"
+
+msgctxt "subdivision"
+msgid "Portalegre"
+msgstr "Portalegrės apygarda"
+
+msgctxt "subdivision"
+msgid "Portland"
+msgstr "Portlandas"
+
+msgctxt "subdivision"
+msgid "Porto"
+msgstr "Porto apygarda"
+
+msgctxt "subdivision"
+msgid "Porto Novo"
+msgstr "Porto Novas"
+
+msgctxt "subdivision"
+msgid "Portsmouth"
+msgstr "Portsmutas"
+
+msgctxt "subdivision"
+msgid "Portuguesa"
+msgstr "Portugesa"
+
+msgctxt "subdivision"
+msgid "Potenza"
+msgstr "Potenca"
+
+msgctxt "subdivision"
+msgid "Potosí"
+msgstr "Potosi"
+
+msgctxt "subdivision"
+msgid "Powys"
+msgstr "Povis"
+
+msgctxt "subdivision"
+msgid "Požeško-slavonska županija"
+msgstr "Požega-Slavonija"
+
+msgctxt "subdivision"
+msgid "Praia"
+msgstr "Praja"
+
+msgctxt "subdivision"
+msgid "Prato"
+msgstr "Pratas"
+
+msgctxt "subdivision"
+msgid "Presidente Hayes"
+msgstr "Presidente Hayes departamentas"
+
+msgctxt "subdivision"
+msgid "Prešovský kraj"
+msgstr "Prešovo kraštas"
+
+msgctxt "subdivision"
+msgid "Primorsko-goranska županija"
+msgstr "Primorjė-Kalnų Kotaras"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Princo Edvardo sala"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "Puerto Rikas"
+
+msgctxt "subdivision"
+msgid "Puglia"
+msgstr "Apulija"
+
+msgctxt "subdivision"
+msgid "Pulau Pinang"
+msgstr "Penangas"
+
+msgctxt "subdivision"
+msgid "Punjab"
+msgstr "Pandžabas"
+
+msgctxt "subdivision"
+msgid "Puno"
+msgstr "Pūno regionas"
+
+msgctxt "subdivision"
+msgid "Putumayo"
+msgstr "Putumajo departamentas"
+
+msgctxt "subdivision"
+msgid "Puy-de-Dôme"
+msgstr "Piui de Domas"
+
+msgctxt "subdivision"
+msgid "Pyrénées-Atlantiques"
+msgstr "Atlanto Pirėnai"
+
+msgctxt "subdivision"
+msgid "Pyrénées-Orientales"
+msgstr "Rytų Pirėnai"
+
+msgctxt "subdivision"
+msgid "Pärnumaa"
+msgstr "Piarnu apskritis"
+
+msgctxt "subdivision"
+msgid "Pénama"
+msgstr "Penama"
+
+msgctxt "subdivision"
+msgid "Písek"
+msgstr "Pysekas"
+
+msgctxt "subdivision"
+msgid "Põlvamaa"
+msgstr "Pelvos apskritis"
+
+msgctxt "subdivision"
+msgid "Přerov"
+msgstr "Pršerovas"
+
+msgctxt "subdivision"
+msgid "Qax"
+msgstr "Kachas"
+
+msgctxt "subdivision"
+msgid "Qazax"
+msgstr "Kazachas"
+
+msgctxt "subdivision"
+msgid "Qobustan"
+msgstr "Gobustanas"
+
+msgctxt "subdivision"
+msgid "Quba"
+msgstr "Kuba"
+
+msgctxt "subdivision"
+msgid "Qubadlı"
+msgstr "Kubadlis"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "Kvebekas"
+
+msgctxt "subdivision"
+msgid "Queensland"
+msgstr "Kvinslandas"
+
+msgctxt "subdivision"
+msgid "Quindío"
+msgstr "Kindijo departamentas"
+
+msgctxt "subdivision"
+msgid "Quintana Roo"
+msgstr "Kintana Roo"
+
+msgctxt "subdivision"
+msgid "Qusar"
+msgstr "Kusaras"
+
+msgctxt "subdivision"
+msgid "Qəbələ"
+msgstr "Kabala"
+
+msgctxt "subdivision"
+msgid "Rakhine"
+msgstr "Rachinų valstija"
+
+msgctxt "subdivision"
+msgid "Ranong"
+msgstr "Ranongas"
+
+msgctxt "subdivision"
+msgid "Raplamaa"
+msgstr "Raplos apskritis"
+
+msgctxt "subdivision"
+msgid "Ravenna"
+msgstr "Ravena"
+
+msgctxt "subdivision"
+msgid "Razgrad"
+msgstr "Razgradas"
+
+msgctxt "subdivision"
+msgid "Ra’s al Khaymah"
+msgstr "Ras al-Khaimah"
+
+msgctxt "subdivision"
+msgid "Redcar and Cleveland"
+msgstr "Redkaras ir Klyvlendas"
+
+msgctxt "subdivision"
+msgid "Reggio Calabria"
+msgstr "Kalabrijos Redžas"
+
+msgctxt "subdivision"
+msgid "Reggio Emilia"
+msgstr "Emilijos Redžas"
+
+msgctxt "subdivision"
+msgid "Región Metropolitana de Santiago"
+msgstr "Santjago metropolinis regionas"
+
+msgctxt "subdivision"
+msgid "Relizane"
+msgstr "Relizano vilaja"
+
+msgctxt "subdivision"
+msgid "Renfrewshire"
+msgstr "Renfruširas"
+
+msgctxt "subdivision"
+msgid "Republika Srpska"
+msgstr "Serbų respublika"
+
+msgctxt "subdivision"
+msgid "Rheinland-Pfalz"
+msgstr "Reino kraštas-Pfalcas"
+
+msgctxt "subdivision"
+msgid "Rhode Island"
+msgstr "Rod Ailandas"
+
+msgctxt "subdivision"
+msgid "Rhône"
+msgstr "Rona"
+
+msgctxt "subdivision"
+msgid "Ribeira Grande"
+msgstr "Ribeira Grandė"
+
+msgctxt "subdivision"
+msgid "Rimini"
+msgstr "Riminis"
+
+msgctxt "subdivision"
+msgid "Rio Grande do Norte"
+msgstr "Šiaurės Rio Grandė"
+
+msgctxt "subdivision"
+msgid "Rio Grande do Sul"
+msgstr "Pietų Rio Grandė"
+
+msgctxt "subdivision"
+msgid "Rio de Janeiro"
+msgstr "Rio de Žaneiras"
+
+msgctxt "subdivision"
+msgid "Rivers"
+msgstr "Upių valstija"
+
+msgctxt "subdivision"
+msgid "Rocha"
+msgstr "Roča"
+
+msgctxt "subdivision"
+msgid "Rochdale"
+msgstr "Rošdeilas"
+
+msgctxt "subdivision"
+msgid "Rogaland"
+msgstr "Rogalandas"
+
+msgctxt "subdivision"
+msgid "Roi Et"
+msgstr "Rojetas"
+
+msgctxt "subdivision"
+msgid "Rondônia"
+msgstr "Rondonija"
+
+msgctxt "subdivision"
+msgid "Roscommon"
+msgstr "Roskomono grafystė"
+
+msgctxt "subdivision"
+msgid "Rotherham"
+msgstr "Roterhemas"
+
+msgctxt "subdivision"
+msgid "Ruggell"
+msgstr "Rūgelis"
+
+msgctxt "subdivision"
+msgid "Rumphi"
+msgstr "Rumpis"
+
+msgctxt "subdivision"
+msgid "Ruse"
+msgstr "Rusė"
+
+msgctxt "subdivision"
+msgid "Rutland"
+msgstr "Rutlendas"
+
+msgctxt "subdivision"
+msgid "Río Negro"
+msgstr "Rio Negras"
+
+msgctxt "subdivision"
+msgid "Sa Kaeo"
+msgstr "Sakaeo"
+
+msgctxt "subdivision"
+msgid "Saaremaa"
+msgstr "Sarės apskritis"
+
+msgctxt "subdivision"
+msgid "Saarland"
+msgstr "Saro kraštas"
+
+msgctxt "subdivision"
+msgid "Saatlı"
+msgstr "Saatlis"
+
+msgctxt "subdivision"
+msgid "Sabah"
+msgstr "Sabahas"
+
+msgctxt "subdivision"
+msgid "Sabhā"
+msgstr "Sabhos savivaldybė"
+
+msgctxt "subdivision"
+msgid "Sabirabad"
+msgstr "Sabirabadas"
+
+msgctxt "subdivision"
+msgid "Sachsen"
+msgstr "Saksonija"
+
+msgctxt "subdivision"
+msgid "Sachsen-Anhalt"
+msgstr "Saksonija-Anhaltas"
+
+msgctxt "subdivision"
+msgid "Saga"
+msgstr "Sagos prefektūra"
+
+msgctxt "subdivision"
+msgid "Sagaing"
+msgstr "Sagaino provincija"
+
+msgctxt "subdivision"
+msgid "Saint Andrew"
+msgstr "Šv. Andrėjaus parapija"
+
+msgctxt "subdivision"
+msgid "Saint George"
+msgstr "Sent Džordžas"
+
+msgctxt "subdivision"
+msgid "Saint James"
+msgstr "Šv. Džeimso parapija"
+
+msgctxt "subdivision"
+msgid "Saint John"
+msgstr "Sent Džonas"
+
+msgctxt "subdivision"
+msgid "Saint Joseph"
+msgstr "Šv. Juozapo parapija"
+
+msgctxt "subdivision"
+msgid "Saint Kitts"
+msgstr "Sent Kitsas"
+
+msgctxt "subdivision"
+msgid "Saint Lucy"
+msgstr "Šv. Liusijos parapija"
+
+msgctxt "subdivision"
+msgid "Saint Michael"
+msgstr "Šv. Maiklo parapija"
+
+msgctxt "subdivision"
+msgid "Saint Paul"
+msgstr "Šv. Pauliaus parapija"
+
+msgctxt "subdivision"
+msgid "Saint Thomas"
+msgstr "Šv. Tomo parapija"
+
+msgctxt "subdivision"
+msgid "Saint-Martin"
+msgstr "San Martenas"
+
+msgctxt "subdivision"
+msgid "Saint-Pierre-et-Miquelon"
+msgstr "Sen Pjeras ir Mikelonas"
+
+msgctxt "subdivision"
+msgid "Saitama"
+msgstr "Saitamos prefektūra"
+
+msgctxt "subdivision"
+msgid "Sakon Nakhon"
+msgstr "Sakonakhonas"
+
+msgctxt "subdivision"
+msgid "Sal"
+msgstr "Salio sala"
+
+msgctxt "subdivision"
+msgid "Salamanca"
+msgstr "Salamankos provincija"
+
+msgctxt "subdivision"
+msgid "Salavan"
+msgstr "Salavanas"
+
+msgctxt "subdivision"
+msgid "Salerno"
+msgstr "Salernas"
+
+msgctxt "subdivision"
+msgid "Salford"
+msgstr "Selfordas"
+
+msgctxt "subdivision"
+msgid "Salto"
+msgstr "Saltas"
+
+msgctxt "subdivision"
+msgid "Salyan"
+msgstr "Saljanas"
+
+msgctxt "subdivision"
+msgid "Salzburg"
+msgstr "Zalcburgas"
+
+msgctxt "subdivision"
+msgid "Samangān"
+msgstr "Samangan"
+
+msgctxt "subdivision"
+msgid "Samux"
+msgstr "Samukas"
+
+msgctxt "subdivision"
+msgid "San Andrés, Providencia y Santa Catalina"
+msgstr "San Andresas ir Providensija"
+
+msgctxt "subdivision"
+msgid "San José"
+msgstr "San Chosė"
+
+msgctxt "subdivision"
+msgid "San Juan"
+msgstr "San Chuanas"
+
+msgctxt "subdivision"
+msgid "San Luis"
+msgstr "San Luisas"
+
+msgctxt "subdivision"
+msgid "San Pedro"
+msgstr "San Pedro departamentas"
+
+msgctxt "subdivision"
+msgid "San Salvador"
+msgstr "San Salvadoras"
+
+msgctxt "subdivision"
+msgid "Sandwell"
+msgstr "Sandvelis"
+
+msgctxt "subdivision"
+msgid "Sangha"
+msgstr "Sanga"
+
+msgctxt "subdivision"
+msgid "Sankt Gallen"
+msgstr "Sankt Galenas"
+
+msgctxt "subdivision"
+msgid "Sankt-Peterburg"
+msgstr "Sankt Peterburgas"
+
+msgctxt "subdivision"
+msgid "Sant Julià de Lòria"
+msgstr "Sant Chulija de Lorija"
+
+msgctxt "subdivision"
+msgid "Santa Catarina"
+msgstr "Santa Katarina"
+
+msgctxt "subdivision"
+msgid "Santa Cruz"
+msgstr "Santa Kruzas"
+
+msgctxt "subdivision"
+msgid "Santa Cruz de Tenerife"
+msgstr "Tenerifės Santa Kruso provincija"
+
+msgctxt "subdivision"
+msgid "Santa Fe"
+msgstr "Santa Fė"
+
+msgctxt "subdivision"
+msgid "Santander"
+msgstr "Santandero departamentas"
+
+msgctxt "subdivision"
+msgid "Santarém"
+msgstr "Santareno apygarda"
+
+msgctxt "subdivision"
+msgid "Santiago del Estero"
+msgstr "Santjago del Esteras"
+
+msgctxt "subdivision"
+msgid "Saraburi"
+msgstr "Saraburis"
+
+msgctxt "subdivision"
+msgid "Saramacca"
+msgstr "Saramakos apygarda"
+
+msgctxt "subdivision"
+msgid "Sarawak"
+msgstr "Saravakas"
+
+msgctxt "subdivision"
+msgid "Sardegna"
+msgstr "Sardinija"
+
+msgctxt "subdivision"
+msgid "Sarpang"
+msgstr "Sarpangas"
+
+msgctxt "subdivision"
+msgid "Sarthe"
+msgstr "Sartas"
+
+msgctxt "subdivision"
+msgid "Saskatchewan"
+msgstr "Saskačevanas"
+
+msgctxt "subdivision"
+msgid "Sassari"
+msgstr "Sasaris"
+
+msgctxt "subdivision"
+msgid "Satun"
+msgstr "Satunas"
+
+msgctxt "subdivision"
+msgid "Savannakhét"
+msgstr "Savannakhetas"
+
+msgctxt "subdivision"
+msgid "Savoie"
+msgstr "Savoja"
+
+msgctxt "subdivision"
+msgid "Saïda"
+msgstr "Saidos vilaja"
+
+msgctxt "subdivision"
+msgid "Saône-et-Loire"
+msgstr "Sona ir Luara"
+
+msgctxt "subdivision"
+msgid "Schaan"
+msgstr "Šanas"
+
+msgctxt "subdivision"
+msgid "Schaffhausen"
+msgstr "Šafhauzenas"
+
+msgctxt "subdivision"
+msgid "Schellenberg"
+msgstr "Šelenbergas"
+
+msgctxt "subdivision"
+msgid "Schleswig-Holstein"
+msgstr "Šlėzvigas-Holšteinas"
+
+msgctxt "subdivision"
+msgid "Schwyz"
+msgstr "Švicas"
+
+msgctxt "subdivision"
+msgid "Sefton"
+msgstr "Seftonas"
+
+msgctxt "subdivision"
+msgid "Segovia"
+msgstr "Segovijos provincija"
+
+msgctxt "subdivision"
+msgid "Seine-Maritime"
+msgstr "Pajūrio Sena"
+
+msgctxt "subdivision"
+msgid "Seine-Saint-Denis"
+msgstr "Sena-Sen Denis"
+
+msgctxt "subdivision"
+msgid "Seine-et-Marne"
+msgstr "Sena ir Marna"
+
+msgctxt "subdivision"
+msgid "Selangor"
+msgstr "Selangoro sultonatas"
+
+msgctxt "subdivision"
+msgid "Selenge"
+msgstr "Selengos provincija"
+
+msgctxt "subdivision"
+msgid "Sergipe"
+msgstr "Seržipė"
+
+msgctxt "subdivision"
+msgid "Setúbal"
+msgstr "Setubalio apygarda"
+
+msgctxt "subdivision"
+msgid "Sevastopol"
+msgstr "Sevastopolis"
+
+msgctxt "subdivision"
+msgid "Sevilla"
+msgstr "Sevilijos provincija"
+
+msgctxt "subdivision"
+msgid "Shan"
+msgstr "Šanų valstija"
+
+msgctxt "subdivision"
+msgid "Sheffield"
+msgstr "Šefildas"
+
+msgctxt "subdivision"
+msgid "Shetland Islands"
+msgstr "Šetlando salos"
+
+msgctxt "subdivision"
+msgid "Shiga"
+msgstr "Šigos prefektūra"
+
+msgctxt "subdivision"
+msgid "Shimane"
+msgstr "Šimanės prefektūra"
+
+msgctxt "subdivision"
+msgid "Shizuoka"
+msgstr "Šidzuokos prefektūra"
+
+msgctxt "subdivision"
+msgid "Shkodër"
+msgstr "Škoderis"
+
+msgctxt "subdivision"
+msgid "Shropshire"
+msgstr "Šropšyras"
+
+msgctxt "subdivision"
+msgid "Shumen"
+msgstr "Šumenas"
+
+msgctxt "subdivision"
+msgid "Shéfa"
+msgstr "Shefa"
+
+msgctxt "subdivision"
+msgid "Si Sa Ket"
+msgstr "Sisaketas"
+
+msgctxt "subdivision"
+msgid "Sicilia"
+msgstr "Sicilija"
+
+msgctxt "subdivision"
+msgid "Sidi Bel Abbès"
+msgstr "Sidi bel Abeso vilaja"
+
+msgctxt "subdivision"
+msgid "Sikkim"
+msgstr "Sikimas"
+
+msgctxt "subdivision"
+msgid "Sipaliwini"
+msgstr "Sipalivinio apygarda"
+
+msgctxt "subdivision"
+msgid "Siracusa"
+msgstr "Sirakūzai"
+
+msgctxt "subdivision"
+msgid "Sisačko-moslavačka županija"
+msgstr "Sisakas-Moslavina"
+
+msgctxt "subdivision"
+msgid "Siyəzən"
+msgstr "Sijazanas"
+
+msgctxt "subdivision"
+msgid "Skikda"
+msgstr "Skikdos vilaja"
+
+msgctxt "subdivision"
+msgid "Sligo"
+msgstr "Slaigo grafystė"
+
+msgctxt "subdivision"
+msgid "Sliven"
+msgstr "Slivenas"
+
+msgctxt "subdivision"
+msgid "Smolyan"
+msgstr "Smolianas"
+
+msgctxt "subdivision"
+msgid "Sofala"
+msgstr "Sofalos provincija"
+
+msgctxt "subdivision"
+msgid "Sofia"
+msgstr "Sofijos sritis"
+
+msgctxt "subdivision"
+msgid "Sokolov"
+msgstr "Sokolovas"
+
+msgctxt "subdivision"
+msgid "Sokoto"
+msgstr "Sokoto valstija"
+
+msgctxt "subdivision"
+msgid "Solihull"
+msgstr "Solihulis"
+
+msgctxt "subdivision"
+msgid "Solothurn"
+msgstr "Zoloturnas"
+
+msgctxt "subdivision"
+msgid "Somerset"
+msgstr "Somersetas"
+
+msgctxt "subdivision"
+msgid "Somme"
+msgstr "Soma"
+
+msgctxt "subdivision"
+msgid "Soria"
+msgstr "Sorijos provincija"
+
+msgctxt "subdivision"
+msgid "Soriano"
+msgstr "Sorjanas"
+
+msgctxt "subdivision"
+msgid "Souk Ahras"
+msgstr "Suk Ahraso vilaja"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Pietūs"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Pietų Australija"
+
+msgctxt "subdivision"
+msgid "South Ayrshire"
+msgstr "Pietų Eirširas"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "Pietų Karolina"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "Pietų Dakota"
+
+msgctxt "subdivision"
+msgid "South Gloucestershire"
+msgstr "Pietų Gloučesteršyras"
+
+msgctxt "subdivision"
+msgid "South Lanarkshire"
+msgstr "Pietų Lanarkširas"
+
+msgctxt "subdivision"
+msgid "South Tyneside"
+msgstr "Pietų Tainsaidas"
+
+msgctxt "subdivision"
+msgid "South-West"
+msgstr "Pietvakariai"
+
+msgctxt "subdivision"
+msgid "Southampton"
+msgstr "Sauthemptonas"
+
+msgctxt "subdivision"
+msgid "Southend-on-Sea"
+msgstr "Sautendas prie jūros"
+
+msgctxt "subdivision"
+msgid "Southern Highlands"
+msgstr "Pietų Hailandas"
+
+msgctxt "subdivision"
+msgid "Southland"
+msgstr "Sautlando regionas"
+
+msgctxt "subdivision"
+msgid "Splitsko-dalmatinska županija"
+msgstr "Splitas-Dalmatija"
+
+msgctxt "subdivision"
+msgid "Staffordshire"
+msgstr "Stafordšyras"
+
+msgctxt "subdivision"
+msgid "Stann Creek"
+msgstr "Stan Kriko apygarda"
+
+msgctxt "subdivision"
+msgid "Steiermark"
+msgstr "Štirija"
+
+msgctxt "subdivision"
+msgid "Stirling"
+msgstr "Sterlingas"
+
+msgctxt "subdivision"
+msgid "Stockport"
+msgstr "Stokporto sritis"
+
+msgctxt "subdivision"
+msgid "Stockton-on-Tees"
+msgstr "Stoktonas prie Tyso"
+
+msgctxt "subdivision"
+msgid "Stoke-on-Trent"
+msgstr "Stokas prie Trento"
+
+msgctxt "subdivision"
+msgid "Strakonice"
+msgstr "Strakonicės"
+
+msgctxt "subdivision"
+msgid "Středočeský kraj"
+msgstr "Vidurio Čekijos kraštas"
+
+msgctxt "subdivision"
+msgid "Suceava"
+msgstr "Sučava"
+
+msgctxt "subdivision"
+msgid "Sucre"
+msgstr "Sukrė"
+
+msgctxt "subdivision"
+msgid "Sucumbíos"
+msgstr "Sukumbiosas"
+
+msgctxt "subdivision"
+msgid "Suffolk"
+msgstr "Safolkas"
+
+msgctxt "subdivision"
+msgid "Sughd"
+msgstr "Sugdo provincija"
+
+msgctxt "subdivision"
+msgid "Sukhothai"
+msgstr "Sukhothajus"
+
+msgctxt "subdivision"
+msgid "Sulawesi"
+msgstr "Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sulawesi Barat"
+msgstr "Vakarų Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sulawesi Selatan"
+msgstr "Pietų Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sulawesi Tengah"
+msgstr "Vidurio Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sulawesi Tenggara"
+msgstr "Pietryčių Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sulawesi Utara"
+msgstr "Šiaurės Sulavesis"
+
+msgctxt "subdivision"
+msgid "Sumatera Utara"
+msgstr "Šiaurės Sumatra"
+
+msgctxt "subdivision"
+msgid "Sumqayıt"
+msgstr "Sumgajitas"
+
+msgctxt "subdivision"
+msgid "Sunderland"
+msgstr "Sanderlendas"
+
+msgctxt "subdivision"
+msgid "Suphan Buri"
+msgstr "Suphanburi"
+
+msgctxt "subdivision"
+msgid "Surin"
+msgstr "Surinas"
+
+msgctxt "subdivision"
+msgid "Surrey"
+msgstr "Saris"
+
+msgctxt "subdivision"
+msgid "Surt"
+msgstr "Surto savivaldybė"
+
+msgctxt "subdivision"
+msgid "Svaay Rieng"
+msgstr "Svay·Rieng"
+
+msgctxt "subdivision"
+msgid "Swindon"
+msgstr "Svindonas"
+
+msgctxt "subdivision"
+msgid "Syunik'"
+msgstr "Siunikas"
+
+msgctxt "subdivision"
+msgid "São Domingos"
+msgstr "San Domingosas"
+
+msgctxt "subdivision"
+msgid "São Filipe"
+msgstr "San Filipė"
+
+msgctxt "subdivision"
+msgid "São Paulo"
+msgstr "San Paulas"
+
+msgctxt "subdivision"
+msgid "São Vicente"
+msgstr "San Visentės sala"
+
+msgctxt "subdivision"
+msgid "Sétif"
+msgstr "Setifo vilaja"
+
+msgctxt "subdivision"
+msgid "Sədərək"
+msgstr "Sadarakas"
+
+msgctxt "subdivision"
+msgid "Tabasco"
+msgstr "Tabaskas"
+
+msgctxt "subdivision"
+msgid "Tacna"
+msgstr "Taknos regionas"
+
+msgctxt "subdivision"
+msgid "Tacuarembó"
+msgstr "Takuarembo"
+
+msgctxt "subdivision"
+msgid "Taféa"
+msgstr "Tafea"
+
+msgctxt "subdivision"
+msgid "Tahoua"
+msgstr "Tahua departamentas"
+
+msgctxt "subdivision"
+msgid "Taipei"
+msgstr "Taipėjus"
+
+msgctxt "subdivision"
+msgid "Tak"
+msgstr "Takas"
+
+msgctxt "subdivision"
+msgid "Takhār"
+msgstr "Taharas"
+
+msgctxt "subdivision"
+msgid "Talas"
+msgstr "Talaso sritis"
+
+msgctxt "subdivision"
+msgid "Tameside"
+msgstr "Taimsaidas"
+
+msgctxt "subdivision"
+msgid "Tanintharyi"
+msgstr "Tanintairio provincija"
+
+msgctxt "subdivision"
+msgid "Taraba"
+msgstr "Tarabos valstija"
+
+msgctxt "subdivision"
+msgid "Taranaki"
+msgstr "Taranakio regionas"
+
+msgctxt "subdivision"
+msgid "Taranto"
+msgstr "Tarantas"
+
+msgctxt "subdivision"
+msgid "Tarapacá"
+msgstr "Tarapaka"
+
+msgctxt "subdivision"
+msgid "Targovishte"
+msgstr "Tergovištė"
+
+msgctxt "subdivision"
+msgid "Tarija"
+msgstr "Tarichos departamentas"
+
+msgctxt "subdivision"
+msgid "Tarn"
+msgstr "Tarnas"
+
+msgctxt "subdivision"
+msgid "Tarn-et-Garonne"
+msgstr "Tarnas ir Garona"
+
+msgctxt "subdivision"
+msgid "Tarrafal"
+msgstr "Tarafalis"
+
+msgctxt "subdivision"
+msgid "Tartumaa"
+msgstr "Tartu apskritis"
+
+msgctxt "subdivision"
+msgid "Tasmania"
+msgstr "Tasmanija"
+
+msgctxt "subdivision"
+msgid "Tatarstan, Respublika"
+msgstr "Tatarstanas, Respublika"
+
+msgctxt "subdivision"
+msgid "Tehrān"
+msgstr "Teheranas"
+
+msgctxt "subdivision"
+msgid "Telford and Wrekin"
+msgstr "Telfordas ir Rekinas"
+
+msgctxt "subdivision"
+msgid "Tennessee"
+msgstr "Tenesis"
+
+msgctxt "subdivision"
+msgid "Teplice"
+msgstr "Teplicė"
+
+msgctxt "subdivision"
+msgid "Teramo"
+msgstr "Teramas"
+
+msgctxt "subdivision"
+msgid "Terengganu"
+msgstr "Terenganu sultonatas"
+
+msgctxt "subdivision"
+msgid "Terni"
+msgstr "Ternis"
+
+msgctxt "subdivision"
+msgid "Terres australes françaises"
+msgstr "Prancūzijos Pietų ir Antarkties sritys"
+
+msgctxt "subdivision"
+msgid "Territoire de Belfort"
+msgstr "Belforo teritorija"
+
+msgctxt "subdivision"
+msgid "Teruel"
+msgstr "Teruelio provincija"
+
+msgctxt "subdivision"
+msgid "Tete"
+msgstr "Tete provincija"
+
+msgctxt "subdivision"
+msgid "Texas"
+msgstr "Teksasas"
+
+msgctxt "subdivision"
+msgid "Thimphu"
+msgstr "Timpu"
+
+msgctxt "subdivision"
+msgid "Thurgau"
+msgstr "Turgau"
+
+msgctxt "subdivision"
+msgid "Thurrock"
+msgstr "Turokas"
+
+msgctxt "subdivision"
+msgid "Thyolo"
+msgstr "Tiolas"
+
+msgctxt "subdivision"
+msgid "Thüringen"
+msgstr "Tiuringija"
+
+msgctxt "subdivision"
+msgid "Tiaret"
+msgstr "Tiareto vilaja"
+
+msgctxt "subdivision"
+msgid "Ticino"
+msgstr "Tičinas"
+
+msgctxt "subdivision"
+msgid "Tierra del Fuego"
+msgstr "Ugnies Žemė"
+
+msgctxt "subdivision"
+msgid "Tindouf"
+msgstr "Tindufo vilaja"
+
+msgctxt "subdivision"
+msgid "Tipaza"
+msgstr "Tipazos vilaja"
+
+msgctxt "subdivision"
+msgid "Tipperary"
+msgstr "Tiperario grafystė"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "Tirana"
+
+msgctxt "subdivision"
+msgid "Tirol"
+msgstr "Tirolis"
+
+msgctxt "subdivision"
+msgid "Tissemsilt"
+msgstr "Tisemsilto vilaja"
+
+msgctxt "subdivision"
+msgid "Tizi Ouzou"
+msgstr "Tizi Uzu vilaja"
+
+msgctxt "subdivision"
+msgid "Tlaxcala"
+msgstr "Tlaskala"
+
+msgctxt "subdivision"
+msgid "Tlemcen"
+msgstr "Tlemseno vilaja"
+
+msgctxt "subdivision"
+msgid "Tocantins"
+msgstr "Tokantinsas"
+
+msgctxt "subdivision"
+msgid "Tochigi"
+msgstr "Točigio prefektūra"
+
+msgctxt "subdivision"
+msgid "Tokushima"
+msgstr "Tokušimos prefektūra"
+
+msgctxt "subdivision"
+msgid "Tokyo"
+msgstr "Tokijas"
+
+msgctxt "subdivision"
+msgid "Toledo"
+msgstr "Toledas"
+
+msgctxt "subdivision"
+msgid "Torbay"
+msgstr "Torbėjus"
+
+msgctxt "subdivision"
+msgid "Toscana"
+msgstr "Toskana"
+
+msgctxt "subdivision"
+msgid "Toshkent"
+msgstr "Taškentas"
+
+msgctxt "subdivision"
+msgid "Tottori"
+msgstr "Totorio prefektūra"
+
+msgctxt "subdivision"
+msgid "Tovuz"
+msgstr "Tovuzas"
+
+msgctxt "subdivision"
+msgid "Toyama"
+msgstr "Tojamos prefektūra"
+
+msgctxt "subdivision"
+msgid "Trafford"
+msgstr "Trafordas"
+
+msgctxt "subdivision"
+msgid "Trang"
+msgstr "Trangas"
+
+msgctxt "subdivision"
+msgid "Trashi Yangtse"
+msgstr "Trašijangcė"
+
+msgctxt "subdivision"
+msgid "Trashigang"
+msgstr "Trašigangas"
+
+msgctxt "subdivision"
+msgid "Treinta y Tres"
+msgstr "Treinta i Tresas"
+
+msgctxt "subdivision"
+msgid "Trentino-Alto Adige"
+msgstr "Trentinas-Pietų Tirolis"
+
+msgctxt "subdivision"
+msgid "Trento"
+msgstr "Trentas"
+
+msgctxt "subdivision"
+msgid "Trenčiansky kraj"
+msgstr "Trenčino kraštas"
+
+msgctxt "subdivision"
+msgid "Treviso"
+msgstr "Trevizas"
+
+msgctxt "subdivision"
+msgid "Triesen"
+msgstr "Trysenas"
+
+msgctxt "subdivision"
+msgid "Triesenberg"
+msgstr "Trysenbergas"
+
+msgctxt "subdivision"
+msgid "Trieste"
+msgstr "Triestas"
+
+msgctxt "subdivision"
+msgid "Tripura"
+msgstr "Tripūra"
+
+msgctxt "subdivision"
+msgid "Trnavský kraj"
+msgstr "Trnavos kraštas"
+
+msgctxt "subdivision"
+msgid "Trujillo"
+msgstr "Truchilijas"
+
+msgctxt "subdivision"
+msgid "Trutnov"
+msgstr "Trutnovas"
+
+msgctxt "subdivision"
+msgid "Tsirang"
+msgstr "Tsirangas"
+
+msgctxt "subdivision"
+msgid "Tulcea"
+msgstr "Tulčia"
+
+msgctxt "subdivision"
+msgid "Tumbes"
+msgstr "Tumbeso regionas"
+
+msgctxt "subdivision"
+msgid "Tunis"
+msgstr "Tunisas"
+
+msgctxt "subdivision"
+msgid "Tutong"
+msgstr "Tutungas"
+
+msgctxt "subdivision"
+msgid "Tábor"
+msgstr "Taboras"
+
+msgctxt "subdivision"
+msgid "Táchira"
+msgstr "Tačira"
+
+msgctxt "subdivision"
+msgid "Tébessa"
+msgstr "Tebesos vilaja"
+
+msgctxt "subdivision"
+msgid "Třebíč"
+msgstr "Tršebyčius"
+
+msgctxt "subdivision"
+msgid "Tərtər"
+msgstr "Tartaras"
+
+msgctxt "subdivision"
+msgid "Ubon Ratchathani"
+msgstr "Ubonratčathanis"
+
+msgctxt "subdivision"
+msgid "Ucar"
+msgstr "Ujaras"
+
+msgctxt "subdivision"
+msgid "Ucayali"
+msgstr "Ukajalio regionas"
+
+msgctxt "subdivision"
+msgid "Udine"
+msgstr "Udinė"
+
+msgctxt "subdivision"
+msgid "Udon Thani"
+msgstr "Udonthanis"
+
+msgctxt "subdivision"
+msgid "Ulster"
+msgstr "Alsteris"
+
+msgctxt "subdivision"
+msgid "Umbria"
+msgstr "Umbrija"
+
+msgctxt "subdivision"
+msgid "Umm al Qaywayn"
+msgstr "Umm al-Qaiwain"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Jungtinių Amerikos Valstijų mažosios aplinkinės salos"
+
+msgctxt "subdivision"
+msgid "Utah"
+msgstr "Juta"
+
+msgctxt "subdivision"
+msgid "Uthai Thani"
+msgstr "Uthaithanis"
+
+msgctxt "subdivision"
+msgid "Utrecht"
+msgstr "Utrechto provincija"
+
+msgctxt "subdivision"
+msgid "Uttar Pradesh"
+msgstr "Utar Pradešas"
+
+msgctxt "subdivision"
+msgid "Uttaradit"
+msgstr "Yasothonas"
+
+msgctxt "subdivision"
+msgid "Uvs"
+msgstr "Ubso provincija"
+
+msgctxt "subdivision"
+msgid "Vaduz"
+msgstr "Vaducas"
+
+msgctxt "subdivision"
+msgid "Val-de-Marne"
+msgstr "Marnos slėnis"
+
+msgctxt "subdivision"
+msgid "Valais"
+msgstr "Valė"
+
+msgctxt "subdivision"
+msgid "Valgamaa"
+msgstr "Valgos apskritis"
+
+msgctxt "subdivision"
+msgid "Valladolid"
+msgstr "Valjadolido provincija"
+
+msgctxt "subdivision"
+msgid "Valle del Cauca"
+msgstr "Valje del Kaukos departamentas"
+
+msgctxt "subdivision"
+msgid "Valparaíso"
+msgstr "Valparaisas"
+
+msgctxt "subdivision"
+msgid "Var"
+msgstr "Varas"
+
+msgctxt "subdivision"
+msgid "Varaždinska županija"
+msgstr "Varaždino apskritis"
+
+msgctxt "subdivision"
+msgid "Varese"
+msgstr "Varezė"
+
+msgctxt "subdivision"
+msgid "Vaucluse"
+msgstr "Vokliūzas"
+
+msgctxt "subdivision"
+msgid "Vaud"
+msgstr "Vo"
+
+msgctxt "subdivision"
+msgid "Vaupés"
+msgstr "Vaupeso departamentas"
+
+msgctxt "subdivision"
+msgid "Veliko Tarnovo"
+msgstr "Veliko Tirnovas"
+
+msgctxt "subdivision"
+msgid "Vendée"
+msgstr "Vandėja"
+
+msgctxt "subdivision"
+msgid "Veneto"
+msgstr "Venetas"
+
+msgctxt "subdivision"
+msgid "Venezia"
+msgstr "Venecija"
+
+msgctxt "subdivision"
+msgid "Ventspils"
+msgstr "Ventspilis"
+
+msgctxt "subdivision"
+msgid "Vermont"
+msgstr "Vermontas"
+
+msgctxt "subdivision"
+msgid "Vesturland"
+msgstr "Vesturlandas"
+
+msgctxt "subdivision"
+msgid "Viana do Castelo"
+msgstr "Viana do Kastelo apygarda"
+
+msgctxt "subdivision"
+msgid "Vicenza"
+msgstr "Vičenca"
+
+msgctxt "subdivision"
+msgid "Vichada"
+msgstr "Vičados departamentas"
+
+msgctxt "subdivision"
+msgid "Victoria"
+msgstr "Viktorija"
+
+msgctxt "subdivision"
+msgid "Vidin"
+msgstr "Vidinas"
+
+msgctxt "subdivision"
+msgid "Vienne"
+msgstr "Vienas"
+
+msgctxt "subdivision"
+msgid "Vila Real"
+msgstr "Vila Realo apygarda"
+
+msgctxt "subdivision"
+msgid "Viljandimaa"
+msgstr "Viljandžio apskritis"
+
+msgctxt "subdivision"
+msgid "Virginia"
+msgstr "Virdžinija"
+
+msgctxt "subdivision"
+msgid "Virovitičko-podravska županija"
+msgstr "Virovitica-Podravina"
+
+msgctxt "subdivision"
+msgid "Viseu"
+msgstr "Vizėjaus apygarda"
+
+msgctxt "subdivision"
+msgid "Viterbo"
+msgstr "Viterbas"
+
+msgctxt "subdivision"
+msgid "Vlaams-Brabant"
+msgstr "Valonų Brabanto provincija"
+
+msgctxt "subdivision"
+msgid "Vlorë"
+msgstr "Vliorė"
+
+msgctxt "subdivision"
+msgid "Vojvodina"
+msgstr "Voivodina"
+
+msgctxt "subdivision"
+msgid "Vorarlberg"
+msgstr "Forarlbergas"
+
+msgctxt "subdivision"
+msgid "Voronezhskaya oblast'"
+msgstr "Voronežo sritis"
+
+msgctxt "subdivision"
+msgid "Vosges"
+msgstr "Vogėzai"
+
+msgctxt "subdivision"
+msgid "Vratsa"
+msgstr "Vraca"
+
+msgctxt "subdivision"
+msgid "Vsetín"
+msgstr "Vsetynas"
+
+msgctxt "subdivision"
+msgid "Vukovarsko-srijemska županija"
+msgstr "Vukovaro-Srijemo apskritis"
+
+msgctxt "subdivision"
+msgid "Vyškov"
+msgstr "Viškovas"
+
+msgctxt "subdivision"
+msgid "Võrumaa"
+msgstr "Veru apskritis"
+
+msgctxt "subdivision"
+msgid "Waikato"
+msgstr "Vaikato regionas"
+
+msgctxt "subdivision"
+msgid "Wakayama"
+msgstr "Vakajamos prefektūra"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "Veiko sala"
+
+msgctxt "subdivision"
+msgid "Wakefield"
+msgstr "Vakefildas"
+
+msgctxt "subdivision"
+msgid "Walsall"
+msgstr "Velselis"
+
+msgctxt "subdivision"
+msgid "Wangdue Phodrang"
+msgstr "Vangdue Phodrangas"
+
+msgctxt "subdivision"
+msgid "Wanica"
+msgstr "Vanikos apygarda"
+
+msgctxt "subdivision"
+msgid "Warrington"
+msgstr "Voringtonas"
+
+msgctxt "subdivision"
+msgid "Warwickshire"
+msgstr "Varvikšyras"
+
+msgctxt "subdivision"
+msgid "Washington"
+msgstr "Vašingtonas"
+
+msgctxt "subdivision"
+msgid "Waterford"
+msgstr "Voterfordo grafystė"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Vakarai"
+
+msgctxt "subdivision"
+msgid "West Berkshire"
+msgstr "Vakarų Berkšyras"
+
+msgctxt "subdivision"
+msgid "West Coast"
+msgstr "Vakarų Pakrantės regionas"
+
+msgctxt "subdivision"
+msgid "West Dunbartonshire"
+msgstr "Vakarų Danbartonširas"
+
+msgctxt "subdivision"
+msgid "West Lothian"
+msgstr "Vakarų Lotianas"
+
+msgctxt "subdivision"
+msgid "West New Britain"
+msgstr "Vakarų Naujoji Britanija"
+
+msgctxt "subdivision"
+msgid "West Sussex"
+msgstr "Vakarų Saseksas"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "Vakarų Virdžinija"
+
+msgctxt "subdivision"
+msgid "West-Vlaanderen"
+msgstr "Vakarų Flandrijos provincija"
+
+msgctxt "subdivision"
+msgid "Western"
+msgstr "Vakarinis Fidžio padalinys"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Vakarų Australija"
+
+msgctxt "subdivision"
+msgid "Western Cape"
+msgstr "Vakarų Kapas"
+
+msgctxt "subdivision"
+msgid "Western Highlands"
+msgstr "Vakarų Hailandas"
+
+msgctxt "subdivision"
+msgid "Westmeath"
+msgstr "Vakarų Myto grafystė"
+
+msgctxt "subdivision"
+msgid "Westminster"
+msgstr "Vestminsteris"
+
+msgctxt "subdivision"
+msgid "Wexford"
+msgstr "Veksfordo grafystė"
+
+msgctxt "subdivision"
+msgid "Wicklow"
+msgstr "Viklou grafystė"
+
+msgctxt "subdivision"
+msgid "Wielkopolskie"
+msgstr "Didžiosios Lenkijos vaivadija"
+
+msgctxt "subdivision"
+msgid "Wien"
+msgstr "Viena"
+
+msgctxt "subdivision"
+msgid "Wigan"
+msgstr "Viganas"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Kuala Lumpur"
+msgstr "Kvala Lumpūro federalinė·teritorija"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Labuan"
+msgstr "Labuano federalinė teritorija"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Putrajaya"
+msgstr "Putradžajos federalinė teritorija"
+
+msgctxt "subdivision"
+msgid "Wirral"
+msgstr "Viralis"
+
+msgctxt "subdivision"
+msgid "Wisconsin"
+msgstr "Viskonsinas"
+
+msgctxt "subdivision"
+msgid "Woleu-Ntem"
+msgstr "Volijo-Ntemo provincija"
+
+msgctxt "subdivision"
+msgid "Wolverhampton"
+msgstr "Volverhemptonas"
+
+msgctxt "subdivision"
+msgid "Worcestershire"
+msgstr "Vorčesteršyras"
+
+msgctxt "subdivision"
+msgid "Wyoming"
+msgstr "Vajomingas"
+
+msgctxt "subdivision"
+msgid "Xaignabouli"
+msgstr "Ksaignaboulis"
+
+msgctxt "subdivision"
+msgid "Xankəndi"
+msgstr "Stepanakertas"
+
+msgctxt "subdivision"
+msgid "Xaçmaz"
+msgstr "Kachmazas"
+
+msgctxt "subdivision"
+msgid "Xocalı"
+msgstr "Chojalis"
+
+msgctxt "subdivision"
+msgid "Xocavənd"
+msgstr "Chojavendas"
+
+msgctxt "subdivision"
+msgid "Xızı"
+msgstr "Kizis"
+
+msgctxt "subdivision"
+msgid "Yala"
+msgstr "Jala"
+
+msgctxt "subdivision"
+msgid "Yamagata"
+msgstr "Jamagatos prefektūra"
+
+msgctxt "subdivision"
+msgid "Yamaguchi"
+msgstr "Jamagučio prefektūra"
+
+msgctxt "subdivision"
+msgid "Yamanashi"
+msgstr "Jamanašio prefektūra"
+
+msgctxt "subdivision"
+msgid "Yambol"
+msgstr "Jambolas"
+
+msgctxt "subdivision"
+msgid "Yangon"
+msgstr "Jangono provincija"
+
+msgctxt "subdivision"
+msgid "Yap"
+msgstr "Japas"
+
+msgctxt "subdivision"
+msgid "Yaracuy"
+msgstr "Jarakujus"
+
+msgctxt "subdivision"
+msgid "Yardımlı"
+msgstr "Jardimlis"
+
+msgctxt "subdivision"
+msgid "Yaren"
+msgstr "Jarenas"
+
+msgctxt "subdivision"
+msgid "Yasothon"
+msgstr "Yasothonas"
+
+msgctxt "subdivision"
+msgid "Yevlax"
+msgstr "Jevlachas"
+
+msgctxt "subdivision"
+msgid "Yobe"
+msgstr "Jobės valstija"
+
+msgctxt "subdivision"
+msgid "Yogyakarta"
+msgstr "Džogjakarta"
+
+msgctxt "subdivision"
+msgid "Yonne"
+msgstr "Jona"
+
+msgctxt "subdivision"
+msgid "York"
+msgstr "Jorkas"
+
+msgctxt "subdivision"
+msgid "Yvelines"
+msgstr "Ivlinas"
+
+msgctxt "subdivision"
+msgid "Zacatecas"
+msgstr "Sakatekas"
+
+msgctxt "subdivision"
+msgid "Zachodniopomorskie"
+msgstr "Vakarų Pamario vaivadija"
+
+msgctxt "subdivision"
+msgid "Zadarska županija"
+msgstr "Zadaro apskritis"
+
+msgctxt "subdivision"
+msgid "Zagrebačka županija"
+msgstr "Zagrebo apskritis"
+
+msgctxt "subdivision"
+msgid "Zamfara"
+msgstr "Zamfaros valstija"
+
+msgctxt "subdivision"
+msgid "Zamora"
+msgstr "Samoros provincija"
+
+msgctxt "subdivision"
+msgid "Zaqatala"
+msgstr "Zakatala"
+
+msgctxt "subdivision"
+msgid "Zaragoza"
+msgstr "Saragosos provincija"
+
+msgctxt "subdivision"
+msgid "Zeeland"
+msgstr "Zelandija"
+
+msgctxt "subdivision"
+msgid "Zhemgang"
+msgstr "Žemgangas"
+
+msgctxt "subdivision"
+msgid "Zinder"
+msgstr "Zindero departamentas"
+
+msgctxt "subdivision"
+msgid "Zlín"
+msgstr "Zlynas"
+
+msgctxt "subdivision"
+msgid "Zlínský kraj"
+msgstr "Zlyno kraštas"
+
+msgctxt "subdivision"
+msgid "Znojmo"
+msgstr "Znoimas"
+
+msgctxt "subdivision"
+msgid "Zulia"
+msgstr "Sulija"
+
+msgctxt "subdivision"
+msgid "Zürich"
+msgstr "Ciūrichas"
+
+msgctxt "subdivision"
+msgid "Zəngilan"
+msgstr "Zangilanas"
+
+msgctxt "subdivision"
+msgid "Zərdab"
+msgstr "Zardabas"
+
+msgctxt "subdivision"
+msgid "Ávila"
+msgstr "Avilos provincija"
+
+msgctxt "subdivision"
+msgid "Évora"
+msgstr "Evoros apygarda"
+
+msgctxt "subdivision"
+msgid "Île-de-France"
+msgstr "Il de Fransas"
+
+msgctxt "subdivision"
+msgid "Ústecký kraj"
+msgstr "Ūsčio kraštas"
+
+msgctxt "subdivision"
+msgid "Ústí nad Labem"
+msgstr "Ūstis prie Labės"
+
+msgctxt "subdivision"
+msgid "Česká Lípa"
+msgstr "Česka Lypa"
+
+msgctxt "subdivision"
+msgid "České Budějovice"
+msgstr "Česke Budejovicai"
+
+msgctxt "subdivision"
+msgid "İmişli"
+msgstr "Imišlis"
+
+msgctxt "subdivision"
+msgid "İsmayıllı"
+msgstr "Ismailis"
+
+msgctxt "subdivision"
+msgid "Łódzkie"
+msgstr "Lodzės vaivadija"
+
+msgctxt "subdivision"
+msgid "Śląskie"
+msgstr "Silezijos vaivadija"
+
+msgctxt "subdivision"
+msgid "Świętokrzyskie"
+msgstr "Švento Kryžiaus vaivadija"
+
+msgctxt "subdivision"
+msgid "Şahbuz"
+msgstr "Šakbuzas"
+
+msgctxt "subdivision"
+msgid "Şamaxı"
+msgstr "Šamachis"
+
+msgctxt "subdivision"
+msgid "Şuşa"
+msgstr "Šušas"
+
+msgctxt "subdivision"
+msgid "Şəki"
+msgstr "Šekis"
+
+msgctxt "subdivision"
+msgid "Şəmkir"
+msgstr "Šamkiras"
+
+msgctxt "subdivision"
+msgid "Şərur"
+msgstr "Šaruras"
+
+msgctxt "subdivision"
+msgid "Šibensko-kninska županija"
+msgstr "Šibenikas-Kninas"
+
+msgctxt "subdivision"
+msgid "Šumperk"
+msgstr "Šumperkas"
+
+msgctxt "subdivision"
+msgid "Žilinský kraj"
+msgstr "Žilinos kraštas"

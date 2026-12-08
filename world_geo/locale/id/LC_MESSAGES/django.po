@@ -1,0 +1,724 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Afganistan"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Aljazair"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Samoa Amerika"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antartika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua dan Barbuda"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Bahama"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgia"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia dan Herzegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Pulau Bouvet"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Wilayah Samudra Hindia Britania"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kamboja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kepulauan Cayman"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Republik Afrika Tengah"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Chili"
+
+msgctxt "country"
+msgid "China"
+msgstr "Cina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Kepulauan Christmas"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kepulauan Cocos (Keeling)"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolombia"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komoro"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Republik Demokrat Congo"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Kepulauan Cook"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Kosta Rika"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroasia"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Siprus"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Pantai Gading"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominika"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Republik Dominika"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekuador"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Mesir"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Guinea Khatulistiwa"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Kepulauan Falkland (Malvinas)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Kepulauan Faroe"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Finlandia"
+
+msgctxt "country"
+msgid "France"
+msgstr "Perancis"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Guyana Perancis"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Polinesia Perancis"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Perancis, Wilayah Bagian Selatan"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Jerman"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Yunani"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Pulau Heard dan Kepulauan McDonald"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Takhta Suci Vatican (Negara Kota)"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hongaria"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Islandia"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Irlandia"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Pulau Man"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italia"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Jepang"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Yordania"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizstan"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lituania"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Luksemburg"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maladewa"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Kepulauan Marshall"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Martinik"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksiko"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Federasi Negara-negara Micronesia"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monako"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Maroko"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozambik"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Belanda"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Kaledonia Baru"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Selandia Baru"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaragua"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Pulau Norfolk"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Korea Utara"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Makedonia Utara"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Kepulauan Mariana Utara"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norwegia"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Negara Palestina"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Nugini"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipina"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polandia"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Puerto Riko"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rumania"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Federasi Rusia"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Ascension, dan Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts dan Nevis"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (wilayah Prancis)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre dan Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent dan Grenadines"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome dan Principe"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Arab Saudi"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapura"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten (wilayah Belanda)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slowakia"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Kepulauan Solomon"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Afrika Selatan"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Georgia Selatan dan Kepulauan Sandwich Selatan"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Korea Selatan"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Sudan Selatan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Spanyol"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard dan Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Swedia"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Swiss"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "Suriah"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Timor Timur"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad dan Tobago"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Kepulauan Turks dan Caicos"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Turki"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Uni Emirat Arab"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Britania Raya"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Amerika Serikat"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Kepulauan Terluar Kecil Amerika Serikat"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Kepulauan Virgin Inggris"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Kepulauan Virgin, A.S."
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis dan Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Sahara Barat"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Yaman"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Kepulauan Åland"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Samoa Amerika"
+
+msgctxt "subdivision"
+msgid "Antrim and Newtownabbey"
+msgstr "Antrim dan Newtownabbey"
+
+msgctxt "subdivision"
+msgid "Ards and North Down"
+msgstr "Ards dan North Down"
+
+msgctxt "subdivision"
+msgid "Argyll and Bute"
+msgstr "Argyll dan Bute"
+
+msgctxt "subdivision"
+msgid "Assa-Zag (EH-partial)"
+msgstr "Assa-Zag (parsial EH)"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "Wilayah Ibukota Australia"
+
+msgctxt "subdivision"
+msgid "Barking and Dagenham"
+msgstr "Barking dan Dagenham"
+
+msgctxt "subdivision"
+msgid "Bristol, City of"
+msgstr "Kota Bristol"
+
+msgctxt "subdivision"
+msgid "Causeway Coast and Glens"
+msgstr "Causeway Coast dan Glens"
+
+msgctxt "subdivision"
+msgid "Central Equatoria"
+msgstr "Equatoria Tengah"
+
+msgctxt "subdivision"
+msgid "Christ Church"
+msgstr "Gereja Kristus"
+
+msgctxt "subdivision"
+msgid "Constantine"
+msgstr "Konstantinopel"
+
+msgctxt "subdivision"
+msgid "Derry and Strabane"
+msgstr "Derry dan Strabane"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Timur"
+
+msgctxt "subdivision"
+msgid "East Sussex"
+msgstr "Sussex Timur"
+
+msgctxt "subdivision"
+msgid "Eastern"
+msgstr "Belahan Timur"
+
+msgctxt "subdivision"
+msgid "Eastern Equatoria"
+msgstr "Equatoria Timur"
+
+msgctxt "subdivision"
+msgid "Edinburgh, City of"
+msgstr "Kota Edinburgh"
+
+msgctxt "subdivision"
+msgid "Es-Semara (EH-partial)"
+msgstr "Es-Semara (parsial EH)"
+
+msgctxt "subdivision"
+msgid "Far North"
+msgstr "Utara Jauh"
+
+msgctxt "subdivision"
+msgid "Fermanagh and Omagh"
+msgstr "Fermanagh dan Omagh"
+
+msgctxt "subdivision"
+msgid "Genève"
+msgstr "Jenewa"
+
+msgctxt "subdivision"
+msgid "Guelmim-Oued Noun (EH-partial)"
+msgstr "Kata Benda Guelmim-Oued (parsial EH)"
+
+msgctxt "subdivision"
+msgid "Guyane (française)"
+msgstr "Guyana (perancis)"
+
+msgctxt "subdivision"
+msgid "Hammersmith and Fulham"
+msgstr "Hammersmith dan Fulham"
+
+msgctxt "subdivision"
+msgid "Kensington and Chelsea"
+msgstr "Kensington dan Chelsea"
+
+msgctxt "subdivision"
+msgid "Landskapet Åland"
+msgstr "Ahvenanmaan maakunta"
+
+msgctxt "subdivision"
+msgid "Laâyoune-Sakia El Hamra (EH-partial)"
+msgstr "Laâyoune-Sakia El Hamra (parsial EH)"
+
+msgctxt "subdivision"
+msgid "Lisburn and Castlereagh"
+msgstr "Lisburn dan Castlereagh"
+
+msgctxt "subdivision"
+msgid "London, City of"
+msgstr "Kota London"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Luksemburg"
+
+msgctxt "subdivision"
+msgid "Marrakech"
+msgstr "Marrakesh"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "Martinik"
+
+msgctxt "subdivision"
+msgid "Mid and East Antrim"
+msgstr "Antrim Tengah dan Timur"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "Kepulauan Midway"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "Newfoundland dan Labrador"
+
+msgctxt "subdivision"
+msgid "Newry, Mourne and Down"
+msgstr "Newry, Mourne, dan Down"
+
+msgctxt "subdivision"
+msgid "Normandie"
+msgstr "Normandia"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Utara"
+
+msgctxt "subdivision"
+msgid "North Gaza"
+msgstr "Gaza Utara"
+
+msgctxt "subdivision"
+msgid "North-West"
+msgstr "Barat Laut"
+
+msgctxt "subdivision"
+msgid "Northern Bahr el Ghazal"
+msgstr "Bahr el Ghazal Utara"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Kepulauan Mariana Utara"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Wilayah Utara"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Pulau Pangeran Edward"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "Puerto Riko"
+
+msgctxt "subdivision"
+msgid "Saint Helena"
+msgstr "Santa Helena"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Selatan"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Australia Selatan"
+
+msgctxt "subdivision"
+msgid "South-West"
+msgstr "Barat Daya"
+
+msgctxt "subdivision"
+msgid "Southern"
+msgstr "Selatan"
+
+msgctxt "subdivision"
+msgid "Tan-Tan (EH-partial)"
+msgstr "Tan-Tan (parsial EH)"
+
+msgctxt "subdivision"
+msgid "Tarfaya (EH-partial)"
+msgstr "Tarfaya (parsial EH)"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Kepulauan Terluar Kecil Amerika Serikat"
+
+msgctxt "subdivision"
+msgid "Upper Nile"
+msgstr "Nil Hulu"
+
+msgctxt "subdivision"
+msgid "Villa Clara"
+msgstr "c"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "Pulau Wake"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Barat"
+
+msgctxt "subdivision"
+msgid "West Sussex"
+msgstr "Sussex Barat"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Australia Barat"
+
+msgctxt "subdivision"
+msgid "Western Bahr el Ghazal"
+msgstr "Bahr el Ghazal Barat"
+
+msgctxt "subdivision"
+msgid "Western Equatoria"
+msgstr "Equatoria Barat"

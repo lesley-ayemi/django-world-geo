@@ -6,6 +6,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- Translated country names in 84 languages, and state and province names where iso-codes has them. Names follow the active language in forms, the JSON endpoints and `str()`, and fall back to English.
+- `Country.translated_name` and `Subdivision.translated_name`. The country detail endpoint also returns `translated_name`.
+
+### Changed
+
+- Dropdowns and the JSON endpoints sort by the translated name, ignoring accents. `WORLD_GEO_FIRST` countries still come first.
+- `str(country)` and `str(subdivision)` return the translated name. `name` is still the English name stored in the database.
+- The JSON endpoints add `Vary: Accept-Language` when internationalisation is on.
+- The wheel is now about 1.5 MB, because it includes the translations.
+
 ## [0.2.0] - 2026-12-08
 
 ### Added

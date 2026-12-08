@@ -5,6 +5,8 @@ world_geo/data/world.json is built from two sources under their own licences:
   Debian iso-codes 4.20.1, https://salsa.debian.org/iso-codes-team/iso-codes
   Licensed under the GNU Lesser General Public License, version 2.1 or later.
   The full text is in LICENSES/LGPL-2.1-or-later.txt.
+  The translations of country and subdivision names in world_geo/locale come
+  from the same release, under the same licence.
 
 - Capital, continent, top-level domain, currency, dialling code, postal-code
   format and pattern, languages, population, area and neighbours:

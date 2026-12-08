@@ -1,0 +1,668 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: ht\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Afganistan"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Albani"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Aljeri"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "Andora"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antatik"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Ajantin"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Ameni"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Ostrali"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Otrich"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azerbaydjan"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Barayn"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Bangladèch"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "Lababad"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Byelorisi"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Bèljik"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Beliz"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "Benen"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "Bermid"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Boutan"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Bolivi"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brezil"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bilgari"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "Boukinafaso"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "Bouroundi"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kanbòdj"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamewoun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kayman"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Repiblik santafrik"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Tchad"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Chili"
+
+msgctxt "country"
+msgid "China"
+msgstr "Chin"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolonbi"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komò"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Kostarika"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroasi"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kiba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Chip"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Tchèki"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danmak"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominik"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Dominikani"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekwatè"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Ejip"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "Salvadò"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Gine ekwateryal"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Eritre"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Estoni"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etyopi"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Fidji"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Fenlann"
+
+msgctxt "country"
+msgid "France"
+msgstr "Frans"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Giyàn franse"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "Ganbi"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Jeoji"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Almay"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Gana"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Grès"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Groenlann"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "Grenad"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Gwadloup"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Gwatemala"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Gine"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Gine-Bisao"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "Giyàn"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "Ayiti"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "Ondiras"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Ongri"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Islann"
+
+msgctxt "country"
+msgid "India"
+msgstr "End"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Endonezi"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Ilann"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "Izrayèl"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Itali"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamayik"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Japon"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Jòdani"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kazakstan"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "Kiribès"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Kowet"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgistan"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Letoni"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Liban"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "Lezoto"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Liberya"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Libi"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "Lichtènstayn"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lityani"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Liksanbou"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Malezi"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldiv"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "Malt"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Matinik"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Moritani"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Moris"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksik"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Moldavi"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monako"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Mongoli"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "Montenegwo"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Mawòk"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozanbik"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "Bimani"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Namibi"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "Naorou"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Peyiba"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Nouvèl Kaledoni"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Nouvèl Zelann"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaragwa"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "Nijè"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Nijerya"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Nòvèj"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "Omàn"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "Palao"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papwazi-Nouvèl-Gine"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Paragwe"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "Pewou"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipin"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polòy"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Pòtigal"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Pòtoriko"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Katar"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Woumani"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "La Reyinyon"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "Sen Maren"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Arabi Sawoudit"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Sèbi"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Sechèl"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Syera Leòn"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Sengapou"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slovaki"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Sloveni"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Salomon"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Somali"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Afrik disid"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Soudan Disid"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Espay"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "Srilanka"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Soudan"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Sirinam"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Syèd"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Swis"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "Taywann"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadjikistan"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "Tanzani"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Tayilann"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Timò oryantal"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tinizi"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "Tirkmenistan"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "Touvalou"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "Ouganda"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ikrèn"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Emira Arab Ini"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Wayòm Ini"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Etazini"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Irigwe"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Ouzbekistan"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "Vanwatou"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "Venezwela"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "Vyetnam"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Sahara oksidantal"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Yemèn"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Zanbi"

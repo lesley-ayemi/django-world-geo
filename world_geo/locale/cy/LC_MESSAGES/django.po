@@ -1,0 +1,892 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: cy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Samoa America"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua a Barbuda"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Yr Ariannin"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Awstralia"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Awstria"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Y Bahamas"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Belarws"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Gwlad Belg"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Belîs"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Bolifia"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius a Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia a Hercegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Ynys Bouvet"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Tiriogaeth Brydeinig Cefnfor India"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bwlgaria"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "Bwrwndi"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Penrhyn Verde"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Camerŵn"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Ynysoedd Cayman"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Gweriniaeth Canolbarth Affrica"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Tchad"
+
+msgctxt "country"
+msgid "China"
+msgstr "Tsieina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Ynys y Nadolig"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Ynysoedd Cocos (Keeling)"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Congo, Gweriniaeth Ddemocrataidd y"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Ynysoedd Cook"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Ciwba"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Tsiecia"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Denmarc"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Gweriniaeth Dominica"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ecwador"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Yr Aifft"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Guinea Gyhydeddol"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Ynysoedd y Falklands (Malvinas)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Ynysoedd Ffaro"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Ffiji"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Y Ffindir"
+
+msgctxt "country"
+msgid "France"
+msgstr "Ffrainc"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Guiana Ffrangeg"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Polynesia Ffrengig"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Yr Almaen"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Groeg"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Yr Ynys Las"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Gwatemala"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "Ynys y Garn"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Ynysoedd Heard a McDonald"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Yr Esgobaeth Sanctaidd (Talaith Dinas y Fatican)"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hwngari"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Gwlad yr Iâ"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irac"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Iwerddon"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Ynys Manaw"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Yr Eidal"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Gwlad Iorddonen"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kazakstan"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Coweit"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Latfia"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Libanus"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lithwania"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Lwcsembwrg"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Ynysoedd Marshall"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Mecsico"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Micronesia, Taleithiau Cyfunol"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Moldofa"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Moroco"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mosambic"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Yr Iseldiroedd"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Caledonia Newydd"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Seland Newydd"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Ynys Norfolk"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Gogledd Corea"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Gogledd Macedonia"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Ynysoedd Gogledd Mariana"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norwy"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "Pacistan"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestina, Gwladwriaeth"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Guinea Newydd"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "Periw"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Y Philipinau"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Gwlad Pwyl"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Portiwgal"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rwmania"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Ffederasiwn Rwsia"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Dyrchafael a Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts a Nevis"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (rhan Ffrengig)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre a Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent a'r Grenadines"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome a Principe"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten (Rhan Iseldiraidd)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slofacia"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Slofenia"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Ynysoedd Solomon"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "De Affrica"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "De Georgia ac Ynysoedd Sandwich y De"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "De Corea"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "De Swdan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Sbaen"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Y Swdan"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard a Jan Mayen"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Y Swistir"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "Tansanïa"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Gwlad Thai"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad a Tobago"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Twnisia"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Ynysoedd Turks a Caicos"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "Twfalw"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Twrci"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Wcrain"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Yr Emiradau Arabaidd Unedig"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Y Deyrnas Unedig"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Yr Unol Daleithiau"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Ynysoedd Pellennig Bychain yr Unol Daleithiau"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Wsbecistan"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "Feneswela"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "Fietnam"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Ynysoedd Virgin, Prydeinig"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Ynysoedd Virgin, U.D.A."
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis a Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Gorllewin Sahara"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Ynysoedd Åland"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Samoa America"
+
+msgctxt "subdivision"
+msgid "Antwerpen"
+msgstr "Antwerp"
+
+msgctxt "subdivision"
+msgid "Armagh City, Banbridge and Craigavon"
+msgstr "Armagh, Banbridge a Chraigavon"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "Tiriogaeth Prifddinas Awstralia"
+
+msgctxt "subdivision"
+msgid "Bakı"
+msgstr "Baku"
+
+msgctxt "subdivision"
+msgid "Barbuda"
+msgstr "Barbiwda"
+
+msgctxt "subdivision"
+msgid "Bedford"
+msgstr "Rhydwely"
+
+msgctxt "subdivision"
+msgid "Belfast City"
+msgstr "Belffast"
+
+msgctxt "subdivision"
+msgid "Brabant wallon"
+msgstr "Brabant Walonaidd"
+
+msgctxt "subdivision"
+msgid "Bridgend"
+msgstr "Pen-y-bont ar Ogwr"
+
+msgctxt "subdivision"
+msgid "Bristol, City of"
+msgstr "Bryste"
+
+msgctxt "subdivision"
+msgid "Brčko distrikt"
+msgstr "Ardal Brčko"
+
+msgctxt "subdivision"
+msgid "Caerphilly"
+msgstr "Caerffili"
+
+msgctxt "subdivision"
+msgid "California"
+msgstr "Califfornia"
+
+msgctxt "subdivision"
+msgid "Cambridgeshire"
+msgstr "Swydd Caergrawnt"
+
+msgctxt "subdivision"
+msgid "Cardiff"
+msgstr "Caerdydd"
+
+msgctxt "subdivision"
+msgid "Carmarthenshire"
+msgstr "Sir Gaerfyrddin"
+
+msgctxt "subdivision"
+msgid "Causeway Coast and Glens"
+msgstr "Causeway Coast a Glens"
+
+msgctxt "subdivision"
+msgid "Ceredigion"
+msgstr "Ceredigion"
+
+msgctxt "subdivision"
+msgid "Cheshire East"
+msgstr "Dwyrain Swydd Gaer"
+
+msgctxt "subdivision"
+msgid "Cheshire West and Chester"
+msgstr "Gorllewin Swydd Gaer a Chaer"
+
+msgctxt "subdivision"
+msgid "City of Freeport"
+msgstr "Dinas Freeport"
+
+msgctxt "subdivision"
+msgid "Cornwall"
+msgstr "Cernyw"
+
+msgctxt "subdivision"
+msgid "Coventry"
+msgstr "Cofentri"
+
+msgctxt "subdivision"
+msgid "Cumbria"
+msgstr "Cymbria"
+
+msgctxt "subdivision"
+msgid "Denbighshire"
+msgstr "Sir Ddinbych"
+
+msgctxt "subdivision"
+msgid "Devon"
+msgstr "Dyfnaint"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Dalgylch Columbia"
+
+msgctxt "subdivision"
+msgid "Dubayy"
+msgstr "Dubai"
+
+msgctxt "subdivision"
+msgid "Dumfries and Galloway"
+msgstr "Dumfries a Galloway"
+
+msgctxt "subdivision"
+msgid "Durham, County"
+msgstr "Dyrham, Swydd"
+
+msgctxt "subdivision"
+msgid "England"
+msgstr "Lloegr"
+
+msgctxt "subdivision"
+msgid "Federacija Bosne i Hercegovine"
+msgstr "Bosnia-Hertsegofina"
+
+msgctxt "subdivision"
+msgid "Flintshire"
+msgstr "Sir y Fflint"
+
+msgctxt "subdivision"
+msgid "Genève"
+msgstr "Genefa"
+
+msgctxt "subdivision"
+msgid "Gloucestershire"
+msgstr "Swydd Gaerloyw"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "Gwam"
+
+msgctxt "subdivision"
+msgid "Hammersmith and Fulham"
+msgstr "Hammersmith a Fulham"
+
+msgctxt "subdivision"
+msgid "Herefordshire"
+msgstr "Swydd Henffordd"
+
+msgctxt "subdivision"
+msgid "Isle of Anglesey"
+msgstr "Ynys Môn"
+
+msgctxt "subdivision"
+msgid "Isle of Wight"
+msgstr "Ynys Wyth"
+
+msgctxt "subdivision"
+msgid "Kensington and Chelsea"
+msgstr "Kensington a Chelsea"
+
+msgctxt "subdivision"
+msgid "Kent"
+msgstr "Caint"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "Kabul"
+
+msgctxt "subdivision"
+msgid "Leicester"
+msgstr "Caerlŷr"
+
+msgctxt "subdivision"
+msgid "Leicestershire"
+msgstr "Swydd Gaerlŷr"
+
+msgctxt "subdivision"
+msgid "Liverpool"
+msgstr "Lerpwl"
+
+msgctxt "subdivision"
+msgid "London, City of"
+msgstr "Llundain, Dinas"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Lwcsembwrg"
+
+msgctxt "subdivision"
+msgid "Manchester"
+msgstr "Manceinion"
+
+msgctxt "subdivision"
+msgid "Merthyr Tydfil"
+msgstr "Merthyr Tudful"
+
+msgctxt "subdivision"
+msgid "Monmouthshire"
+msgstr "Sir Fynwy"
+
+msgctxt "subdivision"
+msgid "Naxçıvan"
+msgstr "Nakhichevan"
+
+msgctxt "subdivision"
+msgid "Neath Port Talbot"
+msgstr "Castell-nedd Port Talbot"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "Mecsico Newydd"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "De Cymru Newydd"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "Efrog Newydd"
+
+msgctxt "subdivision"
+msgid "Newport"
+msgstr "Casnewydd"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "Gogledd Carolina"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "Gogledd Dakota"
+
+msgctxt "subdivision"
+msgid "Northern Ireland"
+msgstr "Gogledd Iwerddon"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Ynysoedd Gogledd Mariana"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Tiriogaeth y Gogledd"
+
+msgctxt "subdivision"
+msgid "Oxfordshire"
+msgstr "Swydd Rydychen"
+
+msgctxt "subdivision"
+msgid "Pembrokeshire"
+msgstr "Sir Benfro"
+
+msgctxt "subdivision"
+msgid "Rhondda Cynon Taff"
+msgstr "Rhondda Cynon Taf"
+
+msgctxt "subdivision"
+msgid "Saint Andrew"
+msgstr "Sant Andrew"
+
+msgctxt "subdivision"
+msgid "Saint George"
+msgstr "San Siôr"
+
+msgctxt "subdivision"
+msgid "Saint James"
+msgstr "Sant James"
+
+msgctxt "subdivision"
+msgid "Saint John"
+msgstr "Sant Ioan"
+
+msgctxt "subdivision"
+msgid "Saint Joseph"
+msgstr "Sant Joseph"
+
+msgctxt "subdivision"
+msgid "Saint Lucy"
+msgstr "Santes Lucy"
+
+msgctxt "subdivision"
+msgid "Saint Mary"
+msgstr "Santes Fair"
+
+msgctxt "subdivision"
+msgid "Saint Michael"
+msgstr "Sant Michael"
+
+msgctxt "subdivision"
+msgid "Saint Paul"
+msgstr "Sant Paul"
+
+msgctxt "subdivision"
+msgid "Saint Peter"
+msgstr "Sant Pedr"
+
+msgctxt "subdivision"
+msgid "Saint Philip"
+msgstr "Sant Philip"
+
+msgctxt "subdivision"
+msgid "Saint Thomas"
+msgstr "Sant Thomas"
+
+msgctxt "subdivision"
+msgid "Sofia (stolitsa)"
+msgstr "Sofia"
+
+msgctxt "subdivision"
+msgid "Somerset"
+msgstr "Gwlad yr Haf"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "De Awstralia"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "De Carolina"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "De Dakota"
+
+msgctxt "subdivision"
+msgid "Swansea"
+msgstr "Abertawe"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "Tirana"
+
+msgctxt "subdivision"
+msgid "Torfaen"
+msgstr "Tor-faen"
+
+msgctxt "subdivision"
+msgid "Toshkent"
+msgstr "Tashkent"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Ynysyoedd Americanaidd Ymylol"
+
+msgctxt "subdivision"
+msgid "Vale of Glamorgan, The"
+msgstr "Bro Morgannwg"
+
+msgctxt "subdivision"
+msgid "Vermont"
+msgstr "Ynysyoedd Prydeinig y Wyryf"
+
+msgctxt "subdivision"
+msgid "Virgin Islands, U.S."
+msgstr "Ynysyoedd Americanaidd y Wyryf (U.S.)"
+
+msgctxt "subdivision"
+msgid "Wales"
+msgstr "Cymru"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "Gorllewin Virginia"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Gorllewin Awstralia"
+
+msgctxt "subdivision"
+msgid "Westminster"
+msgstr "San Steffan"
+
+msgctxt "subdivision"
+msgid "Wien"
+msgstr "Fienna"
+
+msgctxt "subdivision"
+msgid "Wrexham"
+msgstr "Wrecsam"
+
+msgctxt "subdivision"
+msgid "York"
+msgstr "Efrog"
+
+msgctxt "subdivision"
+msgid "Zaire"
+msgstr "Saïre"

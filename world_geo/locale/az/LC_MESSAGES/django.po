@@ -1,0 +1,928 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Əfqanıstan"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Albaniya"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Əlcəzair"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Amerikan Samoa"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "Anqola"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "Anquilla"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antarktika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antiq və Barbuda"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Ermənistan"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Avstraliya"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Avstriya"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azərbaycan"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Bahama"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Bahreyn"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Banqladeş"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Belarusiya"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belçika"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Beliz"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Butan"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Boliviya"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosniya və Herzoqovina"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "Botsvana"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Buvet Adası"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Braziliya"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Britaniya Hind Okeanı Sahəsi"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "Bruney Darüssəlam"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bolqarıstan"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kambodja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kayman Adaları"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Mərkəzi Afrika Respublikası"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Çad"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Çili"
+
+msgctxt "country"
+msgid "China"
+msgstr "Çin"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Kristmas Adası"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kokos Adası"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolumbiya"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komor"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Konqo"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Cook Adaları"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Kosta Rika"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Xırvatıstan"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Kipr"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Kot Divuar"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danimarka"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Cibuti"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominik"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Dominikan Respublikası"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekvador"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Misir"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "Elsalvador"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ekvatorial Qvineya"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Eritre"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Estoniya"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Efiopiya"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Fokland Adaları (Malvin)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Faro Adaları"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Fici"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Finlandiya"
+
+msgctxt "country"
+msgid "France"
+msgstr "Fransa"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Fransız Gvineyası"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Fransız Poloneziyası"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "Qabon"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "Qambiya"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Gürcüstan"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Almaniya"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Qana"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Yunanıstan"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Qrinland"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "Qrenada"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Quadelup"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "Quam"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Quatemala"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Qvineya"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Qvineya Bissau"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "Quyana"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Holy See (Vatikan Şəhər Dövləti)"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Honq Konq"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Macarıstan"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "İslandiya"
+
+msgctxt "country"
+msgid "India"
+msgstr "Hindistan"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "İndoneziya"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "İraq"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "İrlandiya"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "İsrail"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "İtaliya"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Yamayka"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Yaponiya"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "İordaniya"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Qazaxstan"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Küveyt"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Qırğızıstan"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Latviya"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Livan"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "Lesoto"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Liberiya"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "Lixtenşteyn"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Litva"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Lüksemburq"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Makao"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madaqaskar"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "Malavi"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Malayziya"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Marşal Adaları"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Martiniq"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Mavritaniya"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "Mayot"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksika"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monako"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Monqolustan"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Mərakeş"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozambiq"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Namibiya"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Hollandiya"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Yeni Kaledoniya"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Yeni Zellandiya"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaraqua"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Nigeriya"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Norfolk Adaları"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Şimali Marian Adaları"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norveç"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Yeni Qvineya"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Paraqvay"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filippin"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "Pitkairn"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polşa"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Portuqaliya"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Porto Riko"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Katar"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Ruminıya"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Rusiya Federasiyası"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "Rvanda"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "Reyunion"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome və Prinsip"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Səudiyyə Ərəbistan"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "Seneqal"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Seyşel"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Siera Lione"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Sinqapur"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slovakiya"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Sloveniya"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Solomon Adaları"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Somali"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Cənubi Afrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Cənubi Georgiya və Cənubi Sendviç Adaları"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "İspaniya"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "Şri Lanka"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard və Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "İsveç"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "İsveçrə"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "Tayvan"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tacikistan"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Tayland"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "Toqo"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "Tokelo"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "Tonqa"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad və Tobaqo"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tunis"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "Türkmənistan"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Türkiyə"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "Uqanda"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukrayna"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Birləşmiş Ərəb Əmirlikləri"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Birləşmiş Ştatlar"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Birləşmiş Ştatlar Yanı Kiçik Adalar"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Uruqvay"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Özbəkistan"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Virgin Adaları, Britaniya"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Virgin Adaları, ABŞ"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Vallis və Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Qərbi Saxara"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Yəmən"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Zambiya"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "Zimbabve"
+
+msgctxt "subdivision"
+msgid "Alaska"
+msgstr "Alyaska"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Amerikan Samoa"
+
+msgctxt "subdivision"
+msgid "Belize"
+msgstr "Beliz"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "Britaniya Kolumbiyası"
+
+msgctxt "subdivision"
+msgid "Connecticut"
+msgstr "Konnektikut"
+
+msgctxt "subdivision"
+msgid "Delaware"
+msgstr "Delaveyr"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Kolumbiya Rayonu"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "Cibuti"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "Gürcüstan"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "Quadelup"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "Quam"
+
+msgctxt "subdivision"
+msgid "Guatemala"
+msgstr "Quatemala"
+
+msgctxt "subdivision"
+msgid "Hawaii"
+msgstr "Havayi"
+
+msgctxt "subdivision"
+msgid "Idaho"
+msgstr "İdaho"
+
+msgctxt "subdivision"
+msgid "Illinois"
+msgstr "İllinoys"
+
+msgctxt "subdivision"
+msgid "Indiana"
+msgstr "İndiana"
+
+msgctxt "subdivision"
+msgid "Iowa"
+msgstr "İova"
+
+msgctxt "subdivision"
+msgid "Kentucky"
+msgstr "Kentakki"
+
+msgctxt "subdivision"
+msgid "Louisiana"
+msgstr "Luiziana"
+
+msgctxt "subdivision"
+msgid "Maine"
+msgstr "Mayn"
+
+msgctxt "subdivision"
+msgid "Massachusetts"
+msgstr "Massaçusets"
+
+msgctxt "subdivision"
+msgid "Michigan"
+msgstr "Miçiqan"
+
+msgctxt "subdivision"
+msgid "Mississippi"
+msgstr "Missisipi"
+
+msgctxt "subdivision"
+msgid "Missouri"
+msgstr "Missuri"
+
+msgctxt "subdivision"
+msgid "New Brunswick"
+msgstr "Yeni Brunsvik"
+
+msgctxt "subdivision"
+msgid "New Hampshire"
+msgstr "Yeni Həmpşayr"
+
+msgctxt "subdivision"
+msgid "New Jersey"
+msgstr "Yeni Cersi"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "Yeni Meksika"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "Nyu York"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "Şimali Karolayna"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "Şimali Dakota"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Şimali Marian Adaları"
+
+msgctxt "subdivision"
+msgid "Nova Scotia"
+msgstr "Nova Skotiya"
+
+msgctxt "subdivision"
+msgid "Ohio"
+msgstr "Ohayo"
+
+msgctxt "subdivision"
+msgid "Oregon"
+msgstr "Oreqon"
+
+msgctxt "subdivision"
+msgid "Pennsylvania"
+msgstr "Pensilvaniya"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Şəhzadə Edvard Adası"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "Porto Riko"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "Kvebek"
+
+msgctxt "subdivision"
+msgid "Rhode Island"
+msgstr "Rhod Adası"
+
+msgctxt "subdivision"
+msgid "Saskatchewan"
+msgstr "Saskaçevan"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "Cənubi Karolayna"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "Cənubi Dakota"
+
+msgctxt "subdivision"
+msgid "Tennessee"
+msgstr "Tennesse"
+
+msgctxt "subdivision"
+msgid "Texas"
+msgstr "Teksas"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Birləşmiş Ştatlar yanı Kiçik Adalar"
+
+msgctxt "subdivision"
+msgid "Utah"
+msgstr "Yuta"
+
+msgctxt "subdivision"
+msgid "Virginia"
+msgstr "Virciniya"
+
+msgctxt "subdivision"
+msgid "Washington"
+msgstr "Vaşinqton"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "Qərbi Virciniya"
+
+msgctxt "subdivision"
+msgid "Wisconsin"
+msgstr "Viskonsin"
+
+msgctxt "subdivision"
+msgid "Wyoming"
+msgstr "Vyominq"
+
+msgctxt "subdivision"
+msgid "Zaire"
+msgstr "Zair"

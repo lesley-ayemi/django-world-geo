@@ -1,0 +1,532 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Algerie"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Amerikansk Samoa"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antarktika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua og Barbuda"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Østerrike"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Aserbajdsjan"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Hviterussland"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgia"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius og Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia-Hercegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Bouvetøya"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Det britiske territoriet i Indiahavet"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Kapp Verde"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kambodsja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Caymanøyene"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Den sentralafrikanske republikk"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Tsjad"
+
+msgctxt "country"
+msgid "China"
+msgstr "Kina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Christmasøya"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kokosøyene"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komorene"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Kongo"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Kongo, Den demokratiske republikk"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Cookøyene"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroatia"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Kypros"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Tsjekkia"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Elfenbenskysten"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danmark"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Den dominikanske republikk"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ekvatorial-Guinea"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Estland"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "Eswatini (tidligere Swasiland)"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Falklandsøyene"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Færøyene"
+
+msgctxt "country"
+msgid "France"
+msgstr "Frankrike"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Fransk Guyana"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Fransk Polynesia"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Franske sørlige territorier"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Tyskland"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Hellas"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Grønland"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard- og McDonaldøyene"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Vatikanstaten"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Hongkong"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Ungarn"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Island"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Irland"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Man"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italia"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kasakhstan"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgisistan"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Libanon"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Litauen"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldivene"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Marshalløyene"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mikronesia, Føderasjonen"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Marokko"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mosambik"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Nederland"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Ny-Caledonia"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Norfolkøya"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Nord-Korea"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Nord-Makedonia"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Nord-Marianene"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norge"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestina, staten"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Ny-Guinea"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filippinene"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polen"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Den russiske føderasjon"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "Saint-Barthélemy"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Ascension og Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts og Nevis"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (fransk del)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint-Pierre og Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent og Grenadinene"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "São Tomé og Príncipe"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Saudi-Arabia"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Seychellene"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten (nederlandsk del)"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Salomonøyene"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Sør-Afrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Sør-Georgia og Sør-Sandwichøyene"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Sør-Korea"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Sør-Sudan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Spania"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard og Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Sverige"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Sveits"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadsjikistan"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Øst-Timor"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad og Tobago"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Turks- og Caicosøyene"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Tyrkia"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "De forente arabiske emirater"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Storbritannia"
+
+msgctxt "country"
+msgid "United States"
+msgstr "De forente stater"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Mindre utenforliggende øyer til USA"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Usbekistan"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Jomfruøyene (Storbritannia)"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Jomfruøyene (USA)"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis og Futunaøyene"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Vest-Sahara"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Jemen"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Åland"
+
+msgctxt "subdivision"
+msgid "Etelä-Karjala"
+msgstr "Södra Karelen"
+
+msgctxt "subdivision"
+msgid "Etelä-Pohjanmaa"
+msgstr "Södra Österbotten"
+
+msgctxt "subdivision"
+msgid "Etelä-Savo"
+msgstr "Södra Savolax"
+
+msgctxt "subdivision"
+msgid "Kainuu"
+msgstr "Kajanaland"
+
+msgctxt "subdivision"
+msgid "Kanta-Häme"
+msgstr "Egentliga Tavastland"
+
+msgctxt "subdivision"
+msgid "Keski-Pohjanmaa"
+msgstr "Mellersta Österbotten"
+
+msgctxt "subdivision"
+msgid "Keski-Suomi"
+msgstr "Mellersta Finland"
+
+msgctxt "subdivision"
+msgid "Kymenlaakso"
+msgstr "Kymmenedalen"
+
+msgctxt "subdivision"
+msgid "Landskapet Åland"
+msgstr "Åland"
+
+msgctxt "subdivision"
+msgid "Lappi"
+msgstr "Lappland"
+
+msgctxt "subdivision"
+msgid "Pirkanmaa"
+msgstr "Birkaland"
+
+msgctxt "subdivision"
+msgid "Pohjanmaa"
+msgstr "Österbotten"
+
+msgctxt "subdivision"
+msgid "Pohjois-Karjala"
+msgstr "Norra Karelen"
+
+msgctxt "subdivision"
+msgid "Pohjois-Pohjanmaa"
+msgstr "Norra Österbotten"
+
+msgctxt "subdivision"
+msgid "Pohjois-Savo"
+msgstr "Norra Savolax"
+
+msgctxt "subdivision"
+msgid "Päijät-Häme"
+msgstr "Päijänne-Tavastland"
+
+msgctxt "subdivision"
+msgid "Uusimaa"
+msgstr "Nyland"
+
+msgctxt "subdivision"
+msgid "Varsinais-Suomi"
+msgstr "Egentliga Finland"

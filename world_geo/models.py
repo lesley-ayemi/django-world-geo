@@ -1,5 +1,6 @@
 from django.db import models
 from django.utils.text import slugify
+from django.utils.translation import pgettext
 
 
 class Continent(models.TextChoices):
@@ -60,7 +61,15 @@ class Country(models.Model):
         ]
 
     def __str__(self):
-        return self.name
+        return self.translated_name
+
+    @property
+    def translated_name(self):
+        """``name`` in the active language, e.g. "Allemagne" for Germany in French.
+
+        Falls back to the English ``name`` when there's no translation.
+        """
+        return pgettext("country", self.name)
 
     def save(self, *args, **kwargs):
         if not self.slug:
@@ -116,7 +125,12 @@ class Subdivision(models.Model):
         ordering = ["name"]
 
     def __str__(self):
-        return self.name
+        return self.translated_name
+
+    @property
+    def translated_name(self):
+        """``name`` in the active language where iso-codes has one, otherwise ``name``."""
+        return pgettext("subdivision", self.name)
 
 
 class Address(models.Model):

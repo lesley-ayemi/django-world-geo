@@ -1,0 +1,700 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: br\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Aljeria"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Samoa Amerikan"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antarktika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua ha Barbuda"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Arc'hantina"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Aostralia"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Aostria"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azerbaidjan"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Bahrein"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgia"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Bhoutan"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius ha Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia-ha-Herzegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Enez Bouvet"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Tiriad Meurvor Indez Breizh-Veur"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Kab Glas"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kambodja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kameroun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Inizi Cayman"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Republik Kreizafrikan"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Tchad"
+
+msgctxt "country"
+msgid "China"
+msgstr "Sina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Tiriad Enez Christmas"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Inizi Cocos"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kolombia"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Komorez"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Republik Kongo"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Republik Demokratel Kongo"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Inizi Cook"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroatia"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "Kòrsou"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Enez Chipr"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Tchekia"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Aod an Olifant"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danmark"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Dominika"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Republik Dominikan"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ekuador"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Egipt"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "Salvador"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ginea ar C'heheder"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Maloù, Inizi (Falkland)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Faero"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Fidji"
+
+msgctxt "country"
+msgid "France"
+msgstr "Frañs"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Gwiana c'hall"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Polinezia Frañs"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Douaroù Aostral Frañs"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Jorjia"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Alamagn"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "Jibraltar"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Gres"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Greunland"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Gwadaloup"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "Gwernenez"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Ginea"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Ginea-Bissau"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "Republik Haiti"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Enez Heard hag Inizi McDonald"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hungaria"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Island"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Indonezia"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Iwerzhon"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Manav"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italia"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "Jerzenez"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Jordania"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kazakstan"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Koweit"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizstan"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Liban"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Libia"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Lituania"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Luksembourg"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Makao"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldivez"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Republik Inizi Marshall"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Martinik"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Maouritania"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Maoris"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Mec'hiko"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mikronezia, Stadoù Kevreet"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Monako"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "Enez Montserrat"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Maroko"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozambik"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Izelvroioù"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Kaledonia-Nevez"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Zeland nevez"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Enez Norfolk"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Korea an Norzh"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Makedonia an Norzh"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Mariana an Norzh"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norvegia"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestina, Stad"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papoua Ginea-Nevez"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "Perou"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipinez"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "Inizi Pitcairn"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polonia"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Katar"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Roumania"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Rusia, Kevread"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "Enez ar Reunion"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "Saint-Barthélemy"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Ascension ha Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "S. Kitts ha Nevis"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Sant Marzhin (rann gallek)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Sant-Pêr-ha-Mikelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Visant hag ar Grenadinez"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "São Tomé ha Príncipe"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Arabia Saoudat"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Sechelez"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapour"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten (rann izelvroat)"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Inizi Solomon"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Suafrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Georgia ar Su hag Inizi Sandwich ar Su"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Korea ar Su"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Soudan ar Su"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Spagn"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Soudan"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard hag Enez Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Sveden"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Suis"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "Siria"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadjikistan"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Timor ar Reter"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad ha Tobago"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tunizia"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Inizi Turks ha Caicos"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Turkia"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "Ouganda"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Emirelezhioù Arab Unanet"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Rouantelezh-Unanet"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Stadoù Unanet"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Inizi bihan pell ar Stadoù Unanet"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Ouzbekistan"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "Viêt Nam"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Inizi Gwerc'h Breizhveurat"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Inizi Gwerc'h, Stadoù-Unanet"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis ha Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Sahara ar C'hornôg"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Åland"
+
+msgctxt "subdivision"
+msgid "Auvergne-Rhône-Alpes"
+msgstr "Arvern-Ron-Alpoù"
+
+msgctxt "subdivision"
+msgid "Bourgogne-Franche-Comté"
+msgstr "Bourgogn-Frank-Kontelezh"
+
+msgctxt "subdivision"
+msgid "Bretagne"
+msgstr "Rannvro Breizh"
+
+msgctxt "subdivision"
+msgid "Centre-Val de Loire"
+msgstr "Kreiz-Traoñ-al-Liger"
+
+msgctxt "subdivision"
+msgid "Grand-Est"
+msgstr "Reter Meur"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "Gwadeloup"
+
+msgctxt "subdivision"
+msgid "Guyane (française)"
+msgstr "Gwiana c'hall"
+
+msgctxt "subdivision"
+msgid "Hauts-de-France"
+msgstr "Krec'hioù-Frañs"
+
+msgctxt "subdivision"
+msgid "La Réunion"
+msgstr "Ar Reünion"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "Martinik"
+
+msgctxt "subdivision"
+msgid "Normandie"
+msgstr "Normandi"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Aquitaine"
+msgstr "Akitania Nevez"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Calédonie"
+msgstr "Kaledonia-Nevez"
+
+msgctxt "subdivision"
+msgid "Occitanie"
+msgstr "Okitania"
+
+msgctxt "subdivision"
+msgid "Pays-de-la-Loire"
+msgstr "Broioù al Liger"
+
+msgctxt "subdivision"
+msgid "Polynésie française"
+msgstr "Polinezia C'hall"
+
+msgctxt "subdivision"
+msgid "Provence-Alpes-Côte-d’Azur"
+msgstr "Provañs-Alpoù-Aod Azur"
+
+msgctxt "subdivision"
+msgid "Saint-Pierre-et-Miquelon"
+msgstr "Sant-Pêr-ha-Mikelon"
+
+msgctxt "subdivision"
+msgid "Terres australes françaises"
+msgstr "Douaroù Aostral Frañs"
+
+msgctxt "subdivision"
+msgid "Wallis-et-Futuna"
+msgstr "Wallis-ha-Futuna"
+
+msgctxt "subdivision"
+msgid "Île-de-France"
+msgstr "Enez-Frañs"

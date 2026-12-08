@@ -1,0 +1,724 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "အာဖဂန်နစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "အယ်လ်ဘေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "အယ်လ်ဂျီးရီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "အင်ဒိုရာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "အင်ဂိုလာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "အင်တီဂွါနှင့် ဘာဘူဒါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "အာဂျင်တီးနားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "အာမေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "ဩစတြေးလျနိုင်ငံ"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "သြစတြီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "အဇာဘိုင်ဂျန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "ဘာရိန်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "ဘာဘေးဒိုးစ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "ဘီလာရုဇ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "ဘယ်လ်ဂျီယမ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "ဘလိဇ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "ဘီနင်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "ဘူတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "ဘိုလီးဗီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "ဘော့စနီးယားနှင့် ဟာဇီဂိုဗီးနားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "ဘော့ဆွာနာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "ဘရာဇီးနိုင်ငံ"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "ဗြိတိသျှ အိန္ဒိယသမုဒ္ဒရာ နယ်မြေ"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "ဘူလ်ဂေးရီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "ဘာကီးနားဖားဆိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "ဘူရွန်ဒီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "ကမ္ဘောဒီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "ကင်မရွန်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "ကနေဒါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "ဗဟိုအာဖရိကသမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "ချဒ်သမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "ချီလီပြည်သူ့သမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "ကိုလံဘီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "ကိုမိုရိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "ကွတ်ကျွန်းစု"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "ကော့စတာရီကာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "ခရိုအေးရှားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "ကျူးဘားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "ကျူရေကိုးနယ်"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "ဆိုက်ပရပ်စ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "ဒိန်းမတ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "ဂျီဘူတီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "ဒိုမီနီကာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "ဒိုမီနီကန်သမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "အီကွေဒေါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "အီဂျစ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "အယ်ဆာဗေဒိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "အီကွေတာဂီနီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "အီရီထရီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "အီသီယိုးပီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "ဖီဂျီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "ဖင်လန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "France"
+msgstr "ပြင်သစ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "ဂါဘွန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "ဂျော်ဂျီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "ဂျာမနီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "ဂါနာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "ဂျီဘရော်လ်တာ"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "ဂရိနိုင်ငံ"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "ဂရင်းလန်ကျွန်း"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "ဂရီနေဒါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "ဂွါဒလ်ကျွန်း"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "ဂူအမ်ကျွန်း"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "ဂွါတီမာလာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "ဂီနီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "ဂင်းနီဗစ်ဆောနိုင်ငံ"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "ဂိုင်ယာနာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "ဟေတီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "ဟွန်ဒူးရပ်စ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "ဟောင်ကောင်"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "ဟန်ဂေရီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "အိုက်စလန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "India"
+msgstr "အိန္ဒိယနိုင်ငံ"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "အင်ဒိုနီးရှားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "အီရတ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "အိုင်ယာလန်သမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "အစ္စရေးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "အီတလီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "ဂျမေကာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "ဂျပန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "ဂျော်ဒန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "ကာဇက်စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "ကင်ညာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "ကီရီဘတ်စ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "ကူဝိတ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "ကာဂျစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "လတ်ဗီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "လက်ဘနွန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "လီဆိုသိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "လိုက်ဘေးရီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "လစ်ဗျားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "လစ်တန်စတိန်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "လစ်သူယေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "လူဇင်ဘတ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "မဒါဂတ်စကားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "မာလဝီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "မလေးရှားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "မော်လဒိုက်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "မာလီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "မော်လတာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "မော်ရီတေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "မောရစ်ရှနိုင်ငံ"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "မက္ကဆီကိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "မော်လ်ဒိုဗာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "မိုနာကိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "မွန်ဂိုးလီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "မွန်တီနီဂရိုးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "မော်ရိုကိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "မိုဇမ်ဘစ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "မြန်မာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "နမီးဘီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "နအူရူးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "နီပေါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "နယ်သာလန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "နယူးဇီလန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "နီကာရာဂွါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "နိုင်ဂျာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "နိုင်ဂျီးရီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "နော်ဝေနိုင်ငံ"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "အိုမန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "ပါကစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "ပလောင်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "ပနားမားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "ပါပူအာနယူးဂီနီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "ပါရာဂွေးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "ပီရူးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "ဖိလစ်ပိုင်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "ပိုလန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "ပေါ်တူဂီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "ကာတာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "ရိုမေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "ရဝမ်ဒါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "စိန့်ကစ်နှင့် နီးဗစ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "စိန့်လူစီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "စိန့်ဗင်းဆင့်နှင့်ဂရိနေဒိုင်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "ဆမိုးအားနိုင်ငံ"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "ဆန်မာရီနိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "ဆောင်တူမေးနှင့် ပရင်စီပီနိုင်ငံ"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "ဆော်ဒီအာရေဗျနိုင်ငံ"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "ဆီနီဂေါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "ဆားဘီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "ဆေးရှဲနိုင်ငံ"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "ဆီရာလီယွန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "စင်ကာပူနိုင်ငံ"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "ဆလိုဗားကီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "ဆလိုဗေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "ဆော်လမွန်အိုင်းလန်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "ဆိုမာလီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "တောင်အာဖရိကနိုင်ငံ"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "တောင်ဆူဒန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "စပိန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "သီရိလင်္ကာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "ဆူဒန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "ဆူရာနမ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "ဆွီဒင်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "ဆွစ်ဇာလန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "တရုတ်သမ္မတနိုင်ငံ"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "တာဂျစ်ကစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "တန်ဇေးနီးယားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "ထိုင်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "တိုဂိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "တုံဂါနိုင်ငံ"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "ထရီနီဒတ်နှင့် တိုဘက်ဂိုနိုင်ငံ"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "တူနီးရှားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "တာ့ခ်မင်နစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "တူဗားလူနိုင်ငံ"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "ယူဂန်းဒါးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "ယူကရိန်းနိုင်ငံ"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "အာရပ်စော်ဘွားများပြည်ထောင်စု"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "ယူနိုက်တက် ကင်းဒမ်း"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "ဥရုဂွေးနိုင်ငံ"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "ဥဇဘက်ကစ္စတန်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "ဗနွားတူနိုင်ငံ"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "ဗင်နီဇွဲလားနိုင်ငံ"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "ဗီယက်နမ်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "ယီမင်နိုင်ငံ"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "ဇမ်ဘီယာနိုင်ငံ"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "ဇင်ဘာဘွေနိုင်ငံ"

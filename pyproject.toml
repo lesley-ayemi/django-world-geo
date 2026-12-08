@@ -45,7 +45,7 @@ test = ["pytest>=8", "pytest-django>=4.8"]
 include = ["world_geo*"]
 
 [tool.setuptools.package-data]
-world_geo = ["data/*.json", "static/world_geo/*.js"]
+world_geo = ["data/*.json", "static/world_geo/*.js", "locale/*/LC_MESSAGES/*.mo"]
 
 [tool.pytest.ini_options]
 DJANGO_SETTINGS_MODULE = "tests.settings"

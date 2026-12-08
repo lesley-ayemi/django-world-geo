@@ -1,0 +1,2108 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "A Phú Hãn"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "An-ba-ni"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "An-giê-ri"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Xa-mô-a Mỹ"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "Ăn-đoa-râ"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "Ăng-gô-la"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "Ăng-ouí-la"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Nam Cực"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Ănh-thí-gua và Ba-bu-đa"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Á-căn-đình"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Ac-mê-ni"
+
+msgctxt "country"
+msgid "Aruba"
+msgstr "Ă-ru-ba"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Úc"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Ao"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Ai-xợ-bai-gianh"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Ba-ha-ma"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Ba-rainh"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Bang-la-đesợ"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "Bă-ba-đôxợ"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Be-la-ruxợ"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Bỉ"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Bê-li-xê"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "Bê-ninh"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "Be-mu-đa"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Bu-thănh"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Bô-li-vi-a"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bông-Ne, Xin E-u-xờ-ta-ti-tút và Xa-ba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bô-xni-a và Hẻ-xê-gô-vi-na"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "Bốt-xoă-na"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Quần đảo Bu-vê"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Bra-xin"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Miền Đại Dương Ấn-độ Anh"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "Bợru-này Đa-ru-xa-làm"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bua-ga-ri"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "Buốc-khi-na Pha-xô"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "Bu-run-đi"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Căm Bốt"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Ca-mơ-runh"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Ca-na-đa"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Quần đảo Cay-man"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Nước Cộng Hoà Trung Phi"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Chê-đ"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Chi-lê"
+
+msgctxt "country"
+msgid "China"
+msgstr "Trung Quốc"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Đảo Kh-ri-xợ-mà-xợ"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Quần đảo Co-co-xợ (Khi-lịng)"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Cô-lôm-bi-a"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Cô-mô-rô-xợ"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Công-gô"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Cộng hoà Dân chủ Công-gô"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Quần đảo Khu-khợ"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Cốt-x-tha Ri-ca"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Cợ-rô-a-ti-a"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Cu-ba"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "Cu-ra-cao"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Síp"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Cốt đi-vouă"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Đan Mạch"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Gi-bu-ti"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Đô-mi-ni-cạ"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Cộng hoà Đô-mi-ni-cạ"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ê-cu-a-đoa"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Ai Cập"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "En-xan-va-đoa"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ghi-nê Xích Đạo"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Ê-ri-tơ-rê-a"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "E-xợ-tô-ni-a"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Ê-ti-ô-pi-a"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Quần Đảo Phoa-kh-lận-đợ (Man-vi-na)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Quần đảo Pha-rô"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Phi-gi"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Phần Lan"
+
+msgctxt "country"
+msgid "France"
+msgstr "Pháp"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Ghi-a-na Pháp"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Pô-li-nê-xi Pháp"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Miền Nam Pháp"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "Ga-bon"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "Găm-bi-a"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Gi-oa-gi-a"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Đức"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Ga-na"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "Gi-boa-tha"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Hy Lạp"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Đảo Băng"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "Gợ-rê-na-đa"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Gu-a-đe-lup"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "Gu-ăm"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Gua-tê-ma-la"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "Gơnh-xị"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Ghi-nê"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Ghi-nê Bi-xau"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "Guy-a-na"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "Ha-i-ti"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Đảo He-ợ-đợ và Quần Đảo Mợc-đo-nậ-đợ"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Toà Thánh (Bang Thành Phố Va-ti-canh)"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "Hôn-đu-ra-xợ"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Hông Kông"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hun-ga-ri"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Băng Đảo"
+
+msgctxt "country"
+msgid "India"
+msgstr "Ấn-độ"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Nam Dương"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "I-rắc"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Ái Nhĩ Lan"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Đảo Man"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "Do Thái"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Ý"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Gia-mê-ca"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Nhật"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "Giơ-xị"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Gi-oa-đanh"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kha-xa-kh-x-thanh"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "Khi-ni-a"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "Ki-ri-ba-ti"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Cu-ouai-thợ"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Khư-rơ-gư-xtanh"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Lát-vi-a"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Le-ba-non"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "Lê-xô-thô"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Li-bê-ri-a"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Li-bi"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "Likh-ten-xtainh"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Li-tu-a-ni-a"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Lục Xâm Bảo"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Ma-cao"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Ma-đa-ga-xợ-ca"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "Ma-la-uy"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Ma-lai-xi-a"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Mal-đi-vợx"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "Ma-li"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "Moa-ta"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Quần Đảo Ma-san"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Ma-thi-ni-khợ"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Mô-ri-ta-ni-a"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Mô-ri-sơ-xợ"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "May-o-thợ"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Mê-hi-cô"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mi-khợ-rô-nê-xi-a, Liên Bang"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Mon-đô-va"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Mo-na-cô"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Mông Cổ"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "Mon-te-nê-gợ-rô"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "Mon-xe-rạc"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Mo-ro-cô"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mô-xam-bí-khợ"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "Miến Điện"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Na-mi-bi-a"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "Nau-ru"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "Nê-pan"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Hoà Lan"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Niu Ca-lê-đô-ni-a"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Niu Xi-lân"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Ni-ca-ra-gua"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "Ni-gie"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Ni-giê-ri-a"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "Ni-u-e"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Đảo Noa-phọ-khợ"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Bắc Quần Đảo Ma-ri-a-na"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Na Uy"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "Ô-man"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "Pa-ki-xợ-thănh"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "Pa-lau"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Palestine, quốc gia"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "Pa-na-ma"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Pa-pu-a Niu Ghi-nê"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Pa-ra-guay"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "Pê-ru"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Phi-li-pi-nợ"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "Pi-thợ-khenh"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Ba Lan"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Bồ Đào Nha"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Pu-éc-thô Ri-cô"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Ca-tă"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rô-ma-ni"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Liên Bang Nga"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "Ru-oanh-đa"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "Rê-u-ni-ợnh"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Xan He-lê-na, A-xen-siónh và Tợ-rí-x-tan đa Cun-ha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Xan-kít và Nê-vi"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "Xan Lu-xi"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (vùng Pháp)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Xan Pi-e và Mi-quê-lon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Xan Vinh-xen và Gou-en-a-đinh"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "Xa-mô-a"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "Xan Ma-ri-nô"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Xao Tô-mê và Pợ-rin-xi-pê"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "A-rập Xau-đi"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "Xê-nê-gan"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Xéc-bi"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Xây-sen"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Xi-ê-ra Lê-ô-nê"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Xin-ga-po"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Xin Mác-Ten (vùng Hà Lan)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Xlô-vác"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Xlô-ven"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Quần đảo Xô-lô-mông"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Xo-ma-li"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Nam Phi"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Nam Gi-oa-gi-a va Nam Quần Đảo Xan-oui-chợ"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Nam Xu-đăng"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Tây Ban Nha"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "Tích Lan"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Xu-đanh"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Xu-ri-na-me"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Xợ-van-bat và Ian-may-en"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Thuỵ Điển"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Thụy Sĩ"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "Đài Loan"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tha-gi-ki-xthanh"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Thái Lan"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Thi-moa Le-xợ-te"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "Tô-gô"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "To-ke-lau"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "Tông-ga"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinh-i-đat và To-ba-gô"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tu-ni-xi-a"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "Tuốc-mê-ni-xtanh"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Quần Đảo Tuốc và Cai-cox"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "Tu-va-lu"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "U-gan-đa"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "U-cờ-rai-na"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Các Tiểu Vương Quốc A-rập Thống Nhất"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Vương Quốc Anh Thống Nhất"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Mỹ"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Quần Đảo ở xa nhỏ Mỹ"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "U-ru-guay"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "U-xợ-bê-khi-xtanh"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "Va-nu-a-tu"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "Ve-ne-xu-ê-la"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Quần Đảo Vơ-chin Anh"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Quần Đảo Vơ-chin Mỹ"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Oua-li-xợ va Phu-tu-na"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Tây Sa-ha-ra"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Y-ê-men"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Xam-bi-a"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "Xim-ba-bu-ê"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Quần đảo A-lanh"
+
+msgctxt "subdivision"
+msgid "Aberdeen City"
+msgstr "Thành Phố Aberdeen"
+
+msgctxt "subdivision"
+msgid "Agalega Islands"
+msgstr "Quần Đảo Agalega"
+
+msgctxt "subdivision"
+msgid "Agusan del Norte"
+msgstr "Bắc Agusan"
+
+msgctxt "subdivision"
+msgid "Agusan del Sur"
+msgstr "Nam Agusan"
+
+msgctxt "subdivision"
+msgid "Alto Paraguay"
+msgstr "Paraguay Cao"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Samoa Mỹ"
+
+msgctxt "subdivision"
+msgid "Andaman and Nicobar Islands"
+msgstr "Quần Đảo Andaman và Nicobar"
+
+msgctxt "subdivision"
+msgid "Argyll and Bute"
+msgstr "Argyll và Bute"
+
+msgctxt "subdivision"
+msgid "Aruba"
+msgstr "Ă-ru-ba"
+
+msgctxt "subdivision"
+msgid "Asturias, Principado de"
+msgstr "Lãnh Địa Asturias"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "Vùng lãnh thổ kinh đô Úc"
+
+msgctxt "subdivision"
+msgid "Autonomous Region in Muslim Mindanao (ARMM)"
+msgstr "Miền Tự Trị trong Muslim Mindanao (ARMM)"
+
+msgctxt "subdivision"
+msgid "Baja California Sur"
+msgstr "Nam Baja California"
+
+msgctxt "subdivision"
+msgid "Baker Island"
+msgstr "Đảo Baker"
+
+msgctxt "subdivision"
+msgid "Banskobystrický kraj"
+msgstr "Miền Banskobystrický"
+
+msgctxt "subdivision"
+msgid "Barbuda"
+msgstr "Ba-bu-đa"
+
+msgctxt "subdivision"
+msgid "Barking and Dagenham"
+msgstr "Barking và Dagenham"
+
+msgctxt "subdivision"
+msgid "Bashkortostan, Respublika"
+msgstr "Cộng Hoà Bashkortostan,"
+
+msgctxt "subdivision"
+msgid "Bath and North East Somerset"
+msgstr "Bath và Đông Bắc Somerset"
+
+msgctxt "subdivision"
+msgid "Bay of Plenty"
+msgstr "Vịnh Plenty"
+
+msgctxt "subdivision"
+msgid "Blackburn with Darwen"
+msgstr "Blackburn với Darwen"
+
+msgctxt "subdivision"
+msgid "Bracknell Forest"
+msgstr "Rừng Bracknell"
+
+msgctxt "subdivision"
+msgid "Bratislavský kraj"
+msgstr "Miền Bratislavský"
+
+msgctxt "subdivision"
+msgid "Brighton and Hove"
+msgstr "Brighton và Hove"
+
+msgctxt "subdivision"
+msgid "Bristol, City of"
+msgstr "Thành Phố Bristol"
+
+msgctxt "subdivision"
+msgid "Brodsko-posavska županija"
+msgstr "Hạt Brodsko-posavska"
+
+msgctxt "subdivision"
+msgid "Brčko distrikt"
+msgstr "Quận Brčko"
+
+msgctxt "subdivision"
+msgid "Camarines Norte"
+msgstr "Bắc Camarines"
+
+msgctxt "subdivision"
+msgid "Camarines Sur"
+msgstr "Nam Camarines"
+
+msgctxt "subdivision"
+msgid "Capital Territory (Honiara)"
+msgstr "Vùng Lãnh Thổ Thủ Đô (Honiara)"
+
+msgctxt "subdivision"
+msgid "Cat Island"
+msgstr "Đảo Cat"
+
+msgctxt "subdivision"
+msgid "Central"
+msgstr "Miền Trung"
+
+msgctxt "subdivision"
+msgid "Central Abaco"
+msgstr "Trung Abaco"
+
+msgctxt "subdivision"
+msgid "Central Andros"
+msgstr "Trung Andros"
+
+msgctxt "subdivision"
+msgid "Central Eleuthera"
+msgstr "Trung Eleuthera"
+
+msgctxt "subdivision"
+msgid "Central Region"
+msgstr "Vùng Trung"
+
+msgctxt "subdivision"
+msgid "Central River"
+msgstr "Sông Trung"
+
+msgctxt "subdivision"
+msgid "Central Singapore"
+msgstr "Miền Trung Xin-ga-po"
+
+msgctxt "subdivision"
+msgid "Centre-Est"
+msgstr "Đông Trung"
+
+msgctxt "subdivision"
+msgid "Centre-Nord"
+msgstr "Bắc Trung"
+
+msgctxt "subdivision"
+msgid "Centre-Ouest"
+msgstr "Tây Trung"
+
+msgctxt "subdivision"
+msgid "Centre-Sud"
+msgstr "Nam Trung"
+
+msgctxt "subdivision"
+msgid "Changhua"
+msgstr "Gia Nghĩa"
+
+msgctxt "subdivision"
+msgid "Chechenskaya Respublika"
+msgstr "Cộng Hoà Chechenskaya"
+
+msgctxt "subdivision"
+msgid "Chelyabinskaya oblast'"
+msgstr "Miền Chelyabinskaya"
+
+msgctxt "subdivision"
+msgid "Chukotskiy avtonomnyy okrug"
+msgstr "Miền tự trị Chukotskiy"
+
+msgctxt "subdivision"
+msgid "Chuvashskaya Respublika"
+msgstr "Cộng Hoà Chuvashskaya"
+
+msgctxt "subdivision"
+msgid "Cordillera Administrative Region (CAR)"
+msgstr "Miền Quản Trị Cordillera (CAR)"
+
+msgctxt "subdivision"
+msgid "Crooked Island and Long Cay"
+msgstr "Đảo Crooked và Long Cay"
+
+msgctxt "subdivision"
+msgid "Cross River"
+msgstr "Sông Cross"
+
+msgctxt "subdivision"
+msgid "Curaçao"
+msgstr "Cu-ra-cao"
+
+msgctxt "subdivision"
+msgid "Cuvette-Ouest"
+msgstr "Tây Cuvette"
+
+msgctxt "subdivision"
+msgid "Dagestan, Respublika"
+msgstr "Cộng Hoà Dagestan,"
+
+msgctxt "subdivision"
+msgid "Davao Oriental"
+msgstr "Đông Davao"
+
+msgctxt "subdivision"
+msgid "Davao del Sur"
+msgstr "Nam Davao"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Vùng Columbia"
+
+msgctxt "subdivision"
+msgid "Distrito Federal"
+msgstr "Vùng Liên Bang"
+
+msgctxt "subdivision"
+msgid "Distrito Nacional (Santo Domingo)"
+msgstr "Vùng Quốc Gia (Santo Domingo)"
+
+msgctxt "subdivision"
+msgid "Dubrovačko-neretvanska županija"
+msgstr "Hạt Dubrovačko-neretvanska"
+
+msgctxt "subdivision"
+msgid "Dumfries and Galloway"
+msgstr "Dumfries và Galloway"
+
+msgctxt "subdivision"
+msgid "Dundee City"
+msgstr "Thành Phố Dundee"
+
+msgctxt "subdivision"
+msgid "Dāykundī"
+msgstr "Day Kundi"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Miền Nam"
+
+msgctxt "subdivision"
+msgid "East Ayrshire"
+msgstr "Đông Ayrshire"
+
+msgctxt "subdivision"
+msgid "East Berbice-Corentyne"
+msgstr "Đông Berbice-Corentyne"
+
+msgctxt "subdivision"
+msgid "East Dunbartonshire"
+msgstr "Đông Dunbartonshire"
+
+msgctxt "subdivision"
+msgid "East Lothian"
+msgstr "Đông Lothian"
+
+msgctxt "subdivision"
+msgid "East New Britain"
+msgstr "Đông New Britain"
+
+msgctxt "subdivision"
+msgid "East Renfrewshire"
+msgstr "Đông Renfrewshire"
+
+msgctxt "subdivision"
+msgid "East Riding of Yorkshire"
+msgstr "Đông Riding của Yorkshire"
+
+msgctxt "subdivision"
+msgid "East Sepik"
+msgstr "Đông Sepik"
+
+msgctxt "subdivision"
+msgid "East Sussex"
+msgstr "Đông Sussex"
+
+msgctxt "subdivision"
+msgid "Eastern"
+msgstr "Miền Đông"
+
+msgctxt "subdivision"
+msgid "Eastern Cape"
+msgstr "Đông Mũi Đất"
+
+msgctxt "subdivision"
+msgid "Eastern Highlands"
+msgstr "Vùng Đông Cao Nguyên"
+
+msgctxt "subdivision"
+msgid "Eastern Samar"
+msgstr "Vùng Đông Samar"
+
+msgctxt "subdivision"
+msgid "Edinburgh, City of"
+msgstr "Thành Phố Edinburgh"
+
+msgctxt "subdivision"
+msgid "Essequibo Islands-West Demerara"
+msgstr "Quần Đảo Essequibo — Tây Demerara"
+
+msgctxt "subdivision"
+msgid "Est"
+msgstr "Miền Đông"
+
+msgctxt "subdivision"
+msgid "Far North"
+msgstr "Miền Bắc Xa"
+
+msgctxt "subdivision"
+msgid "Free State"
+msgstr "Bảng Tự Do"
+
+msgctxt "subdivision"
+msgid "Gilbert Islands"
+msgstr "Quần Đảo Gilbert"
+
+msgctxt "subdivision"
+msgid "Glasgow City"
+msgstr "Thành Phố Glasgow"
+
+msgctxt "subdivision"
+msgid "Greater Accra"
+msgstr "Accra Lớn"
+
+msgctxt "subdivision"
+msgid "Hammersmith and Fulham"
+msgstr "Hammersmith và Fulham"
+
+msgctxt "subdivision"
+msgid "Harbour Island"
+msgstr "Đảo Harbour"
+
+msgctxt "subdivision"
+msgid "Haut-Mbomou"
+msgstr "Mbomou Cao"
+
+msgctxt "subdivision"
+msgid "Haute-Kotto"
+msgstr "Kotto Cao"
+
+msgctxt "subdivision"
+msgid "Howland Island"
+msgstr "Đảo Howland"
+
+msgctxt "subdivision"
+msgid "Hsinchu"
+msgstr "Tân Trúc"
+
+msgctxt "subdivision"
+msgid "Hualien"
+msgstr "Hoa Liên"
+
+msgctxt "subdivision"
+msgid "Ilocos Norte"
+msgstr "Bắc Ilocos"
+
+msgctxt "subdivision"
+msgid "Ilocos Sur"
+msgstr "Nam Ilocos"
+
+msgctxt "subdivision"
+msgid "Isle of Wight"
+msgstr "Đảo Wight"
+
+msgctxt "subdivision"
+msgid "Istarska županija"
+msgstr "Hạt Istarska"
+
+msgctxt "subdivision"
+msgid "Jarvis Island"
+msgstr "Đảo Jarvis"
+
+msgctxt "subdivision"
+msgid "Jihomoravský kraj"
+msgstr "Miền Jihomoravský"
+
+msgctxt "subdivision"
+msgid "Jihočeský kraj"
+msgstr "Miền Jihočeský"
+
+msgctxt "subdivision"
+msgid "Johnston Atoll"
+msgstr "Đảo Sân Hô Johnston"
+
+msgctxt "subdivision"
+msgid "Kaluzhskaya oblast'"
+msgstr "Miền Kaluzhskaya"
+
+msgctxt "subdivision"
+msgid "Kamchatskiy kray"
+msgstr "Miền Kamchatskiy"
+
+msgctxt "subdivision"
+msgid "Kaohsiung"
+msgstr "Cao Hùng"
+
+msgctxt "subdivision"
+msgid "Karachayevo-Cherkesskaya Respublika"
+msgstr "Cộng Hoà Karachayevo-Cherkesskaya"
+
+msgctxt "subdivision"
+msgid "Karlovarský kraj"
+msgstr "Miền Karlovarský"
+
+msgctxt "subdivision"
+msgid "Karlovačka županija"
+msgstr "Hạt Karlovačka"
+
+msgctxt "subdivision"
+msgid "Kensington and Chelsea"
+msgstr "Kensington và Chelsea"
+
+msgctxt "subdivision"
+msgid "Khōst"
+msgstr "Khost"
+
+msgctxt "subdivision"
+msgid "Kingman Reef"
+msgstr "Đá Ngầm Kingman"
+
+msgctxt "subdivision"
+msgid "Kingston upon Thames"
+msgstr "Kingston bên sông Thames"
+
+msgctxt "subdivision"
+msgid "Komi, Respublika"
+msgstr "Cộng Hoà Komi,"
+
+msgctxt "subdivision"
+msgid "Koprivničko-križevačka županija"
+msgstr "Hạt Koprivničko-križevačka"
+
+msgctxt "subdivision"
+msgid "Košický kraj"
+msgstr "Miền Košický"
+
+msgctxt "subdivision"
+msgid "Krapinsko-zagorska županija"
+msgstr "Hạt Krapinsko-zagorska"
+
+msgctxt "subdivision"
+msgid "Královéhradecký kraj"
+msgstr "Miền Královéhradecký"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "Kabul"
+
+msgctxt "subdivision"
+msgid "Lanao del Norte"
+msgstr "Bắc Lanao"
+
+msgctxt "subdivision"
+msgid "Lanao del Sur"
+msgstr "Nam Lanao"
+
+msgctxt "subdivision"
+msgid "Leste"
+msgstr "Đông"
+
+msgctxt "subdivision"
+msgid "Liberecký kraj"
+msgstr "Miền Liberecký"
+
+msgctxt "subdivision"
+msgid "Line Islands"
+msgstr "Quần Đảo Line"
+
+msgctxt "subdivision"
+msgid "Ličko-senjska županija"
+msgstr "Hạt Ličko-senjska"
+
+msgctxt "subdivision"
+msgid "London, City of"
+msgstr "Thành Phố London"
+
+msgctxt "subdivision"
+msgid "Long Island"
+msgstr "Đảo Dài"
+
+msgctxt "subdivision"
+msgid "Lower River"
+msgstr "Sông Dưới"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Lúc-xăm-buac"
+
+msgctxt "subdivision"
+msgid "Lōgar"
+msgstr "Logar"
+
+msgctxt "subdivision"
+msgid "Madrid, Comunidad de"
+msgstr "Công Đồng Madrid"
+
+msgctxt "subdivision"
+msgid "Mangghystaū oblysy"
+msgstr "Miền Mangghystaū"
+
+msgctxt "subdivision"
+msgid "Mashonaland Central"
+msgstr "Miền Trung Mashonaland"
+
+msgctxt "subdivision"
+msgid "Mashonaland East"
+msgstr "Miền Đông Mashonaland"
+
+msgctxt "subdivision"
+msgid "Mashonaland West"
+msgstr "Miền Tây Mashonaland"
+
+msgctxt "subdivision"
+msgid "Matabeleland North"
+msgstr "Miền Bắc Matabeleland"
+
+msgctxt "subdivision"
+msgid "Matabeleland South"
+msgstr "Miền Nam Matabeleland"
+
+msgctxt "subdivision"
+msgid "Međimurska županija"
+msgstr "Hạt Međimurska"
+
+msgctxt "subdivision"
+msgid "Midlands"
+msgstr "Miền Trung"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "Quần Đảo Midway"
+
+msgctxt "subdivision"
+msgid "Milne Bay"
+msgstr "Vịnh Milne"
+
+msgctxt "subdivision"
+msgid "Mindoro Occidental"
+msgstr "Tây Mindoro"
+
+msgctxt "subdivision"
+msgid "Mindoro Oriental"
+msgstr "Đông Mindoro"
+
+msgctxt "subdivision"
+msgid "Misamis Occidental"
+msgstr "Tây Misamis"
+
+msgctxt "subdivision"
+msgid "Misamis Oriental"
+msgstr "Đông Misamis"
+
+msgctxt "subdivision"
+msgid "Moravskoslezský kraj"
+msgstr "Miền Moravskoslezský"
+
+msgctxt "subdivision"
+msgid "Mountain Province"
+msgstr "Tỉnh Núi"
+
+msgctxt "subdivision"
+msgid "México"
+msgstr "Mê-hi-cô"
+
+msgctxt "subdivision"
+msgid "Nangarhār"
+msgstr "Nangarhar"
+
+msgctxt "subdivision"
+msgid "National Capital District (Port Moresby)"
+msgstr "Quận Thủ Đô Quốc Gia (Port Moresby)"
+
+msgctxt "subdivision"
+msgid "Navassa Island"
+msgstr "Đảo Navassa"
+
+msgctxt "subdivision"
+msgid "Negros Oriental"
+msgstr "Đông Negros"
+
+msgctxt "subdivision"
+msgid "New Ireland"
+msgstr "Ireland Mới"
+
+msgctxt "subdivision"
+msgid "Newcastle upon Tyne"
+msgstr "Newcastle bên sông Tyne"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "Newfoundland và Labrador"
+
+msgctxt "subdivision"
+msgid "Nitriansky kraj"
+msgstr "Miền Nitriansky"
+
+msgctxt "subdivision"
+msgid "Nizhegorodskaya oblast'"
+msgstr "Miền Nizhegorodskaya"
+
+msgctxt "subdivision"
+msgid "Nkhata Bay"
+msgstr "Vịnh Nkhata"
+
+msgctxt "subdivision"
+msgid "Nord"
+msgstr "Miền Bắc"
+
+msgctxt "subdivision"
+msgid "Nord-Est"
+msgstr "Miền Đông Bắc"
+
+msgctxt "subdivision"
+msgid "Nord-Kivu"
+msgstr "Bắc Kivu"
+
+msgctxt "subdivision"
+msgid "Nord-Ouest"
+msgstr "Miền Tây Bắc"
+
+msgctxt "subdivision"
+msgid "Norte"
+msgstr "Bắc"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Miền Bắc"
+
+msgctxt "subdivision"
+msgid "North Abaco"
+msgstr "Bắc Abaco"
+
+msgctxt "subdivision"
+msgid "North Andros"
+msgstr "Bắc Andros"
+
+msgctxt "subdivision"
+msgid "North Ayrshire"
+msgstr "Bắc Ayrshire"
+
+msgctxt "subdivision"
+msgid "North Bank"
+msgstr "Bờ Bắc"
+
+msgctxt "subdivision"
+msgid "North East"
+msgstr "Miền Đông Bắc"
+
+msgctxt "subdivision"
+msgid "North East Lincolnshire"
+msgstr "Đông Bắc Lincolnshire"
+
+msgctxt "subdivision"
+msgid "North Eleuthera"
+msgstr "Bắc Eleuthera"
+
+msgctxt "subdivision"
+msgid "North Lanarkshire"
+msgstr "Bắc Lanarkshire"
+
+msgctxt "subdivision"
+msgid "North Lincolnshire"
+msgstr "Bắc Lincolnshire"
+
+msgctxt "subdivision"
+msgid "North Somerset"
+msgstr "Bắc Somerset"
+
+msgctxt "subdivision"
+msgid "North Tyneside"
+msgstr "Bắc Tyneside"
+
+msgctxt "subdivision"
+msgid "North West"
+msgstr "Miền Tây Bắc"
+
+msgctxt "subdivision"
+msgid "North Yorkshire"
+msgstr "Bắc Yorkshire"
+
+msgctxt "subdivision"
+msgid "North-West"
+msgstr "Tây Bắc"
+
+msgctxt "subdivision"
+msgid "North-Western"
+msgstr "Miền Tây Bắc"
+
+msgctxt "subdivision"
+msgid "Northern"
+msgstr "Miền Bắc"
+
+msgctxt "subdivision"
+msgid "Northern Cape"
+msgstr "Bắc Mũi Đất"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Bắc Quần Đảo Mariana"
+
+msgctxt "subdivision"
+msgid "Northern Region"
+msgstr "Vùng Bắc Phương"
+
+msgctxt "subdivision"
+msgid "Northern Samar"
+msgstr "Bắc Samar"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Vùng lãnh thổ Bắc"
+
+msgctxt "subdivision"
+msgid "Northland"
+msgstr "Miền Bắc"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "Vùng lãnh thổ Tây Bắc"
+
+msgctxt "subdivision"
+msgid "Nūristān"
+msgstr "Nuristan"
+
+msgctxt "subdivision"
+msgid "Olomoucký kraj"
+msgstr "Miền Olomoucký"
+
+msgctxt "subdivision"
+msgid "Orange Walk"
+msgstr "Đi Bộ Cam"
+
+msgctxt "subdivision"
+msgid "Orkney Islands"
+msgstr "Quần Đảo Orkney"
+
+msgctxt "subdivision"
+msgid "Osječko-baranjska županija"
+msgstr "Hạt Osječko-baranjska"
+
+msgctxt "subdivision"
+msgid "Palmyra Atoll"
+msgstr "Đảo San Hô Palmyra"
+
+msgctxt "subdivision"
+msgid "Pardubický kraj"
+msgstr "Miền Pardubický"
+
+msgctxt "subdivision"
+msgid "Pavlodar oblysy"
+msgstr "Miền Pavlodar"
+
+msgctxt "subdivision"
+msgid "Penghu"
+msgstr "Bành Hồ"
+
+msgctxt "subdivision"
+msgid "Perth and Kinross"
+msgstr "Perth và Kinross"
+
+msgctxt "subdivision"
+msgid "Pesaro e Urbino"
+msgstr "Thành Phố Pesaro"
+
+msgctxt "subdivision"
+msgid "Phnom Penh"
+msgstr "Phnôm Pênh"
+
+msgctxt "subdivision"
+msgid "Phoenix Islands"
+msgstr "Quần Đảo Phoenix"
+
+msgctxt "subdivision"
+msgid "Plateau"
+msgstr "Cao Nguyên"
+
+msgctxt "subdivision"
+msgid "Plzeňský kraj"
+msgstr "Miền Plzeňský"
+
+msgctxt "subdivision"
+msgid "Požeško-slavonska županija"
+msgstr "Hạt Požeško-slavonska"
+
+msgctxt "subdivision"
+msgid "Prešovský kraj"
+msgstr "Miền Prešovský"
+
+msgctxt "subdivision"
+msgid "Primorsko-goranska županija"
+msgstr "Hạt Primorsko-goranska"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Đảo Prince Edward"
+
+msgctxt "subdivision"
+msgid "Punjab"
+msgstr "Pun-gia-bợ"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "Québec"
+
+msgctxt "subdivision"
+msgid "Ragged Island"
+msgstr "Đảo Ragged"
+
+msgctxt "subdivision"
+msgid "Redcar and Cleveland"
+msgstr "Redcar và Cleveland"
+
+msgctxt "subdivision"
+msgid "Região Autónoma da Madeira"
+msgstr "Miền Tự Trị Madeira"
+
+msgctxt "subdivision"
+msgid "Región Metropolitana de Santiago"
+msgstr "Miền Thành Phố Santiago"
+
+msgctxt "subdivision"
+msgid "Richmond upon Thames"
+msgstr "Richmond bên sông Thames"
+
+msgctxt "subdivision"
+msgid "Rodrigues Island"
+msgstr "Đảo Rodrigues"
+
+msgctxt "subdivision"
+msgid "Saint Kitts"
+msgstr "Xan Khít-x"
+
+msgctxt "subdivision"
+msgid "Saint Thomas Middle Island"
+msgstr "Đảo Giữa Xan Thô-ma-x"
+
+msgctxt "subdivision"
+msgid "Shetland Islands"
+msgstr "Quần Đảo Shetland"
+
+msgctxt "subdivision"
+msgid "Shyghys Qazaqstan oblysy"
+msgstr "Miền Shyghys Qazaqstan"
+
+msgctxt "subdivision"
+msgid "Sisačko-moslavačka županija"
+msgstr "Hạt Sisačko-moslavačka"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Miền Nam"
+
+msgctxt "subdivision"
+msgid "South Abaco"
+msgstr "Nam Abaco"
+
+msgctxt "subdivision"
+msgid "South Andros"
+msgstr "Nam Andros"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Nam Úc"
+
+msgctxt "subdivision"
+msgid "South Ayrshire"
+msgstr "Nam Ayrshire"
+
+msgctxt "subdivision"
+msgid "South East"
+msgstr "Miền Đông Nam"
+
+msgctxt "subdivision"
+msgid "South Eleuthera"
+msgstr "Nam Eleuthera"
+
+msgctxt "subdivision"
+msgid "South Gloucestershire"
+msgstr "Nam Gloucestershire"
+
+msgctxt "subdivision"
+msgid "South Lanarkshire"
+msgstr "Nam Lanarkshire"
+
+msgctxt "subdivision"
+msgid "South Tyneside"
+msgstr "Nam Tyneside"
+
+msgctxt "subdivision"
+msgid "South West"
+msgstr "Miền Tây Nam"
+
+msgctxt "subdivision"
+msgid "South-West"
+msgstr "Miền Tây Nam"
+
+msgctxt "subdivision"
+msgid "Southend-on-Sea"
+msgstr "Southend Bờ Biển"
+
+msgctxt "subdivision"
+msgid "Southern"
+msgstr "Nam Phương"
+
+msgctxt "subdivision"
+msgid "Southern Grenadine Islands"
+msgstr "Nam Quần Đảo Grenadine"
+
+msgctxt "subdivision"
+msgid "Southern Highlands"
+msgstr "Vùng Nam Cao Nguyên"
+
+msgctxt "subdivision"
+msgid "Southern Leyte"
+msgstr "Nam Leyte"
+
+msgctxt "subdivision"
+msgid "Southern Region"
+msgstr "Vùng Nam Phương"
+
+msgctxt "subdivision"
+msgid "Southland"
+msgstr "Miền Nam"
+
+msgctxt "subdivision"
+msgid "Splitsko-dalmatinska županija"
+msgstr "Hạt Splitsko-dalmatinska"
+
+msgctxt "subdivision"
+msgid "Stann Creek"
+msgstr "Sông Con Stann"
+
+msgctxt "subdivision"
+msgid "Stockton-on-Tees"
+msgstr "Stockton bên sông Tees"
+
+msgctxt "subdivision"
+msgid "Stoke-on-Trent"
+msgstr "Stoke bên sông Trent"
+
+msgctxt "subdivision"
+msgid "Stînga Nistrului, unitatea teritorială din"
+msgstr "Vùng Lãnh Thổ Thống Nhất Stînga Nistrului"
+
+msgctxt "subdivision"
+msgid "Středočeský kraj"
+msgstr "Miền Středočeský"
+
+msgctxt "subdivision"
+msgid "Sud-Kivu"
+msgstr "Nam Kivu"
+
+msgctxt "subdivision"
+msgid "Sud-Ouest"
+msgstr "Tây Nam"
+
+msgctxt "subdivision"
+msgid "Sul"
+msgstr "Nam"
+
+msgctxt "subdivision"
+msgid "Surigao del Norte"
+msgstr "Bắc Surigao"
+
+msgctxt "subdivision"
+msgid "Surigao del Sur"
+msgstr "Nam Surigao"
+
+msgctxt "subdivision"
+msgid "Taichung"
+msgstr "Đài Trung"
+
+msgctxt "subdivision"
+msgid "Tainan"
+msgstr "Đài Nam"
+
+msgctxt "subdivision"
+msgid "Taipei"
+msgstr "Đài Bắc"
+
+msgctxt "subdivision"
+msgid "Taitung"
+msgstr "Đài Đông"
+
+msgctxt "subdivision"
+msgid "Taoyuan"
+msgstr "Đào Viên"
+
+msgctxt "subdivision"
+msgid "Tatarstan, Respublika"
+msgstr "Cộng Hoà Tatarstan,"
+
+msgctxt "subdivision"
+msgid "Telford and Wrekin"
+msgstr "Telford và Wrekin"
+
+msgctxt "subdivision"
+msgid "Trenčiansky kraj"
+msgstr "Miền Trenčiansky"
+
+msgctxt "subdivision"
+msgid "Trnavský kraj"
+msgstr "Miền Trnavský"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Các Đảo Nhỏ ở Xa của Mỹ"
+
+msgctxt "subdivision"
+msgid "Upper Demerara-Berbice"
+msgstr "Demerara Trên — Berbice"
+
+msgctxt "subdivision"
+msgid "Upper East"
+msgstr "Miền Đông Trên"
+
+msgctxt "subdivision"
+msgid "Upper River"
+msgstr "Sông Trên"
+
+msgctxt "subdivision"
+msgid "Upper Takutu-Upper Essequibo"
+msgstr "Takutu-Essequibo Trên"
+
+msgctxt "subdivision"
+msgid "Upper West"
+msgstr "Miền Tây Trên"
+
+msgctxt "subdivision"
+msgid "Uruzgān"
+msgstr "Uruzgan"
+
+msgctxt "subdivision"
+msgid "Varaždinska županija"
+msgstr "Hạt Varaždinska"
+
+msgctxt "subdivision"
+msgid "Virovitičko-podravska županija"
+msgstr "Hạt Virovitičko-podravska"
+
+msgctxt "subdivision"
+msgid "Vlaams Gewest"
+msgstr "Vùng Flemish"
+
+msgctxt "subdivision"
+msgid "Voronezhskaya oblast'"
+msgstr "Miền Voronezhskaya"
+
+msgctxt "subdivision"
+msgid "Vukovarsko-srijemska županija"
+msgstr "Hạt Vukovarsko-srijemska"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "Đảo Wake"
+
+msgctxt "subdivision"
+msgid "Waltham Forest"
+msgstr "Rừng Waltham"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Miền Tây"
+
+msgctxt "subdivision"
+msgid "West Bengal"
+msgstr "Miền Tây Bengal"
+
+msgctxt "subdivision"
+msgid "West Dunbartonshire"
+msgstr "Tây Dunbartonshire"
+
+msgctxt "subdivision"
+msgid "West Lothian"
+msgstr "Tây Lothian"
+
+msgctxt "subdivision"
+msgid "West New Britain"
+msgstr "Tây New Britain"
+
+msgctxt "subdivision"
+msgid "West Sussex"
+msgstr "Tây Sussex"
+
+msgctxt "subdivision"
+msgid "Western"
+msgstr "Miền Tây"
+
+msgctxt "subdivision"
+msgid "Western Area (Freetown)"
+msgstr "Vùng Tây (Freetown)"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Tây Úc"
+
+msgctxt "subdivision"
+msgid "Western Cape"
+msgstr "Tây Mũi Đất"
+
+msgctxt "subdivision"
+msgid "Western Highlands"
+msgstr "Vùng Tây Cao Nguyên"
+
+msgctxt "subdivision"
+msgid "Windsor and Maidenhead"
+msgstr "Windsor và Maidenhead"
+
+msgctxt "subdivision"
+msgid "Zadarska županija"
+msgstr "Hạt Zadarska"
+
+msgctxt "subdivision"
+msgid "Zagrebačka županija"
+msgstr "Hạt Zagrebačka"
+
+msgctxt "subdivision"
+msgid "Zhambyl oblysy"
+msgstr "Miền Zhambyl"
+
+msgctxt "subdivision"
+msgid "Zlínský kraj"
+msgstr "Miền Zlínský"
+
+msgctxt "subdivision"
+msgid "Zābul"
+msgstr "Zabul"
+
+msgctxt "subdivision"
+msgid "wallonne, Région"
+msgstr "Wallonie"
+
+msgctxt "subdivision"
+msgid "Ústecký kraj"
+msgstr "Miền Ústecký"
+
+msgctxt "subdivision"
+msgid "Šibensko-kninska županija"
+msgstr "Hạt Šibensko-kninska"
+
+msgctxt "subdivision"
+msgid "Žilinský kraj"
+msgstr "Miền Žilinský"

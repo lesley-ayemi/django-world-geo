@@ -19,10 +19,11 @@ The sister package to [django-naija-geo](https://github.com/lesley-ayemi/django-
 | Database integrity | Any two letters are accepted | Foreign keys: the database rejects unknown codes |
 | JSON for frontends | DRF field only | `/countries/`, `/countries/NG/`, `/states/?country=NG` |
 | Codes ISO withdraws | Vanish from the list | Kept and marked `retired`, so your records never break |
+| Translated names | Countries | Countries in 84 languages, and states and provinces where iso-codes has them |
 
 The country primary key is still the two-letter code, so a foreign key column holds `"NG"`, exactly what django-countries stores. That makes [switching over](#moving-from-django-countries) a schema change, not a data rewrite.
 
-What django-countries does better: it translates country names into many languages. Names here are English only for now.
+django-countries also translates country names, but not state or province names, because it has none.
 
 ## Install
 
@@ -133,11 +134,31 @@ WORLD_GEO_CACHE_SECONDS = None   # no caching headers; leave it to your own midd
 
 After an edit, browsers may show the old list until their copy expires.
 
+## Translations
+
+Country and state names follow the active language, the same way Django's own text does. Turn on `LocaleMiddleware` and users see "Allemagne" in French, "Deutschland" in German and "ドイツ" in Japanese, in the dropdowns and the JSON endpoints alike:
+
+```python
+MIDDLEWARE = [
+    ...,
+    "django.contrib.sessions.middleware.SessionMiddleware",
+    "django.middleware.locale.LocaleMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    ...,
+]
+```
+
+- **Coverage:** country names exist in 84 of the languages Django supports, and in 70 of them iso-codes translates at least 90% of the countries. A name spelled the same as in English, such as Nigeria in French, needs no translation. State and province names are patchier: there are thousands in Ukrainian, Hindi, Tamil, Belarusian and Chinese, hundreds in French, German and Italian, and none in some languages. A missing name falls back to English, and a regional language such as `es-mx` falls back to `es` first.
+- **Sorting:** dropdowns and endpoints sort by the translated name and ignore accents, so "Ägypten" comes before "Bahamas" in German. `WORLD_GEO_FIRST` countries stay on top.
+- **In code:** `country.name` stays the English name you filter on, and `country.translated_name` (or `str(country)`) is the name in the active language. The same goes for `Subdivision`. The country detail endpoint returns both `name` and `translated_name`.
+- **Your own wording:** a translation in your project's `LOCALE_PATHS` wins over the bundled one. Use `msgctxt "country"` or `msgctxt "subdivision"`, because one English name can mean both: in Russian, Georgia the country is Грузия but Georgia the US state is Джорджия.
+- **Caching:** responses carry `Vary: Accept-Language`, so a shared cache keeps one copy per language. If your site picks the language from a cookie or session rather than the browser's language, set `WORLD_GEO_CACHE_SECONDS = 0` or use `i18n_patterns`, so a CDN can't serve one user's language to another.
+
 ## Model fields
 
 - `Country`: `code` (primary key, `"NG"`), `alpha3`, `numeric`, `name` (common name, e.g. "Taiwan"), `iso_name`, `official_name`, `slug`, `flag`, `capital`, `continent`, `tld`, `currency_code`, `currency_name`, `phone_code`, `languages`, `postal_code_format`, `postal_code_regex`, `population`, `area_km2`, `neighbours`, `retired`
-  - helpers: `language_list`, `phone_codes`, `postal_code_is_valid("100001")`
-- `Subdivision`: `country`, `code` (`"NG-LA"`), `name`, `type`, `parent`, `retired`
+  - helpers: `translated_name`, `language_list`, `phone_codes`, `postal_code_is_valid("100001")`
+- `Subdivision`: `country`, `code` (`"NG-LA"`), `name`, `type`, `parent`, `retired`, and `translated_name`
 - Both have `.objects.current()`, which leaves out retired rows.
 
 ## Moving from django-countries
@@ -216,11 +237,10 @@ DB_ENGINE=mysql DB_USER=root DB_PASSWORD=secret DB_PORT=3306 pytest
 
 The tests check the counts against ISO 3166, metadata for sample countries, that the import is idempotent and retires rather than deletes, the fields, the endpoints, the settings, form validation, the admin, and that Django's system checks are clean on each database.
 
-To rebuild the dataset from source, follow the steps at the top of `tools/build_data.py`.
+To rebuild the dataset from source, follow the steps at the top of `tools/build_data.py`, then `tools/build_translations.py` for the translations.
 
 ## Roadmap
 
-- Translated country and subdivision names (iso-codes ships them)
 - Cities, as an optional download from GeoNames
 - A Django REST Framework serializer field
 - Plugging django-naija-geo's LGAs and wards in under Nigeria's states

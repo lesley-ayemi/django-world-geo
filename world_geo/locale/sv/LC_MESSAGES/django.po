@@ -1,0 +1,2456 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Albanien"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Algeriet"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Amerikanska Samoa"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antarktis"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua och Barbuda"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Armenien"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Australien"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Österrike"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azerbajdzjan"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Vitryssland"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Belgien"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius och Saba"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnien-Hercegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Bouvetön"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Brasilien"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Brittiskt territorium i Indiska Oceanen"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "Brunei"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bulgarien"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Kap Verde"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kambodja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Caymanöarna"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Centralafrikanska republiken"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Tchad"
+
+msgctxt "country"
+msgid "China"
+msgstr "Kina"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Julön"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kokosöarna"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Comorerna"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Kongo"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Kongo, demokratiska republiken"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Cooköarna"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroatien"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Cypern"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Tjeckien"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Elfenbenskusten"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danmark"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Dominikanska republiken"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Egypten"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ekvatorialguinea"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Estland"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "Swaziland"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Etiopien"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Falklandsöarna (Malvinas)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Färöarna"
+
+msgctxt "country"
+msgid "France"
+msgstr "Frankrike"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Franska Guyana"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Franska Polynesien"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Franska sydterritorierna"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Georgien"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Tyskland"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Grekland"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Grönland"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Heardön och McDonaldöarna"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Vatikanstaten"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Hongkong"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Ungern"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Island"
+
+msgctxt "country"
+msgid "India"
+msgstr "Indien"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Indonesien"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Irak"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Irland"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Italien"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Jordanien"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Kazakstan"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizistan"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Lettland"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Libanon"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Libyen"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Litauen"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldiverna"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Marshallöarna"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Mauretanien"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Mexiko"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Mikronesien, federala staterna"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Moldavien"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Mongoliet"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Marocko"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Moçambique"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Nederländerna"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Nya Kaledonien"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Nya Zeeland"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Norfolköarna"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "Nordkorea"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Nordmakedonien"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Nordmarianerna"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Norge"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Staten Palestina"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Papua Nya Guinea"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filippinerna"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Polen"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rumänien"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Ryska federationen"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "Saint-Barthélemy"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Saint Helena, Ascension och Tristan da Cunha"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Sankt Kitts och Nevis"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "Sankt Lucia"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (franska delen)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Sankt Pierre och Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Sankt Vincent och Grenadinerna"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "São Tomé och Príncipe"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Saudiarabien"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Serbien"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Seychellerna"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten (nederländska delen)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Slovakien"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Slovenien"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Salomonöarna"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Sydafrika"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Sydgeorgien och södra Sandwichöarna"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Sydkorea"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Sydsudan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Spanien"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard och Jan Mayen"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Sverige"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Schweiz"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "Syrien"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadzjikistan"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Östtimor"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad och Tobago"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tunisien"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Turks- och Caicosöarna"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "Turkiet"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Förenade Arabemiraten"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Förenade kungariket"
+
+msgctxt "country"
+msgid "United States"
+msgstr "USA"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Förenta staternas mindre öar i Oceanien och Västindien"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Jungfruöarna, brittiska"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Jungfruöarna, Amerikanska"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis och Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Västsahara"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Åland"
+
+msgctxt "subdivision"
+msgid "Abkhazia"
+msgstr "Abchazien"
+
+msgctxt "subdivision"
+msgid "Abşeron"
+msgstr "Apsjeron"
+
+msgctxt "subdivision"
+msgid "Abū Z̧aby"
+msgstr "Abu Dhabi"
+
+msgctxt "subdivision"
+msgid "Agalega Islands"
+msgstr "Agalegaöarna"
+
+msgctxt "subdivision"
+msgid "Ahal"
+msgstr "Achal"
+
+msgctxt "subdivision"
+msgid "Aizkraukles novads"
+msgstr "Aizkraukle kommun"
+
+msgctxt "subdivision"
+msgid "Ajaria"
+msgstr "Adzjarien"
+
+msgctxt "subdivision"
+msgid "Al Baḩr al Aḩmar"
+msgstr "Al-Bahr al-Ahmar"
+
+msgctxt "subdivision"
+msgid "Al Buraymī"
+msgstr "Al Buraymi"
+
+msgctxt "subdivision"
+msgid "Al Buţnān"
+msgstr "Al Buţnan"
+
+msgctxt "subdivision"
+msgid "Al Farwānīyah"
+msgstr "Al Farwaniyah"
+
+msgctxt "subdivision"
+msgid "Al Fujayrah"
+msgstr "Fujairah"
+
+msgctxt "subdivision"
+msgid "Al Jabal al Akhḑar"
+msgstr "Al Jabal al Akhdar"
+
+msgctxt "subdivision"
+msgid "Al Jabal al Gharbī"
+msgstr "Al Jabal al Gharbi"
+
+msgctxt "subdivision"
+msgid "Al Janūbī"
+msgstr "Debubregionen"
+
+msgctxt "subdivision"
+msgid "Al Karak"
+msgstr "Karak"
+
+msgctxt "subdivision"
+msgid "Al Mafraq"
+msgstr "Mafraq"
+
+msgctxt "subdivision"
+msgid "Al Marqab"
+msgstr "Al Murgub"
+
+msgctxt "subdivision"
+msgid "Al Maḩwīt"
+msgstr "Al Mahwit"
+
+msgctxt "subdivision"
+msgid "Al Qaşīm"
+msgstr "Al Qaim"
+
+msgctxt "subdivision"
+msgid "Al Ḩudaydah"
+msgstr "Al Hudaydah"
+
+msgctxt "subdivision"
+msgid "Al ‘Aqabah"
+msgstr "Akaba"
+
+msgctxt "subdivision"
+msgid "Alūksnes novads"
+msgstr "Alūksne kommun"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Amerikanska Samoa"
+
+msgctxt "subdivision"
+msgid "Andalucía"
+msgstr "Andalusien"
+
+msgctxt "subdivision"
+msgid "Andaman and Nicobar Islands"
+msgstr "Andamanerna och Nikobarerna"
+
+msgctxt "subdivision"
+msgid "Andijon"
+msgstr "Andizjan"
+
+msgctxt "subdivision"
+msgid "Antrim and Newtownabbey"
+msgstr "Antrim och Newtownabbey"
+
+msgctxt "subdivision"
+msgid "Aragón"
+msgstr "Aragonien"
+
+msgctxt "subdivision"
+msgid "Ardennes"
+msgstr "Ardennerna"
+
+msgctxt "subdivision"
+msgid "Ards and North Down"
+msgstr "Ards och North Down"
+
+msgctxt "subdivision"
+msgid "Ash Shāriqah"
+msgstr "Sharjah"
+
+msgctxt "subdivision"
+msgid "Ashanti"
+msgstr "Ashantiregionen"
+
+msgctxt "subdivision"
+msgid "Asturias, Principado de"
+msgstr "Asturien"
+
+msgctxt "subdivision"
+msgid "Attapu"
+msgstr "Attapeu"
+
+msgctxt "subdivision"
+msgid "Autonomous Region in Muslim Mindanao (ARMM)"
+msgstr "Muslimska Mindanao (ARMM)"
+
+msgctxt "subdivision"
+msgid "Ağcabədi"
+msgstr "Agdzjabedi"
+
+msgctxt "subdivision"
+msgid "Ağdaş"
+msgstr "Agdash"
+
+msgctxt "subdivision"
+msgid "Ağstafa"
+msgstr "Agstafa"
+
+msgctxt "subdivision"
+msgid "Ağsu"
+msgstr "Agsu"
+
+msgctxt "subdivision"
+msgid "Aţ Ţafīlah"
+msgstr "Ţafilah"
+
+msgctxt "subdivision"
+msgid "Badakhshān"
+msgstr "Badakhshan"
+
+msgctxt "subdivision"
+msgid "Baghlān"
+msgstr "Baghlan"
+
+msgctxt "subdivision"
+msgid "Baker Island"
+msgstr "Bakerön"
+
+msgctxt "subdivision"
+msgid "Bakı"
+msgstr "Baku"
+
+msgctxt "subdivision"
+msgid "Balvu novads"
+msgstr "Balvi kommun"
+
+msgctxt "subdivision"
+msgid "Banghāzī"
+msgstr "Benghazī"
+
+msgctxt "subdivision"
+msgid "Banskobystrický kraj"
+msgstr "Banská Bystrica (region)"
+
+msgctxt "subdivision"
+msgid "Barking and Dagenham"
+msgstr "Barking och Dagenham"
+
+msgctxt "subdivision"
+msgid "Bashkortostan, Respublika"
+msgstr "Basjkirien"
+
+msgctxt "subdivision"
+msgid "Bauskas novads"
+msgstr "Bauska kommun"
+
+msgctxt "subdivision"
+msgid "Bayan-Ölgiy"
+msgstr "Bajan-Ölgij"
+
+msgctxt "subdivision"
+msgid "Bayanhongor"
+msgstr "Bajanchongor"
+
+msgctxt "subdivision"
+msgid "Beja"
+msgstr "Beyja"
+
+msgctxt "subdivision"
+msgid "Benslimane"
+msgstr "Ben Slimane"
+
+msgctxt "subdivision"
+msgid "Beograd"
+msgstr "Belgrad"
+
+msgctxt "subdivision"
+msgid "Bethlehem"
+msgstr "Betlehem"
+
+msgctxt "subdivision"
+msgid "Bicol (Region V)"
+msgstr "Bikol (region V)"
+
+msgctxt "subdivision"
+msgid "Bizkaia"
+msgstr "Biscaya"
+
+msgctxt "subdivision"
+msgid "Bjelovarsko-bilogorska županija"
+msgstr "Bjelovarsko-bilogorska län"
+
+msgctxt "subdivision"
+msgid "Bolikhamxai"
+msgstr "Bolikhamsai"
+
+msgctxt "subdivision"
+msgid "Brabant wallon"
+msgstr "Vallonska Brabant"
+
+msgctxt "subdivision"
+msgid "Bratislavský kraj"
+msgstr "Bratislava (region)"
+
+msgctxt "subdivision"
+msgid "Bresckaja voblasć"
+msgstr "Brests voblasts"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "Brittiska columbia"
+
+msgctxt "subdivision"
+msgid "Brodsko-posavska županija"
+msgstr "Brod-Posavinas län"
+
+msgctxt "subdivision"
+msgid "Buxoro"
+msgstr "Buchara"
+
+msgctxt "subdivision"
+msgid "Bādghīs"
+msgstr "Badghis"
+
+msgctxt "subdivision"
+msgid "Bāmyān"
+msgstr "Bamyan"
+
+msgctxt "subdivision"
+msgid "Būshehr"
+msgstr "Bushehr"
+
+msgctxt "subdivision"
+msgid "Bərdə"
+msgstr "Barda"
+
+msgctxt "subdivision"
+msgid "Cagayan Valley (Region II)"
+msgstr "Cagayandalen (region II)"
+
+msgctxt "subdivision"
+msgid "Calabria"
+msgstr "Kalabrien"
+
+msgctxt "subdivision"
+msgid "California"
+msgstr "Kalifornien"
+
+msgctxt "subdivision"
+msgid "Campania"
+msgstr "Kampanien"
+
+msgctxt "subdivision"
+msgid "Canarias"
+msgstr "Kanarieöarna"
+
+msgctxt "subdivision"
+msgid "Cantabria"
+msgstr "Kantabrien"
+
+msgctxt "subdivision"
+msgid "Capital Territory (Honiara)"
+msgstr "Honiara huvudstadsterritorium"
+
+msgctxt "subdivision"
+msgid "Caraga (Region XIII)"
+msgstr "Caraga (region XIII"
+
+msgctxt "subdivision"
+msgid "Causeway Coast and Glens"
+msgstr "Giant’s Causeway och Glens"
+
+msgctxt "subdivision"
+msgid "Central Luzon (Region III)"
+msgstr "Centrala Luzon (region III)"
+
+msgctxt "subdivision"
+msgid "Central Region"
+msgstr "Centrala regionen"
+
+msgctxt "subdivision"
+msgid "Central Singapore"
+msgstr "Centrala Singapore"
+
+msgctxt "subdivision"
+msgid "Central Visayas (Region VII)"
+msgstr "Centrala Visayas (region VII)"
+
+msgctxt "subdivision"
+msgid "Champasak"
+msgstr "Champassak"
+
+msgctxt "subdivision"
+msgid "Chatham Islands Territory"
+msgstr "Chatham Islands (territorium)"
+
+msgctxt "subdivision"
+msgid "Chechenskaya Respublika"
+msgstr "Tjetjenien"
+
+msgctxt "subdivision"
+msgid "Chelyabinskaya oblast'"
+msgstr "Tjeljabinsk oblast'"
+
+msgctxt "subdivision"
+msgid "Chhukha"
+msgstr "Chukha"
+
+msgctxt "subdivision"
+msgid "Chukotskiy avtonomnyy okrug"
+msgstr "Tjuktjien okrug"
+
+msgctxt "subdivision"
+msgid "Chuvashskaya Respublika"
+msgstr "Tjuvasjien"
+
+msgctxt "subdivision"
+msgid "Ciudad de México"
+msgstr "Mexico City"
+
+msgctxt "subdivision"
+msgid "Coahuila de Zaragoza"
+msgstr "Coahuila"
+
+msgctxt "subdivision"
+msgid "Cordillera Administrative Region (CAR)"
+msgstr "Kordiljärernas administrativa region (CAR)"
+
+msgctxt "subdivision"
+msgid "Corse"
+msgstr "Korsika"
+
+msgctxt "subdivision"
+msgid "Cēsu novads"
+msgstr "Cēsis kommun"
+
+msgctxt "subdivision"
+msgid "Dagestan, Respublika"
+msgstr "Dagestan"
+
+msgctxt "subdivision"
+msgid "Davao (Region XI)"
+msgstr "Davao (region XI)"
+
+msgctxt "subdivision"
+msgid "Derry and Strabane"
+msgstr "Derry och Strabane"
+
+msgctxt "subdivision"
+msgid "Dhamār"
+msgstr "Dhamar"
+
+msgctxt "subdivision"
+msgid "Dinagat Islands"
+msgstr "Dinagatöarna"
+
+msgctxt "subdivision"
+msgid "Dobeles novads"
+msgstr "Dobele kommun"
+
+msgctxt "subdivision"
+msgid "Dolnośląskie"
+msgstr "Nedre Schlesien"
+
+msgctxt "subdivision"
+msgid "Dubayy"
+msgstr "Dubai"
+
+msgctxt "subdivision"
+msgid "Dubrovačko-neretvanska županija"
+msgstr "Dubrovnik-Neretva län"
+
+msgctxt "subdivision"
+msgid "Dumfries and Galloway"
+msgstr "Dumfries och Galloway"
+
+msgctxt "subdivision"
+msgid "Díli"
+msgstr "Dili"
+
+msgctxt "subdivision"
+msgid "Dāykundī"
+msgstr "Daikondi"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Östra"
+
+msgctxt "subdivision"
+msgid "Eastern"
+msgstr "Östra"
+
+msgctxt "subdivision"
+msgid "Eastern Cape"
+msgstr "Östra Kapprovinsen"
+
+msgctxt "subdivision"
+msgid "Eastern Samar"
+msgstr "Östra Samar"
+
+msgctxt "subdivision"
+msgid "Eastern Visayas (Region VIII)"
+msgstr "Östra Visayas (region VIII)"
+
+msgctxt "subdivision"
+msgid "El Kelâa des Sraghna"
+msgstr "El Kelaâ des Sraghna"
+
+msgctxt "subdivision"
+msgid "Elgeyo/Marakwet"
+msgstr "Elegeyo/Marakwet"
+
+msgctxt "subdivision"
+msgid "Essequibo Islands-West Demerara"
+msgstr "Essequiboöarna - Västra Demerara"
+
+msgctxt "subdivision"
+msgid "Etelä-Karjala"
+msgstr "Södra Karelen"
+
+msgctxt "subdivision"
+msgid "Etelä-Pohjanmaa"
+msgstr "Södra Österbotten"
+
+msgctxt "subdivision"
+msgid "Etelä-Savo"
+msgstr "Södra Savolax"
+
+msgctxt "subdivision"
+msgid "Eşfahān"
+msgstr "Esfahan"
+
+msgctxt "subdivision"
+msgid "Far North"
+msgstr "Nordligaste"
+
+msgctxt "subdivision"
+msgid "Farāh"
+msgstr "Farah"
+
+msgctxt "subdivision"
+msgid "Federacija Bosne i Hercegovine"
+msgstr "Federationen Bosnien och Hercegovina"
+
+msgctxt "subdivision"
+msgid "Fermanagh and Omagh"
+msgstr "Fermanagh och Omagh"
+
+msgctxt "subdivision"
+msgid "Firenze"
+msgstr "Florens"
+
+msgctxt "subdivision"
+msgid "Forlì-Cesena"
+msgstr "Forli-Cesenca"
+
+msgctxt "subdivision"
+msgid "Free State"
+msgstr "Fristatsprovinsen"
+
+msgctxt "subdivision"
+msgid "Fārs"
+msgstr "Fars"
+
+msgctxt "subdivision"
+msgid "Fāryāb"
+msgstr "Faryab"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "Georgien"
+
+msgctxt "subdivision"
+msgid "Ghaznī"
+msgstr "Ghazni"
+
+msgctxt "subdivision"
+msgid "Ghāt"
+msgstr "Ghat"
+
+msgctxt "subdivision"
+msgid "Ghōr"
+msgstr "Ghor"
+
+msgctxt "subdivision"
+msgid "Gilbert Islands"
+msgstr "Gilbertöarna"
+
+msgctxt "subdivision"
+msgid "Golestān"
+msgstr "Golestan"
+
+msgctxt "subdivision"
+msgid "Grad Zagreb"
+msgstr "Zagreb"
+
+msgctxt "subdivision"
+msgid "Greater Accra"
+msgstr "Storaccraregionen"
+
+msgctxt "subdivision"
+msgid "Grenadines"
+msgstr "Grenadinerna"
+
+msgctxt "subdivision"
+msgid "Guangxi Zhuangzu Zizhiqu"
+msgstr "Guangxi"
+
+msgctxt "subdivision"
+msgid "Gulbenes novads"
+msgstr "Gulbene kommun"
+
+msgctxt "subdivision"
+msgid "Guria"
+msgstr "Gurien"
+
+msgctxt "subdivision"
+msgid "Guyane (française)"
+msgstr "Franska Guyana"
+
+msgctxt "subdivision"
+msgid "Gīlān"
+msgstr "Gilan"
+
+msgctxt "subdivision"
+msgid "Gəncə"
+msgstr "Gjandzja"
+
+msgctxt "subdivision"
+msgid "Hamadān"
+msgstr "Hamadan"
+
+msgctxt "subdivision"
+msgid "Hentiy"
+msgstr "Chentij"
+
+msgctxt "subdivision"
+msgid "Herāt"
+msgstr "Herat"
+
+msgctxt "subdivision"
+msgid "Hormozgān"
+msgstr "Hormozgan"
+
+msgctxt "subdivision"
+msgid "Houaphan"
+msgstr "Hua Phan"
+
+msgctxt "subdivision"
+msgid "Hovd"
+msgstr "Chovd"
+
+msgctxt "subdivision"
+msgid "Howland Island"
+msgstr "Howlandön"
+
+msgctxt "subdivision"
+msgid "Hövsgöl"
+msgstr "Chövsgöl"
+
+msgctxt "subdivision"
+msgid "Ilocos (Region I)"
+msgstr "Ilcos (region I)"
+
+msgctxt "subdivision"
+msgid "Ilocos Norte"
+msgstr "Norra Ilocos"
+
+msgctxt "subdivision"
+msgid "Ilocos Sur"
+msgstr "Södra Ilocos"
+
+msgctxt "subdivision"
+msgid "Islas de la Bahía"
+msgstr "Bahíaöarna"
+
+msgctxt "subdivision"
+msgid "Isles of Scilly"
+msgstr "Scillyöarna"
+
+msgctxt "subdivision"
+msgid "Istarska županija"
+msgstr "Istriens län"
+
+msgctxt "subdivision"
+msgid "Jan Mayen (Arctic Region)"
+msgstr "Jan Mayen (Arktiska regionen)"
+
+msgctxt "subdivision"
+msgid "Jarash"
+msgstr "Jerash"
+
+msgctxt "subdivision"
+msgid "Jarvis Island"
+msgstr "Jarvisön"
+
+msgctxt "subdivision"
+msgid "Jelgavas novads"
+msgstr "Jelgava kommun"
+
+msgctxt "subdivision"
+msgid "Jerusalem"
+msgstr "Jerusalems provins"
+
+msgctxt "subdivision"
+msgid "Jihomoravský kraj"
+msgstr "Södra Mähren"
+
+msgctxt "subdivision"
+msgid "Jihočeský kraj"
+msgstr "Södra Böhmen"
+
+msgctxt "subdivision"
+msgid "Jizzax"
+msgstr "Dzjizzach"
+
+msgctxt "subdivision"
+msgid "Johnston Atoll"
+msgstr "Johnstonatollen"
+
+msgctxt "subdivision"
+msgid "Jēkabpils novads"
+msgstr "Jēkabpil kommun"
+
+msgctxt "subdivision"
+msgid "Kainuu"
+msgstr "Kajanaland"
+
+msgctxt "subdivision"
+msgid "Kaluzhskaya oblast'"
+msgstr "Kaluga oblast'"
+
+msgctxt "subdivision"
+msgid "Kamchatskiy kray"
+msgstr "Kamtjaka kraj"
+
+msgctxt "subdivision"
+msgid "Kandahār"
+msgstr "Kandahar"
+
+msgctxt "subdivision"
+msgid "Kanta-Häme"
+msgstr "Egentliga Tavastland"
+
+msgctxt "subdivision"
+msgid "Karachayevo-Cherkesskaya Respublika"
+msgstr "Karatjajen-Tjerkessien"
+
+msgctxt "subdivision"
+msgid "Karlovarský kraj"
+msgstr "Karlovy Vary"
+
+msgctxt "subdivision"
+msgid "Karlovačka županija"
+msgstr "Karlovacs län"
+
+msgctxt "subdivision"
+msgid "Kecskemét"
+msgstr "Kecskemet"
+
+msgctxt "subdivision"
+msgid "Kermān"
+msgstr "Kerman"
+
+msgctxt "subdivision"
+msgid "Kermānshāh"
+msgstr "Kermanshah"
+
+msgctxt "subdivision"
+msgid "Keski-Pohjanmaa"
+msgstr "Mellersta Österbotten"
+
+msgctxt "subdivision"
+msgid "Keski-Suomi"
+msgstr "Mellersta Finland"
+
+msgctxt "subdivision"
+msgid "Khammouan"
+msgstr "Khammuan"
+
+msgctxt "subdivision"
+msgid "Khan Yunis"
+msgstr "Khan Yunis provins"
+
+msgctxt "subdivision"
+msgid "Khatlon"
+msgstr "Chatlon"
+
+msgctxt "subdivision"
+msgid "Khōst"
+msgstr "Khost"
+
+msgctxt "subdivision"
+msgid "Khūzestān"
+msgstr "Khuzestan"
+
+msgctxt "subdivision"
+msgid "Kingman Reef"
+msgstr "Kingmanrevet"
+
+msgctxt "subdivision"
+msgid "Komi, Respublika"
+msgstr "Komi"
+
+msgctxt "subdivision"
+msgid "Kommune Kujalleq"
+msgstr "Kujalleq"
+
+msgctxt "subdivision"
+msgid "Kommuneqarfik Sermersooq"
+msgstr "Sermersooq"
+
+msgctxt "subdivision"
+msgid "Koprivničko-križevačka županija"
+msgstr "Koprivnica-Križevcis län"
+
+msgctxt "subdivision"
+msgid "Kordestān"
+msgstr "Kurdistan"
+
+msgctxt "subdivision"
+msgid "Korçë"
+msgstr "Korça"
+
+msgctxt "subdivision"
+msgid "Kotayk'"
+msgstr "Kotajk"
+
+msgctxt "subdivision"
+msgid "Košický kraj"
+msgstr "Košice (region)"
+
+msgctxt "subdivision"
+msgid "Krapinsko-zagorska županija"
+msgstr "Krapina-Zagorjes län"
+
+msgctxt "subdivision"
+msgid "Královéhradecký kraj"
+msgstr "Hradec Králové"
+
+msgctxt "subdivision"
+msgid "Krāslavas novads"
+msgstr "Krāslava kommun"
+
+msgctxt "subdivision"
+msgid "Kuldīgas novads"
+msgstr "Kuldīga kommun"
+
+msgctxt "subdivision"
+msgid "Kymenlaakso"
+msgstr "Kymmenedalen"
+
+msgctxt "subdivision"
+msgid "Kürdəmir"
+msgstr "Kurdamir"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "Kabul"
+
+msgctxt "subdivision"
+msgid "Kāpīsā"
+msgstr "Kapisa"
+
+msgctxt "subdivision"
+msgid "Kǝngǝrli"
+msgstr "Kangǝrli"
+
+msgctxt "subdivision"
+msgid "Kəlbəcər"
+msgstr "Kalbajar"
+
+msgctxt "subdivision"
+msgid "La Habana"
+msgstr "Havanna"
+
+msgctxt "subdivision"
+msgid "La Réunion"
+msgstr "Réunion"
+
+msgctxt "subdivision"
+msgid "Laghmān"
+msgstr "Laghman"
+
+msgctxt "subdivision"
+msgid "Landskapet Åland"
+msgstr "Åland"
+
+msgctxt "subdivision"
+msgid "Lappi"
+msgstr "Lappland"
+
+msgctxt "subdivision"
+msgid "Laḩij"
+msgstr "Lahij"
+
+msgctxt "subdivision"
+msgid "Le Kef"
+msgstr "Kef"
+
+msgctxt "subdivision"
+msgid "Lezhë"
+msgstr "Lezha"
+
+msgctxt "subdivision"
+msgid "Lhuentse"
+msgstr "Lhuntse"
+
+msgctxt "subdivision"
+msgid "Liberecký kraj"
+msgstr "Liberec"
+
+msgctxt "subdivision"
+msgid "Liguria"
+msgstr "Ligurien"
+
+msgctxt "subdivision"
+msgid "Limbažu novads"
+msgstr "Limbaži kommun"
+
+msgctxt "subdivision"
+msgid "Lisboa"
+msgstr "Lissabon"
+
+msgctxt "subdivision"
+msgid "Lisburn and Castlereagh"
+msgstr "Lisburn och Castlereagh"
+
+msgctxt "subdivision"
+msgid "Ličko-senjska županija"
+msgstr "Lika-Senjs län"
+
+msgctxt "subdivision"
+msgid "Lombardia"
+msgstr "Lombardiet"
+
+msgctxt "subdivision"
+msgid "Lorestān"
+msgstr "Lorestan"
+
+msgctxt "subdivision"
+msgid "Louang Namtha"
+msgstr "Louang Nam Tha"
+
+msgctxt "subdivision"
+msgid "Louangphabang"
+msgstr "Louang Prabang"
+
+msgctxt "subdivision"
+msgid "Lubelskie"
+msgstr "Lublin"
+
+msgctxt "subdivision"
+msgid "Lubuskie"
+msgstr "Lubusz"
+
+msgctxt "subdivision"
+msgid "Ludzas novads"
+msgstr "Ludza kommun"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+msgctxt "subdivision"
+msgid "Līvānu novads"
+msgstr "Līvāni kommun"
+
+msgctxt "subdivision"
+msgid "Lōgar"
+msgstr "Logar"
+
+msgctxt "subdivision"
+msgid "Lənkəran"
+msgstr "Lankaran"
+
+msgctxt "subdivision"
+msgid "Madonas novads"
+msgstr "Madona kommun"
+
+msgctxt "subdivision"
+msgid "Magdalena"
+msgstr "Magdalenafloden"
+
+msgctxt "subdivision"
+msgid "Mahilioŭskaja voblasć"
+msgstr "Mahiljoŭs voblasts"
+
+msgctxt "subdivision"
+msgid "Malange"
+msgstr "Malanje"
+
+msgctxt "subdivision"
+msgid "Mangghystaū oblysy"
+msgstr "Mangghystaw"
+
+msgctxt "subdivision"
+msgid "Masqaţ"
+msgstr "Muscat"
+
+msgctxt "subdivision"
+msgid "Mazowieckie"
+msgstr "Masovien"
+
+msgctxt "subdivision"
+msgid "Małopolskie"
+msgstr "Lillpolen"
+
+msgctxt "subdivision"
+msgid "Ma‘ān"
+msgstr "Ma‘an"
+
+msgctxt "subdivision"
+msgid "Međimurska županija"
+msgstr "Međimurjes län"
+
+msgctxt "subdivision"
+msgid "Michoacán de Ocampo"
+msgstr "Michoacán"
+
+msgctxt "subdivision"
+msgid "Mid and East Antrim"
+msgstr "Medel- och Östantrim"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "Midwayöarna"
+
+msgctxt "subdivision"
+msgid "Mingəçevir"
+msgstr "Mingetjaur"
+
+msgctxt "subdivision"
+msgid "Mişrātah"
+msgstr "Misratah"
+
+msgctxt "subdivision"
+msgid "Monggar"
+msgstr "Mongar"
+
+msgctxt "subdivision"
+msgid "Moravskoslezský kraj"
+msgstr "Mähren-Schlesien"
+
+msgctxt "subdivision"
+msgid "Murang'a"
+msgstr "Muranga"
+
+msgctxt "subdivision"
+msgid "México"
+msgstr "Mexiko"
+
+msgctxt "subdivision"
+msgid "Mādabā"
+msgstr "Madaba"
+
+msgctxt "subdivision"
+msgid "Mārupes novads"
+msgstr "Mārupe kommun"
+
+msgctxt "subdivision"
+msgid "Māzandarān"
+msgstr "Mazandaran"
+
+msgctxt "subdivision"
+msgid "Nablus"
+msgstr "Nablus provins"
+
+msgctxt "subdivision"
+msgid "Najrān"
+msgstr "Najrsn"
+
+msgctxt "subdivision"
+msgid "Nangarhār"
+msgstr "Nangarhar"
+
+msgctxt "subdivision"
+msgid "National Capital Region"
+msgstr "Metro Manila"
+
+msgctxt "subdivision"
+msgid "Navassa Island"
+msgstr "Navassaön"
+
+msgctxt "subdivision"
+msgid "Navoiy"
+msgstr "Navoi"
+
+msgctxt "subdivision"
+msgid "Naxçıvan"
+msgstr "Nachitjevan"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "Nya Sydwales"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "Newfoundland och Labrador"
+
+msgctxt "subdivision"
+msgid "Newry, Mourne and Down"
+msgstr "Newry, Mourne och Down"
+
+msgctxt "subdivision"
+msgid "Nitriansky kraj"
+msgstr "Nitra (region)"
+
+msgctxt "subdivision"
+msgid "Nizhegorodskaya oblast'"
+msgstr "Niznij Novgorod oblast'"
+
+msgctxt "subdivision"
+msgid "Nord-Kivu"
+msgstr "Norra Kivu"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Norra"
+
+msgctxt "subdivision"
+msgid "North East"
+msgstr "Nordöst"
+
+msgctxt "subdivision"
+msgid "North Gaza"
+msgstr "Norra Gaza"
+
+msgctxt "subdivision"
+msgid "North West"
+msgstr "Nordväst"
+
+msgctxt "subdivision"
+msgid "North-Western"
+msgstr "Nordvästra Zambia"
+
+msgctxt "subdivision"
+msgid "Northern"
+msgstr "Norra"
+
+msgctxt "subdivision"
+msgid "Northern Bahr el Ghazal"
+msgstr "Norra Bahr el Ghazal"
+
+msgctxt "subdivision"
+msgid "Northern Cape"
+msgstr "Norra Kapprovinsen"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Nordmarianerna"
+
+msgctxt "subdivision"
+msgid "Northern Mindanao (Region X)"
+msgstr "Norra Mindanao (region X)"
+
+msgctxt "subdivision"
+msgid "Northern Region"
+msgstr "Norra regionen"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Nordterritoriet"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "Nordvästra territorierna"
+
+msgctxt "subdivision"
+msgid "Nālūt"
+msgstr "Nalut"
+
+msgctxt "subdivision"
+msgid "Nīmrōz"
+msgstr "Nimruz"
+
+msgctxt "subdivision"
+msgid "Nūristān"
+msgstr "Nurestan"
+
+msgctxt "subdivision"
+msgid "Occitanie"
+msgstr "Occitanien"
+
+msgctxt "subdivision"
+msgid "Ogres novads"
+msgstr "Ogre kommun"
+
+msgctxt "subdivision"
+msgid "Olaines novads"
+msgstr "Olaine kommun"
+
+msgctxt "subdivision"
+msgid "Olomoucký kraj"
+msgstr "Olomouc"
+
+msgctxt "subdivision"
+msgid "Oost-Vlaanderen"
+msgstr "Östflandern"
+
+msgctxt "subdivision"
+msgid "Opolskie"
+msgstr "Opole"
+
+msgctxt "subdivision"
+msgid "Orkney Islands"
+msgstr "Orkneyöarna"
+
+msgctxt "subdivision"
+msgid "Osh"
+msgstr "Osj"
+
+msgctxt "subdivision"
+msgid "Osječko-baranjska županija"
+msgstr "Osijek-Baranjas län"
+
+msgctxt "subdivision"
+msgid "Oudômxai"
+msgstr "Udomxai"
+
+msgctxt "subdivision"
+msgid "Paktiyā"
+msgstr "Paktia"
+
+msgctxt "subdivision"
+msgid "Paktīkā"
+msgstr "Paktika"
+
+msgctxt "subdivision"
+msgid "Palmyra Atoll"
+msgstr "Palmyraatollen"
+
+msgctxt "subdivision"
+msgid "Panjshayr"
+msgstr "Panjshir"
+
+msgctxt "subdivision"
+msgid "Pardubický kraj"
+msgstr "Pardubice"
+
+msgctxt "subdivision"
+msgid "Parwān"
+msgstr "Parvan"
+
+msgctxt "subdivision"
+msgid "Pavlodar oblysy"
+msgstr "Pavlodar"
+
+msgctxt "subdivision"
+msgid "Perth and Kinross"
+msgstr "Perth och Kinross"
+
+msgctxt "subdivision"
+msgid "Phoenix Islands"
+msgstr "Phoenixöarna"
+
+msgctxt "subdivision"
+msgid "Phôngsali"
+msgstr "Phongsali"
+
+msgctxt "subdivision"
+msgid "Pirkanmaa"
+msgstr "Birkaland"
+
+msgctxt "subdivision"
+msgid "Plzeňský kraj"
+msgstr "Plzeň"
+
+msgctxt "subdivision"
+msgid "Podkarpackie"
+msgstr "Nedre Karpaterna"
+
+msgctxt "subdivision"
+msgid "Podlaskie"
+msgstr "Podlasien"
+
+msgctxt "subdivision"
+msgid "Pohjanmaa"
+msgstr "Österbotten"
+
+msgctxt "subdivision"
+msgid "Pohjois-Karjala"
+msgstr "Norra Karelen"
+
+msgctxt "subdivision"
+msgid "Pohjois-Pohjanmaa"
+msgstr "Norra Österbotten"
+
+msgctxt "subdivision"
+msgid "Pohjois-Savo"
+msgstr "Norra Savolax"
+
+msgctxt "subdivision"
+msgid "Polynésie française"
+msgstr "Franska polynesien"
+
+msgctxt "subdivision"
+msgid "Pomorskie"
+msgstr "Pommern"
+
+msgctxt "subdivision"
+msgid "Požeško-slavonska županija"
+msgstr "Požega-Slavoniens län"
+
+msgctxt "subdivision"
+msgid "Praha-východ"
+msgstr "Prag-východ"
+
+msgctxt "subdivision"
+msgid "Praha-západ"
+msgstr "Prag-západ"
+
+msgctxt "subdivision"
+msgid "Preiļu novads"
+msgstr "Preiļi kommun"
+
+msgctxt "subdivision"
+msgid "Prešovský kraj"
+msgstr "Prešov (region)"
+
+msgctxt "subdivision"
+msgid "Primorsko-goranska županija"
+msgstr "Primorje-Gorski kotars län"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Prins Edwardön"
+
+msgctxt "subdivision"
+msgid "Päijät-Häme"
+msgstr "Päijänne-Tavastland"
+
+msgctxt "subdivision"
+msgid "Qalqilya"
+msgstr "Qalqilya provins"
+
+msgctxt "subdivision"
+msgid "Qashqadaryo"
+msgstr "Qasjqadarja"
+
+msgctxt "subdivision"
+msgid "Qeqqata Kommunia"
+msgstr "Qeqqata"
+
+msgctxt "subdivision"
+msgid "Qobustan"
+msgstr "Gobustan"
+
+msgctxt "subdivision"
+msgid "Qubadlı"
+msgstr "Qubadli"
+
+msgctxt "subdivision"
+msgid "Rafah"
+msgstr "Rafahs provins"
+
+msgctxt "subdivision"
+msgid "Ramallah"
+msgstr "Ramallah och Al-Birahs provins"
+
+msgctxt "subdivision"
+msgid "Ra’s al Khaymah"
+msgstr "Ras al-Khaimah"
+
+msgctxt "subdivision"
+msgid "Região Autónoma da Madeira"
+msgstr "Madeira (region)"
+
+msgctxt "subdivision"
+msgid "Região Autónoma dos Açores"
+msgstr "Azorerna (region)"
+
+msgctxt "subdivision"
+msgid "Rehamna"
+msgstr "Rehimnat"
+
+msgctxt "subdivision"
+msgid "Rennell and Bellona"
+msgstr "Rennell och Bellona"
+
+msgctxt "subdivision"
+msgid "Rodrigues Island"
+msgstr "Rodriguesön"
+
+msgctxt "subdivision"
+msgid "Roma"
+msgstr "Rom"
+
+msgctxt "subdivision"
+msgid "Ropažu novads"
+msgstr "Ropaži kommun"
+
+msgctxt "subdivision"
+msgid "Rēzeknes novads"
+msgstr "Rēzekne kommun"
+
+msgctxt "subdivision"
+msgid "Sabhā"
+msgstr "Sabha"
+
+msgctxt "subdivision"
+msgid "Salaspils novads"
+msgstr "Salaspils kommun"
+
+msgctxt "subdivision"
+msgid "Salavan"
+msgstr "Saravane"
+
+msgctxt "subdivision"
+msgid "Saldus novads"
+msgstr "Saldus kommun"
+
+msgctxt "subdivision"
+msgid "Samangān"
+msgstr "Samangan"
+
+msgctxt "subdivision"
+msgid "Samarqand"
+msgstr "Samarkand"
+
+msgctxt "subdivision"
+msgid "Sankt-Peterburg"
+msgstr "Sankt Petersburg"
+
+msgctxt "subdivision"
+msgid "Santa Cruz de Tenerife"
+msgstr "Santa Cruz, Teneriffa"
+
+msgctxt "subdivision"
+msgid "Santo Domingo de los Tsáchilas"
+msgstr "Santo Domingo de los Tsáchila"
+
+msgctxt "subdivision"
+msgid "Sar-e Pul"
+msgstr "Sar-e Pol"
+
+msgctxt "subdivision"
+msgid "Sardegna"
+msgstr "Sardinien"
+
+msgctxt "subdivision"
+msgid "Saulkrastu novads"
+msgstr "Saulkrasti kommun"
+
+msgctxt "subdivision"
+msgid "Savannakhét"
+msgstr "Savannakhet"
+
+msgctxt "subdivision"
+msgid "Semnān"
+msgstr "Semnan"
+
+msgctxt "subdivision"
+msgid "Shetland Islands"
+msgstr "Shetlandsöarna"
+
+msgctxt "subdivision"
+msgid "Shyghys Qazaqstan oblysy"
+msgstr "Östkazakstan"
+
+msgctxt "subdivision"
+msgid "Sicilia"
+msgstr "Sicilien"
+
+msgctxt "subdivision"
+msgid "Siguldas novads"
+msgstr "Sigulda kommun"
+
+msgctxt "subdivision"
+msgid "Siracusa"
+msgstr "Syrakusa"
+
+msgctxt "subdivision"
+msgid "Sirdaryo"
+msgstr "Syr-Darja"
+
+msgctxt "subdivision"
+msgid "Sisačko-moslavačka županija"
+msgstr "Sisak-Moslavinas län"
+
+msgctxt "subdivision"
+msgid "Siyəzən"
+msgstr "Siazan"
+
+msgctxt "subdivision"
+msgid "Sjælland"
+msgstr "Själland"
+
+msgctxt "subdivision"
+msgid "Smiltenes novads"
+msgstr "Smiltene kommun"
+
+msgctxt "subdivision"
+msgid "Soccsksargen (Region XII)"
+msgstr "SOCCSKSARGEN (region XII)"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Södra"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Sydaustralien"
+
+msgctxt "subdivision"
+msgid "South Cotabato"
+msgstr "Södra Cotabato"
+
+msgctxt "subdivision"
+msgid "South East"
+msgstr "Sydöst"
+
+msgctxt "subdivision"
+msgid "South West"
+msgstr "Sydväst"
+
+msgctxt "subdivision"
+msgid "South-West"
+msgstr "Sydvästra"
+
+msgctxt "subdivision"
+msgid "Southern Grenadine Islands"
+msgstr "Södra Grenadinöarna"
+
+msgctxt "subdivision"
+msgid "Southern Leyte"
+msgstr "Södra Leyte"
+
+msgctxt "subdivision"
+msgid "Southern Region"
+msgstr "Södra regionen"
+
+msgctxt "subdivision"
+msgid "Splitsko-dalmatinska županija"
+msgstr "Split-Dalmatiens län"
+
+msgctxt "subdivision"
+msgid "Stînga Nistrului, unitatea teritorială din"
+msgstr "Transnistrien"
+
+msgctxt "subdivision"
+msgid "Středočeský kraj"
+msgstr "Mellersta Böhmen"
+
+msgctxt "subdivision"
+msgid "Sud-Kivu"
+msgstr "Södra Kivu"
+
+msgctxt "subdivision"
+msgid "Surxondaryo"
+msgstr "Surchondarja"
+
+msgctxt "subdivision"
+msgid "Svalbard (Arctic Region)"
+msgstr "Svalbard (Arktiska regionen)"
+
+msgctxt "subdivision"
+msgid "Syunik'"
+msgstr "Siunik"
+
+msgctxt "subdivision"
+msgid "Sīstān va Balūchestān"
+msgstr "Sistan och Baluchistan"
+
+msgctxt "subdivision"
+msgid "Sədərək"
+msgstr "Sadarak"
+
+msgctxt "subdivision"
+msgid "Tabūk"
+msgstr "Tabuk"
+
+msgctxt "subdivision"
+msgid "Takhār"
+msgstr "Takhar"
+
+msgctxt "subdivision"
+msgid "Talsu novads"
+msgstr "Talsi kommun"
+
+msgctxt "subdivision"
+msgid "Tangail"
+msgstr "Tangali"
+
+msgctxt "subdivision"
+msgid "Tasmania"
+msgstr "Tasmanien"
+
+msgctxt "subdivision"
+msgid "Tatarstan, Respublika"
+msgstr "Tatarstan"
+
+msgctxt "subdivision"
+msgid "Tehrān"
+msgstr "Tehran"
+
+msgctxt "subdivision"
+msgid "Terres australes françaises"
+msgstr "Franska sydterritorierna"
+
+msgctxt "subdivision"
+msgid "Tierra del Fuego"
+msgstr "Eldslandet"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "Tirana"
+
+msgctxt "subdivision"
+msgid "Tirol"
+msgstr "Tyrolen"
+
+msgctxt "subdivision"
+msgid "Torino"
+msgstr "Turin"
+
+msgctxt "subdivision"
+msgid "Trans Nzoia"
+msgstr "Trans-Nzoia"
+
+msgctxt "subdivision"
+msgid "Trenčiansky kraj"
+msgstr "Trenčín (region)"
+
+msgctxt "subdivision"
+msgid "Trnavský kraj"
+msgstr "Trnava (region)"
+
+msgctxt "subdivision"
+msgid "Tubas"
+msgstr "Tubas provins"
+
+msgctxt "subdivision"
+msgid "Tukuma novads"
+msgstr "Tukums kommun"
+
+msgctxt "subdivision"
+msgid "Tulkarm"
+msgstr "Tulkarm provins"
+
+msgctxt "subdivision"
+msgid "Umbria"
+msgstr "Umbrien"
+
+msgctxt "subdivision"
+msgid "Umm al Qaywayn"
+msgstr "Umm al-Qaywayn"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Förenta staternas mindre öar i Oceanien och Västindien"
+
+msgctxt "subdivision"
+msgid "Upper Demerara-Berbice"
+msgstr "Övre Demerara-Berbice"
+
+msgctxt "subdivision"
+msgid "Upper East"
+msgstr "Övre östregionen"
+
+msgctxt "subdivision"
+msgid "Upper Nile"
+msgstr "Övre Nilen"
+
+msgctxt "subdivision"
+msgid "Upper Takutu-Upper Essequibo"
+msgstr "Övre Takutu - Övre Essequibo"
+
+msgctxt "subdivision"
+msgid "Upper West"
+msgstr "Övre västregionen"
+
+msgctxt "subdivision"
+msgid "Uruzgān"
+msgstr "Oruzgan"
+
+msgctxt "subdivision"
+msgid "Uusimaa"
+msgstr "Nyland"
+
+msgctxt "subdivision"
+msgid "Valkas novads"
+msgstr "Valka kommun"
+
+msgctxt "subdivision"
+msgid "Varakļānu novads"
+msgstr "Varakļāni kommun"
+
+msgctxt "subdivision"
+msgid "Varaždinska županija"
+msgstr "Varaždins län"
+
+msgctxt "subdivision"
+msgid "Varsinais-Suomi"
+msgstr "Egentliga Finland"
+
+msgctxt "subdivision"
+msgid "Venezia"
+msgstr "Venedig"
+
+msgctxt "subdivision"
+msgid "Ventspils novads"
+msgstr "Ventspils kommun"
+
+msgctxt "subdivision"
+msgid "Veracruz de Ignacio de la Llave"
+msgstr "Veracruz"
+
+msgctxt "subdivision"
+msgid "Vestfirðir"
+msgstr "Västfjordarna"
+
+msgctxt "subdivision"
+msgid "Vesturland"
+msgstr "Västlandet"
+
+msgctxt "subdivision"
+msgid "Viciebskaja voblasć"
+msgstr "Vitsebsks voblasts"
+
+msgctxt "subdivision"
+msgid "Virgin Islands, U.S."
+msgstr "Jungfruöarna, Amerikanska"
+
+msgctxt "subdivision"
+msgid "Virovitičko-podravska županija"
+msgstr "Virovitica-Podravinas län"
+
+msgctxt "subdivision"
+msgid "Vlaams Gewest"
+msgstr "Flandern"
+
+msgctxt "subdivision"
+msgid "Volta"
+msgstr "Voltaregionen"
+
+msgctxt "subdivision"
+msgid "Voronezhskaya oblast'"
+msgstr "Voronezj oblast'"
+
+msgctxt "subdivision"
+msgid "Vukovarsko-srijemska županija"
+msgstr "Vukovar-Srijems län"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "Wakeöarna"
+
+msgctxt "subdivision"
+msgid "Wallis-et-Futuna"
+msgstr "Wallis- och Futunaöarna"
+
+msgctxt "subdivision"
+msgid "Wele-Nzas"
+msgstr "Provincia de Wele-Nzas"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Västra"
+
+msgctxt "subdivision"
+msgid "West Bengal"
+msgstr "Västbengalen"
+
+msgctxt "subdivision"
+msgid "West Pokot"
+msgstr "Västra Pokot"
+
+msgctxt "subdivision"
+msgid "West-Vlaanderen"
+msgstr "Västflandern"
+
+msgctxt "subdivision"
+msgid "Western"
+msgstr "Västra"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Västaustralien"
+
+msgctxt "subdivision"
+msgid "Western Bahr el Ghazal"
+msgstr "Västra Bahr el-Ghazal"
+
+msgctxt "subdivision"
+msgid "Western Cape"
+msgstr "Västra Kapprovinsen"
+
+msgctxt "subdivision"
+msgid "Western Visayas (Region VI)"
+msgstr "Västra Visayas (region VI)"
+
+msgctxt "subdivision"
+msgid "Wielkopolskie"
+msgstr "Storpolen"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Kuala Lumpur"
+msgstr "Kuala Lumpur (territorium)"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Labuan"
+msgstr "Labuan (territorium)"
+
+msgctxt "subdivision"
+msgid "Wilayah Persekutuan Putrajaya"
+msgstr "Putrajaya (territorium)"
+
+msgctxt "subdivision"
+msgid "Wādī al Ḩayāt"
+msgstr "Wadi al Hayaa"
+
+msgctxt "subdivision"
+msgid "Xaignabouli"
+msgstr "Sainyabuli"
+
+msgctxt "subdivision"
+msgid "Xankəndi"
+msgstr "Stepanakert"
+
+msgctxt "subdivision"
+msgid "Xiangkhouang"
+msgstr "Xieng Khouang"
+
+msgctxt "subdivision"
+msgid "Xorazm"
+msgstr "Khwarezm"
+
+msgctxt "subdivision"
+msgid "Xékong"
+msgstr "Sekong"
+
+msgctxt "subdivision"
+msgid "Yevlax"
+msgstr "Jevlach"
+
+msgctxt "subdivision"
+msgid "Zachodniopomorskie"
+msgstr "Västpommern"
+
+msgctxt "subdivision"
+msgid "Zadarska županija"
+msgstr "Zadars län"
+
+msgctxt "subdivision"
+msgid "Zagrebačka županija"
+msgstr "Zagrebs län"
+
+msgctxt "subdivision"
+msgid "Zamboanga Peninsula (Region IX)"
+msgstr "Zamboangahalvön (region IX)"
+
+msgctxt "subdivision"
+msgid "Zanjān"
+msgstr "Zanjan"
+
+msgctxt "subdivision"
+msgid "Zhambyl oblysy"
+msgstr "Zjambyl"
+
+msgctxt "subdivision"
+msgid "Zlínský kraj"
+msgstr "Zlín"
+
+msgctxt "subdivision"
+msgid "Zābul"
+msgstr "Zabul"
+
+msgctxt "subdivision"
+msgid "wallonne, Région"
+msgstr "Vallonien"
+
+msgctxt "subdivision"
+msgid "Ústecký kraj"
+msgstr "Ústí nad Labem"
+
+msgctxt "subdivision"
+msgid "Ādažu novads"
+msgstr "Ādaži kommun"
+
+msgctxt "subdivision"
+msgid "Īlām"
+msgstr "Īlam"
+
+msgctxt "subdivision"
+msgid "İstanbul"
+msgstr "Istanbul"
+
+msgctxt "subdivision"
+msgid "Ķekavas novads"
+msgstr "Ķekava kommun"
+
+msgctxt "subdivision"
+msgid "Łódzkie"
+msgstr "Łódz"
+
+msgctxt "subdivision"
+msgid "Śląskie"
+msgstr "Schlesien"
+
+msgctxt "subdivision"
+msgid "Świętokrzyskie"
+msgstr "Święty Krzyż"
+
+msgctxt "subdivision"
+msgid "Şamaxı"
+msgstr "Shamakhi"
+
+msgctxt "subdivision"
+msgid "Şirvan"
+msgstr "Sirvan"
+
+msgctxt "subdivision"
+msgid "Şuşa"
+msgstr "Sjusja"
+
+msgctxt "subdivision"
+msgid "Şəki"
+msgstr "Sjaki"
+
+msgctxt "subdivision"
+msgid "Şəmkir"
+msgstr "Shamkir"
+
+msgctxt "subdivision"
+msgid "Şərur"
+msgstr "Sharur"
+
+msgctxt "subdivision"
+msgid "Šibensko-kninska županija"
+msgstr "Šibenik-Knins län"
+
+msgctxt "subdivision"
+msgid "Ţarābulus"
+msgstr "Tarabulus"
+
+msgctxt "subdivision"
+msgid "Žilinský kraj"
+msgstr "Žilina (region)"
+
+msgctxt "subdivision"
+msgid "Ḩajjah"
+msgstr "Hajjah"
+
+msgctxt "subdivision"
+msgid "Ḩaḑramawt"
+msgstr "Hadhramaut"
+
+msgctxt "subdivision"
+msgid "‘Ajlūn"
+msgstr "Ajlun"

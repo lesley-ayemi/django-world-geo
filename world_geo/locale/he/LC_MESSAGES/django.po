@@ -1,0 +1,4612 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "אפגניסטן"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "אלבניה"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "אלג'יריה"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "סמואה האמריקנית"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "אנדורה"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "אנגולה"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "אנגווילה"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "אנטרקטיקה"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "אנטיגואה וברבודה"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "ארגנטינה"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "ארמניה"
+
+msgctxt "country"
+msgid "Aruba"
+msgstr "ארובה"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "אוסטרליה"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "אוסטריה"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "אזרבייג׳ן"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "בהמאס"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "בחריין"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "בנגלדש"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "ברבדוס"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "בלארוס"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "בלגיה"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "בליז"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "בנין"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "ברמודה"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "בהוטן"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "בוליביה"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "בונייר, סנט אוסטתיוס וסאבא"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "בוסניה והרצגובינה"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "בוטסואנה"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "בובה"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "ברזיל"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "הטריטוריה הבריטית באוקיינוס ההודי"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "ברונאי דרוסלאלם"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "בולגריה"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "בורקינה פאסו"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "בורונדי"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "קאבו ורדה"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "קמבודיה"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "קמרון"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "קנדה"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "איי קיימן"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "הרפובליקה המרכז־אפריקאית"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "צ׳אד"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "צ'ילה"
+
+msgctxt "country"
+msgid "China"
+msgstr "סין"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "איי חג המולד"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "איי קוקוס"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "קולומביה"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "קומורו"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "קונגו"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "קונגו, הרפובליקה הדמוקרטית של"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "איי קוק"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "קוסטה ריקה"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "קרואטיה"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "קובה"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "קוראסאו"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "קפריסין"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "צ'כיה"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "חוף השנהב"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "דנמרק"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "ג׳יבוטי"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "דומיניקה"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "הרפובליקה הדומיניקנית"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "אקוודור"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "מצרים"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "אל סלוודור"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "גינאה המשוונית"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "אריתריאה"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "אסטוניה"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "אסווטני"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "אתיופיה"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "איי פוקלנד"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "איי פארו"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "פיג'י"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "פינלנד"
+
+msgctxt "country"
+msgid "France"
+msgstr "צרפת"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "גיאנה הצרפתית"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "פולינזיה הצרפתית"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "הטריטוריות הדרומיות של צרפת"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "גבון"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "גמביה"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "גאורגיה"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "גרמניה"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "גאנה"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "גיברלטר"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "יוון"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "גרינלנד"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "גרנדה"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "גוואדלופ"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "גואם"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "גואטמלה"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "גרנזי"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "גינאה"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "גינאה ביסאו"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "גיאנה"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "האיטי"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "האי הרד ואיי מקדונלד"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "וותיקן"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "הונדורס"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "הונג קונג"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "הונגריה"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "איסלנד"
+
+msgctxt "country"
+msgid "India"
+msgstr "הודו"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "אינדונזיה"
+
+msgctxt "country"
+msgid "Iran"
+msgstr "איראן"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "עיראק"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "אירלנד"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "האי מאן"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "ישראל"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "איטליה"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "ג'מייקה"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "יפן"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "ג'רזי"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "ירדן"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "קזחסטן"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "קניה"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "קיריבטי"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "כווית"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "קירגיזסטן"
+
+msgctxt "country"
+msgid "Laos"
+msgstr "לאוס"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "לטביה"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "לבנון"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "לסוטו"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "ליבריה"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "לוב"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "ליכטנשטיין"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "ליטא"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "לוקסמבורג"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "מאקאו"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "מדגסקר"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "מלאווי"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "מלזיה"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "האיים המלדיביים"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "מאלי"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "מלטה"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "איי מרשל"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "מרטיניק"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "מאוריטניה"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "מאוריציוס"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "מיוט"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "מקסיקו"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "מיקרונזיה"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "מולדובה"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "מונקו"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "מונגוליה"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "מונטנגרו"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "מונטסראט"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "מרוקו"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "מוזמביק"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "מיאנמר"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "נמיביה"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "נאורו"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "נפאל"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "הולנד"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "קלדוניה החדשה"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "ניו זילנד"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "ניקרגואה"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "ניז׳ר"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "ניגריה"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "ניואה"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "נורפוק"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "קוריאה הצפונית"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "צפון קלדוניה"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "איי מריאנה הצפוניים"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "נורווגיה"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "עומאן"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "פקיסטן"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "פלאו"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "פסלטין, מדינת"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "פנמה"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "פפואה גינאה החדשה"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "פרגוואי"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "פרו"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "הפיליפינים"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "פיטקרן"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "פולין"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "פורטוגל"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "פוארטו ריקו"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "קטר"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "רומניה"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "הפדרציה הרוסית"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "רואנדה"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "ראוניון"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "סנט ברתלמי"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "סנט הלנה, אסנשן וטריסטן דה קונה"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "סנט קיטס ונוויס"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "סנט לוסיה"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "סן מרטן"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "סן פייר ומיקלון"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "סנט וינסנט והגרנדינים"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "סמואה"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "סן מרינו"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "סאו טומה ופרינסיפה"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "ערב הסעודית"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "סנגל"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "סרביה"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "סיישל"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "סיירה לאון"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "סינגפור"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "סנט מארטן (החלק ההולנדי)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "סלובקיה"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "סלובניה"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "איי שלמה"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "סומליה"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "דרום אפריקה"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "איי ג׳ורג׳יה הדרומית ואיי סנדוויץ׳ הדרומיים"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "קוריאה הדרומית"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "דרום סודאן"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "ספרד"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "סרי לנקה"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "סודאן"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "סורינאם"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "סוולברד ויאן מאין"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "שוודיה"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "שווייץ"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "סוריה"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "טאיוואן"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "טג׳יקיסטן"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "טנזניה"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "תאילנד"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "טימור מזרח"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "טוגו"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "טוקלאו"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "טונגה"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "טרינידד וטובגו"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "תוניסיה"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "טורקמניסטן"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "איי טרקס וקייקוס"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "טובאלו"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "טורקיה"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "אוגנדה"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "אוקראינה"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "איחוד האמירויות הערביות"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "הממלכה המאוחדת"
+
+msgctxt "country"
+msgid "United States"
+msgstr "ארצות הברית"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "האיים המרוחקים הקטנים של ארצות הברית"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "אורוגוואי"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "אוזבקיסטן"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "ונואטו"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "ונצואלה"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "וייטנאם"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "איי הבתולה (בריטיים)"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "איי הבתולה (ארה״ב)"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "ואליס ופוטונה"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "סהרה המערבית"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "תימן"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "זמביה"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "זימבבואה"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "אולנד"
+
+msgctxt "subdivision"
+msgid "A'ana"
+msgstr "א׳אנה"
+
+msgctxt "subdivision"
+msgid "Abyan"
+msgstr "אביאן"
+
+msgctxt "subdivision"
+msgid "Abū Z̧aby"
+msgstr "אבו דאבי"
+
+msgctxt "subdivision"
+msgid "Ad Daqahlīyah"
+msgstr "א־דקהלייה"
+
+msgctxt "subdivision"
+msgid "Agadir-Ida-Ou-Tanane"
+msgstr "אגאדיר-אידא-ותנאן"
+
+msgctxt "subdivision"
+msgid "Ahal"
+msgstr "אחל"
+
+msgctxt "subdivision"
+msgid "Ahuachapán"
+msgstr "אווצ׳פאן"
+
+msgctxt "subdivision"
+msgid "Aichi"
+msgstr "אאיצ׳י"
+
+msgctxt "subdivision"
+msgid "Aiga-i-le-Tai"
+msgstr "איגה י לה טאי"
+
+msgctxt "subdivision"
+msgid "Akita"
+msgstr "אקיטה"
+
+msgctxt "subdivision"
+msgid "Al Awsaţ"
+msgstr "המרכז"
+
+msgctxt "subdivision"
+msgid "Al Bayḑā’"
+msgstr "אל־ביידא"
+
+msgctxt "subdivision"
+msgid "Al Buţnān"
+msgstr "אל בוטנאן"
+
+msgctxt "subdivision"
+msgid "Al Fayyūm"
+msgstr "אל־פיום"
+
+msgctxt "subdivision"
+msgid "Al Fujayrah"
+msgstr "פוג׳יירה"
+
+msgctxt "subdivision"
+msgid "Al Gharbīyah"
+msgstr "אל־ע׳רביה"
+
+msgctxt "subdivision"
+msgid "Al Haouz"
+msgstr "אל־חאוז"
+
+msgctxt "subdivision"
+msgid "Al Hoceïma"
+msgstr "אל־חוסימה"
+
+msgctxt "subdivision"
+msgid "Al Iskandarīyah"
+msgstr "אלכסנדריה"
+
+msgctxt "subdivision"
+msgid "Al Jabal al Akhḑar"
+msgstr "אל־ג׳בל אל־אח׳דר"
+
+msgctxt "subdivision"
+msgid "Al Jabal al Gharbī"
+msgstr "אל־ג׳בל אל־ע׳רבי"
+
+msgctxt "subdivision"
+msgid "Al Janūbī"
+msgstr "הדרום"
+
+msgctxt "subdivision"
+msgid "Al Janūbīyah"
+msgstr "הדרום"
+
+msgctxt "subdivision"
+msgid "Al Jufrah"
+msgstr "אל־ג׳יפרה"
+
+msgctxt "subdivision"
+msgid "Al Jīzah"
+msgstr "אל־גיזה"
+
+msgctxt "subdivision"
+msgid "Al Karak"
+msgstr "כרכ"
+
+msgctxt "subdivision"
+msgid "Al Kufrah"
+msgstr "אל־כופרה"
+
+msgctxt "subdivision"
+msgid "Al Lādhiqīyah"
+msgstr "לטקיה"
+
+msgctxt "subdivision"
+msgid "Al Mafraq"
+msgstr "מפרק"
+
+msgctxt "subdivision"
+msgid "Al Mahrah"
+msgstr "אל־מהרה"
+
+msgctxt "subdivision"
+msgid "Al Marj"
+msgstr "אל־מרג׳"
+
+msgctxt "subdivision"
+msgid "Al Marqab"
+msgstr "אל־מורקוב"
+
+msgctxt "subdivision"
+msgid "Al Maḩwīt"
+msgstr "אל־מחוית"
+
+msgctxt "subdivision"
+msgid "Al Minyā"
+msgstr "אל־מניא"
+
+msgctxt "subdivision"
+msgid "Al Minūfīyah"
+msgstr "אל־מינופיה"
+
+msgctxt "subdivision"
+msgid "Al Muḩarraq"
+msgstr "מוחארק"
+
+msgctxt "subdivision"
+msgid "Al Qalyūbīyah"
+msgstr "אל־קליוביה"
+
+msgctxt "subdivision"
+msgid "Al Quds"
+msgstr "ירושלים"
+
+msgctxt "subdivision"
+msgid "Al Qunayţirah"
+msgstr "קוניטרה"
+
+msgctxt "subdivision"
+msgid "Al Qāhirah"
+msgstr "קהיר"
+
+msgctxt "subdivision"
+msgid "Al Wusţá"
+msgstr "המרכז"
+
+msgctxt "subdivision"
+msgid "Al Wādī al Jadīd"
+msgstr "אל־ואדי אל־גדיד"
+
+msgctxt "subdivision"
+msgid "Al Ḩasakah"
+msgstr "אל־חסכה"
+
+msgctxt "subdivision"
+msgid "Al Ḩudaydah"
+msgstr "אל־חודיידה"
+
+msgctxt "subdivision"
+msgid "Al ‘Aqabah"
+msgstr "עקבה"
+
+msgctxt "subdivision"
+msgid "Al ‘Āşimah"
+msgstr "הבירה"
+
+msgctxt "subdivision"
+msgid "Alabama"
+msgstr "אלבמה"
+
+msgctxt "subdivision"
+msgid "Alaska"
+msgstr "אלסקה"
+
+msgctxt "subdivision"
+msgid "Alberta"
+msgstr "אלברטה"
+
+msgctxt "subdivision"
+msgid "Alibori"
+msgstr "אליבורי"
+
+msgctxt "subdivision"
+msgid "Alo"
+msgstr "אלו"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "סמואה האמריקנית"
+
+msgctxt "subdivision"
+msgid "An Giang"
+msgstr "אנג יאנג"
+
+msgctxt "subdivision"
+msgid "Andaman and Nicobar Islands"
+msgstr "איי אנדמן וניקובר"
+
+msgctxt "subdivision"
+msgid "Andijon"
+msgstr "אנדיז׳ן"
+
+msgctxt "subdivision"
+msgid "Andorra la Vella"
+msgstr "אנדורה לה ולה"
+
+msgctxt "subdivision"
+msgid "Ang Thong"
+msgstr "אנג טונג"
+
+msgctxt "subdivision"
+msgid "Ansabā"
+msgstr "אנסבה"
+
+msgctxt "subdivision"
+msgid "Anzoátegui"
+msgstr "אנסואטגי"
+
+msgctxt "subdivision"
+msgid "Aomori"
+msgstr "אאומורי"
+
+msgctxt "subdivision"
+msgid "Aousserd (EH)"
+msgstr "אוסרד (סהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Apure"
+msgstr "אפורה"
+
+msgctxt "subdivision"
+msgid "Ar Raqqah"
+msgstr "א־רקה"
+
+msgctxt "subdivision"
+msgid "Aragua"
+msgstr "ארגואה"
+
+msgctxt "subdivision"
+msgid "Ararat"
+msgstr "אררט"
+
+msgctxt "subdivision"
+msgid "Arizona"
+msgstr "אריזונה"
+
+msgctxt "subdivision"
+msgid "Arkansas"
+msgstr "ארקנסס"
+
+msgctxt "subdivision"
+msgid "Arkhabīl Suquţrá"
+msgstr "סוקוטרה"
+
+msgctxt "subdivision"
+msgid "Armavir"
+msgstr "ארמביר"
+
+msgctxt "subdivision"
+msgid "Artigas"
+msgstr "ארטיגס"
+
+msgctxt "subdivision"
+msgid "Aruba"
+msgstr "ארובה"
+
+msgctxt "subdivision"
+msgid "Arusha"
+msgstr "ארושה"
+
+msgctxt "subdivision"
+msgid "As Suwaydā'"
+msgstr "א־סווידא"
+
+msgctxt "subdivision"
+msgid "As Suways"
+msgstr "סואץ"
+
+msgctxt "subdivision"
+msgid "Ash Shamālī"
+msgstr "הצפון"
+
+msgctxt "subdivision"
+msgid "Ash Shamālīyah"
+msgstr "הצפון"
+
+msgctxt "subdivision"
+msgid "Ash Sharqīyah"
+msgstr "א־שרקיה"
+
+msgctxt "subdivision"
+msgid "Ash Shāriqah"
+msgstr "שארג׳ה"
+
+msgctxt "subdivision"
+msgid "Assa-Zag (EH-partial)"
+msgstr "אסא-זאג (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Astara"
+msgstr "אסטרה"
+
+msgctxt "subdivision"
+msgid "Aswān"
+msgstr "אסואן"
+
+msgctxt "subdivision"
+msgid "Atlantique"
+msgstr "אטלנטיק"
+
+msgctxt "subdivision"
+msgid "Atua"
+msgstr "אטוא"
+
+msgctxt "subdivision"
+msgid "Australian Capital Territory"
+msgstr "טריטוריית הבירה האוסטרלית"
+
+msgctxt "subdivision"
+msgid "Az Zāwiyah"
+msgstr "א־זאויה"
+
+msgctxt "subdivision"
+msgid "Azilal"
+msgstr "אזילאל"
+
+msgctxt "subdivision"
+msgid "Aţ Ţafīlah"
+msgstr "טפילה"
+
+msgctxt "subdivision"
+msgid "Aḑ Ḑāli‘"
+msgstr "א־דאלע"
+
+msgctxt "subdivision"
+msgid "Badakhshān"
+msgstr "בדח׳שאן"
+
+msgctxt "subdivision"
+msgid "Baghlān"
+msgstr "בגלאן"
+
+msgctxt "subdivision"
+msgid "Bahr el Ghazal"
+msgstr "בחר אל־ע׳זאל"
+
+msgctxt "subdivision"
+msgid "Baker Island"
+msgstr "האי בייקר"
+
+msgctxt "subdivision"
+msgid "Balkan"
+msgstr "בלקן"
+
+msgctxt "subdivision"
+msgid "Balkh"
+msgstr "בלך"
+
+msgctxt "subdivision"
+msgid "Balochistan"
+msgstr "בלוצ׳יסטן"
+
+msgctxt "subdivision"
+msgid "Banghāzī"
+msgstr "בנע׳אזי"
+
+msgctxt "subdivision"
+msgid "Banwa"
+msgstr "באנווה"
+
+msgctxt "subdivision"
+msgid "Banī Suwayf"
+msgstr "בני סויף"
+
+msgctxt "subdivision"
+msgid "Barinas"
+msgstr "ברינס"
+
+msgctxt "subdivision"
+msgid "Baringo"
+msgstr "ברינגו"
+
+msgctxt "subdivision"
+msgid "Barishal"
+msgstr "בורישל"
+
+msgctxt "subdivision"
+msgid "Bas-Uélé"
+msgstr "אואלה תחתית"
+
+msgctxt "subdivision"
+msgid "Batken"
+msgstr "בטקן"
+
+msgctxt "subdivision"
+msgid "Bazèga"
+msgstr "באזגה"
+
+msgctxt "subdivision"
+msgid "Belait"
+msgstr "בלייט"
+
+msgctxt "subdivision"
+msgid "Belize"
+msgstr "בליז"
+
+msgctxt "subdivision"
+msgid "Bengo"
+msgstr "בנגו"
+
+msgctxt "subdivision"
+msgid "Benguela"
+msgstr "בנגואלה"
+
+msgctxt "subdivision"
+msgid "Benslimane"
+msgstr "בן סלימן"
+
+msgctxt "subdivision"
+msgid "Berat"
+msgstr "בראט"
+
+msgctxt "subdivision"
+msgid "Berkane"
+msgstr "ברכאן"
+
+msgctxt "subdivision"
+msgid "Berrechid"
+msgstr "ברשיד"
+
+msgctxt "subdivision"
+msgid "Bié"
+msgstr "ביה"
+
+msgctxt "subdivision"
+msgid "Bomet"
+msgstr "בומט"
+
+msgctxt "subdivision"
+msgid "Borgou"
+msgstr "בורגו"
+
+msgctxt "subdivision"
+msgid "Borkou"
+msgstr "בורקו"
+
+msgctxt "subdivision"
+msgid "Boucle du Mouhoun"
+msgstr "בוקל דו מואון"
+
+msgctxt "subdivision"
+msgid "Bougouriba"
+msgstr "בוגוריבה"
+
+msgctxt "subdivision"
+msgid "Boujdour (EH)"
+msgstr "בוג׳דור (סהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Boulemane"
+msgstr "בולמאן"
+
+msgctxt "subdivision"
+msgid "Boulgou"
+msgstr "בולגו"
+
+msgctxt "subdivision"
+msgid "Boulkiemdé"
+msgstr "בולקיאמדה"
+
+msgctxt "subdivision"
+msgid "Briceni"
+msgstr "בריצ׳ני"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "קולומביה הבריטית"
+
+msgctxt "subdivision"
+msgid "Brunei-Muara"
+msgstr "בורניי ומוארה"
+
+msgctxt "subdivision"
+msgid "Buenos Aires"
+msgstr "בואנוס איירס"
+
+msgctxt "subdivision"
+msgid "Bulawayo"
+msgstr "בולוואיו"
+
+msgctxt "subdivision"
+msgid "Buliisa"
+msgstr "בוליסה"
+
+msgctxt "subdivision"
+msgid "Bumthang"
+msgstr "בומטה"
+
+msgctxt "subdivision"
+msgid "Bungoma"
+msgstr "בונגומה"
+
+msgctxt "subdivision"
+msgid "Burgenland"
+msgstr "בורגנלנד"
+
+msgctxt "subdivision"
+msgid "Busia"
+msgstr "בוסיה"
+
+msgctxt "subdivision"
+msgid "Buxoro"
+msgstr "בוכרה"
+
+msgctxt "subdivision"
+msgid "Bà Rịa - Vũng Tàu"
+msgstr "בה ז׳יה-וונגם טאו"
+
+msgctxt "subdivision"
+msgid "Béni Mellal"
+msgstr "בני מלאל"
+
+msgctxt "subdivision"
+msgid "Béni Mellal-Khénifra"
+msgstr "בני מלאל־חניפרה"
+
+msgctxt "subdivision"
+msgid "Bình Dương"
+msgstr "בין ייאנג"
+
+msgctxt "subdivision"
+msgid "Bình Phước"
+msgstr "בין פייק"
+
+msgctxt "subdivision"
+msgid "Bình Thuận"
+msgstr "בין טהואנג"
+
+msgctxt "subdivision"
+msgid "Bình Định"
+msgstr "בין דין"
+
+msgctxt "subdivision"
+msgid "Bādghīs"
+msgstr "באדגיס"
+
+msgctxt "subdivision"
+msgid "Bāmyān"
+msgstr "באמיאן"
+
+msgctxt "subdivision"
+msgid "Bălți"
+msgstr "בלץ"
+
+msgctxt "subdivision"
+msgid "Bạc Liêu"
+msgstr "בק ליאו"
+
+msgctxt "subdivision"
+msgid "Bắc Giang"
+msgstr "באק זאנג"
+
+msgctxt "subdivision"
+msgid "Bắc Kạn"
+msgstr "באק קאן"
+
+msgctxt "subdivision"
+msgid "Bắc Ninh"
+msgstr "באק נינג"
+
+msgctxt "subdivision"
+msgid "Bến Tre"
+msgstr "בן צ׳ה"
+
+msgctxt "subdivision"
+msgid "Cabañas"
+msgstr "קבניאס"
+
+msgctxt "subdivision"
+msgid "Cabinda"
+msgstr "קבינדה"
+
+msgctxt "subdivision"
+msgid "California"
+msgstr "קליפורניה"
+
+msgctxt "subdivision"
+msgid "Canelones"
+msgstr "קנלונס"
+
+msgctxt "subdivision"
+msgid "Canillo"
+msgstr "קאנילו"
+
+msgctxt "subdivision"
+msgid "Cantagalo"
+msgstr "קנטגלו"
+
+msgctxt "subdivision"
+msgid "Cao Bằng"
+msgstr "קאו באנג"
+
+msgctxt "subdivision"
+msgid "Carabobo"
+msgstr "קרבובו"
+
+msgctxt "subdivision"
+msgid "Casablanca"
+msgstr "קזבלנקה"
+
+msgctxt "subdivision"
+msgid "Casablanca-Settat"
+msgstr "קזבלנקה-סטאת"
+
+msgctxt "subdivision"
+msgid "Cascades"
+msgstr "קסקדס"
+
+msgctxt "subdivision"
+msgid "Catamarca"
+msgstr "קטמרקה"
+
+msgctxt "subdivision"
+msgid "Caué"
+msgstr "קאואה"
+
+msgctxt "subdivision"
+msgid "Cayo"
+msgstr "קאיו"
+
+msgctxt "subdivision"
+msgid "Central"
+msgstr "המרכז"
+
+msgctxt "subdivision"
+msgid "Centre"
+msgstr "מרכז"
+
+msgctxt "subdivision"
+msgid "Centre-Est"
+msgstr "מרכז־מזרח"
+
+msgctxt "subdivision"
+msgid "Centre-Nord"
+msgstr "מרכז־צפון"
+
+msgctxt "subdivision"
+msgid "Centre-Ouest"
+msgstr "מרכז־מערב"
+
+msgctxt "subdivision"
+msgid "Centre-Sud"
+msgstr "מרכז־דרום"
+
+msgctxt "subdivision"
+msgid "Cerro Largo"
+msgstr "סרו לרגו"
+
+msgctxt "subdivision"
+msgid "Chaco"
+msgstr "צ׳אקו"
+
+msgctxt "subdivision"
+msgid "Chai Nat"
+msgstr "שאי נט"
+
+msgctxt "subdivision"
+msgid "Chalatenango"
+msgstr "צ׳לטננגו"
+
+msgctxt "subdivision"
+msgid "Chari-Baguirmi"
+msgstr "שארי-בגירמי"
+
+msgctxt "subdivision"
+msgid "Charlotte"
+msgstr "שארלוט"
+
+msgctxt "subdivision"
+msgid "Chefchaouen"
+msgstr "שפשואן"
+
+msgctxt "subdivision"
+msgid "Chiba"
+msgstr "צ׳יבה"
+
+msgctxt "subdivision"
+msgid "Chichaoua"
+msgstr "שישאוה"
+
+msgctxt "subdivision"
+msgid "Chișinău"
+msgstr "קישינב"
+
+msgctxt "subdivision"
+msgid "Chocó"
+msgstr "צ׳וקו"
+
+msgctxt "subdivision"
+msgid "Christ Church"
+msgstr "קרייסט צ׳רץ׳"
+
+msgctxt "subdivision"
+msgid "Chtouka-Ait Baha"
+msgstr "אשתוקה-אית באהא"
+
+msgctxt "subdivision"
+msgid "Chubut"
+msgstr "צ׳ובוט"
+
+msgctxt "subdivision"
+msgid "Cojedes"
+msgstr "קוחדס"
+
+msgctxt "subdivision"
+msgid "Collines"
+msgstr "קולין"
+
+msgctxt "subdivision"
+msgid "Colonia"
+msgstr "קולוניה"
+
+msgctxt "subdivision"
+msgid "Colorado"
+msgstr "קולורדו"
+
+msgctxt "subdivision"
+msgid "Comoé"
+msgstr "קומואה"
+
+msgctxt "subdivision"
+msgid "Connecticut"
+msgstr "קונטיקט"
+
+msgctxt "subdivision"
+msgid "Copperbelt"
+msgstr "טבעת הנחושת"
+
+msgctxt "subdivision"
+msgid "Corozal"
+msgstr "קורוזל"
+
+msgctxt "subdivision"
+msgid "Corrientes"
+msgstr "קוריינטס"
+
+msgctxt "subdivision"
+msgid "Couffo"
+msgstr "קופו"
+
+msgctxt "subdivision"
+msgid "Cuando Cubango"
+msgstr "קואנדו קובאנגו"
+
+msgctxt "subdivision"
+msgid "Cunene"
+msgstr "קוננה"
+
+msgctxt "subdivision"
+msgid "Curaçao"
+msgstr "קוראסאו"
+
+msgctxt "subdivision"
+msgid "Cuscatlán"
+msgstr "קוסקטלאן"
+
+msgctxt "subdivision"
+msgid "Cà Mau"
+msgstr "קה מאו"
+
+msgctxt "subdivision"
+msgid "Córdoba"
+msgstr "קורדובה"
+
+msgctxt "subdivision"
+msgid "Cần Thơ"
+msgstr "קאנטחו"
+
+msgctxt "subdivision"
+msgid "Dagana"
+msgstr "דגנה"
+
+msgctxt "subdivision"
+msgid "Dakhla-Oued Ed-Dahab (EH)"
+msgstr "דאח׳לה-ואד א־ד׳הב (סהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Dar'ā"
+msgstr "דרעא"
+
+msgctxt "subdivision"
+msgid "Darnah"
+msgstr "דרנה"
+
+msgctxt "subdivision"
+msgid "Dayr az Zawr"
+msgstr "דיר א־זור"
+
+msgctxt "subdivision"
+msgid "Daşoguz"
+msgstr "דשקוז"
+
+msgctxt "subdivision"
+msgid "Delaware"
+msgstr "דלאוור"
+
+msgctxt "subdivision"
+msgid "Delta Amacuro"
+msgstr "דלטה אמקורו"
+
+msgctxt "subdivision"
+msgid "Dependencias Federales"
+msgstr "הדפנדנסיות הפדרליות"
+
+msgctxt "subdivision"
+msgid "Dhaka"
+msgstr "דאקה"
+
+msgctxt "subdivision"
+msgid "Dhamār"
+msgstr "ד׳מאר"
+
+msgctxt "subdivision"
+msgid "Dibër"
+msgstr "דיבר"
+
+msgctxt "subdivision"
+msgid "Dimashq"
+msgstr "דמשק"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "וושינגטון הבירה"
+
+msgctxt "subdivision"
+msgid "Distrito Capital de Bogotá"
+msgstr "מחוז הבירה של בוגוטה"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "ג׳יבוטי"
+
+msgctxt "subdivision"
+msgid "Dodoma"
+msgstr "דודומה"
+
+msgctxt "subdivision"
+msgid "Donga"
+msgstr "דונגה"
+
+msgctxt "subdivision"
+msgid "Driouch"
+msgstr "דריוש"
+
+msgctxt "subdivision"
+msgid "Drâa-Tafilalet"
+msgstr "דרעה-תאפילאלת"
+
+msgctxt "subdivision"
+msgid "Dubayy"
+msgstr "דובאי"
+
+msgctxt "subdivision"
+msgid "Durazno"
+msgstr "דורזנו"
+
+msgctxt "subdivision"
+msgid "Durrës"
+msgstr "דורס"
+
+msgctxt "subdivision"
+msgid "Dāykundī"
+msgstr "דאיקונדי"
+
+msgctxt "subdivision"
+msgid "Eastern Cape"
+msgstr "הכף המזרחי"
+
+msgctxt "subdivision"
+msgid "Ehime"
+msgstr "אהימה"
+
+msgctxt "subdivision"
+msgid "El Hajeb"
+msgstr "אל־חאג׳ב"
+
+msgctxt "subdivision"
+msgid "El Jadida"
+msgstr "אל־ג׳דידה"
+
+msgctxt "subdivision"
+msgid "El Kelâa des Sraghna"
+msgstr "קלעת א־סראע׳ינה"
+
+msgctxt "subdivision"
+msgid "Elbasan"
+msgstr "אלבסן"
+
+msgctxt "subdivision"
+msgid "Embu"
+msgstr "אמבו"
+
+msgctxt "subdivision"
+msgid "Encamp"
+msgstr "אנקאם"
+
+msgctxt "subdivision"
+msgid "Ennedi-Est"
+msgstr "אנדי מזרח"
+
+msgctxt "subdivision"
+msgid "Ennedi-Ouest"
+msgstr "אנדי מערב"
+
+msgctxt "subdivision"
+msgid "Entre Ríos"
+msgstr "אנטרה ריוס"
+
+msgctxt "subdivision"
+msgid "Errachidia"
+msgstr "א־רשידיה"
+
+msgctxt "subdivision"
+msgid "Es-Semara (EH-partial)"
+msgstr "א־סמארה (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Escaldes-Engordany"
+msgstr "אסקלדס-אנגורדני"
+
+msgctxt "subdivision"
+msgid "Essaouira"
+msgstr "א־סוירה"
+
+msgctxt "subdivision"
+msgid "Est"
+msgstr "מזרח"
+
+msgctxt "subdivision"
+msgid "Fa'asaleleaga"
+msgstr "פא׳אסאלהלהאגה"
+
+msgctxt "subdivision"
+msgid "Fahs-Anjra"
+msgstr "פחס-אנג׳רה"
+
+msgctxt "subdivision"
+msgid "Falcón"
+msgstr "פלקון"
+
+msgctxt "subdivision"
+msgid "Farāh"
+msgstr "פראה"
+
+msgctxt "subdivision"
+msgid "Fier"
+msgstr "פייר"
+
+msgctxt "subdivision"
+msgid "Figuig"
+msgstr "פגיג"
+
+msgctxt "subdivision"
+msgid "Flores"
+msgstr "פלורס"
+
+msgctxt "subdivision"
+msgid "Florida"
+msgstr "פלורידה"
+
+msgctxt "subdivision"
+msgid "Fontvieille"
+msgstr "פונויל"
+
+msgctxt "subdivision"
+msgid "Formosa"
+msgstr "פורמוסה"
+
+msgctxt "subdivision"
+msgid "Fquih Ben Salah"
+msgstr "פקיה בן סלאח"
+
+msgctxt "subdivision"
+msgid "Francistown"
+msgstr "פרנסיסטאון"
+
+msgctxt "subdivision"
+msgid "Free State"
+msgstr "המדינה החופשית"
+
+msgctxt "subdivision"
+msgid "Fukui"
+msgstr "פוקואי"
+
+msgctxt "subdivision"
+msgid "Fukuoka"
+msgstr "פוקואוקה"
+
+msgctxt "subdivision"
+msgid "Fukushima"
+msgstr "פוקושימה"
+
+msgctxt "subdivision"
+msgid "Funafuti"
+msgstr "פונאפוטי"
+
+msgctxt "subdivision"
+msgid "Fès"
+msgstr "פס"
+
+msgctxt "subdivision"
+msgid "Fès-Meknès"
+msgstr "פס-מקנס"
+
+msgctxt "subdivision"
+msgid "Fāryāb"
+msgstr "פאריאב"
+
+msgctxt "subdivision"
+msgid "Gaborone"
+msgstr "גבורונה"
+
+msgctxt "subdivision"
+msgid "Gaga'emauga"
+msgstr "גגאמאוגה"
+
+msgctxt "subdivision"
+msgid "Gagaifomauga"
+msgstr "גגאיפומאוגה"
+
+msgctxt "subdivision"
+msgid "Garissa"
+msgstr "גאריסה"
+
+msgctxt "subdivision"
+msgid "Gasa"
+msgstr "גזה"
+
+msgctxt "subdivision"
+msgid "Gauteng"
+msgstr "חאוטנג"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "ג׳ורג׳יה"
+
+msgctxt "subdivision"
+msgid "Ghanzi"
+msgstr "גנזי"
+
+msgctxt "subdivision"
+msgid "Ghaznī"
+msgstr "ע׳זני"
+
+msgctxt "subdivision"
+msgid "Ghāt"
+msgstr "ע׳את"
+
+msgctxt "subdivision"
+msgid "Ghōr"
+msgstr "גור"
+
+msgctxt "subdivision"
+msgid "Gia Lai"
+msgstr "יה לאי"
+
+msgctxt "subdivision"
+msgid "Gifu"
+msgstr "גיפו"
+
+msgctxt "subdivision"
+msgid "Gilgit-Baltistan"
+msgstr "גילגיט-בלטיסטן"
+
+msgctxt "subdivision"
+msgid "Gjirokastër"
+msgstr "ג׳ירוקסטרה"
+
+msgctxt "subdivision"
+msgid "Gnagna"
+msgstr "גנאגנה"
+
+msgctxt "subdivision"
+msgid "Goranboy"
+msgstr "גורנבוי"
+
+msgctxt "subdivision"
+msgid "Gourma"
+msgstr "גורמה"
+
+msgctxt "subdivision"
+msgid "Grenadines"
+msgstr "הגרנדינים"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "גוואדלופ"
+
+msgctxt "subdivision"
+msgid "Guainía"
+msgstr "גואאיניה"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "גואם"
+
+msgctxt "subdivision"
+msgid "Guatemala"
+msgstr "גואטמלה"
+
+msgctxt "subdivision"
+msgid "Guaviare"
+msgstr "גואביארה"
+
+msgctxt "subdivision"
+msgid "Guelmim"
+msgstr "גלמים"
+
+msgctxt "subdivision"
+msgid "Guelmim-Oued Noun (EH-partial)"
+msgstr "גולמים-ואד נון (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Guercif"
+msgstr "גרסיף"
+
+msgctxt "subdivision"
+msgid "Gunma"
+msgstr "גונמה"
+
+msgctxt "subdivision"
+msgid "Guárico"
+msgstr "גואריקו"
+
+msgctxt "subdivision"
+msgid "Guéra"
+msgstr "גארה"
+
+msgctxt "subdivision"
+msgid "Haa"
+msgstr "חא"
+
+msgctxt "subdivision"
+msgid "Hadjer Lamis"
+msgstr "חג׳ר לאמיס"
+
+msgctxt "subdivision"
+msgid "Hainaut"
+msgstr "אנו"
+
+msgctxt "subdivision"
+msgid "Harare"
+msgstr "הארארה"
+
+msgctxt "subdivision"
+msgid "Haut-Katanga"
+msgstr "קטנגה עילית"
+
+msgctxt "subdivision"
+msgid "Haut-Lomami"
+msgstr "לוממי עילית"
+
+msgctxt "subdivision"
+msgid "Haut-Uélé"
+msgstr "אואלה עילית"
+
+msgctxt "subdivision"
+msgid "Hawaii"
+msgstr "הוואי"
+
+msgctxt "subdivision"
+msgid "Helmand"
+msgstr "הלמנד"
+
+msgctxt "subdivision"
+msgid "Herāt"
+msgstr "הראת"
+
+msgctxt "subdivision"
+msgid "Hhohho"
+msgstr "הוהו"
+
+msgctxt "subdivision"
+msgid "Hiroshima"
+msgstr "הירושימה"
+
+msgctxt "subdivision"
+msgid "Hokkaido"
+msgstr "הוקאידו"
+
+msgctxt "subdivision"
+msgid "Homa Bay"
+msgstr "הומה ביי"
+
+msgctxt "subdivision"
+msgid "Houet"
+msgstr "אואט"
+
+msgctxt "subdivision"
+msgid "Howland Island"
+msgstr "האי האולנד"
+
+msgctxt "subdivision"
+msgid "Huambo"
+msgstr "הואמבו"
+
+msgctxt "subdivision"
+msgid "Huíla"
+msgstr "חוילה"
+
+msgctxt "subdivision"
+msgid "Hyogo"
+msgstr "היוגו"
+
+msgctxt "subdivision"
+msgid "Hà Giang"
+msgstr "הא זאנג"
+
+msgctxt "subdivision"
+msgid "Hà Nam"
+msgstr "הא נאם"
+
+msgctxt "subdivision"
+msgid "Hà Nội"
+msgstr "האנוי"
+
+msgctxt "subdivision"
+msgid "Hà Tĩnh"
+msgstr "הא טינג"
+
+msgctxt "subdivision"
+msgid "Hòa Bình"
+msgstr "הואה בינג"
+
+msgctxt "subdivision"
+msgid "Hưng Yên"
+msgstr "הונגם יין"
+
+msgctxt "subdivision"
+msgid "Hải Dương"
+msgstr "האי זיינג"
+
+msgctxt "subdivision"
+msgid "Hải Phòng"
+msgstr "האי פאונגם"
+
+msgctxt "subdivision"
+msgid "Hậu Giang"
+msgstr "האו יאנג"
+
+msgctxt "subdivision"
+msgid "Hồ Chí Minh"
+msgstr "הו צ׳י מין סיטי"
+
+msgctxt "subdivision"
+msgid "Ibanda"
+msgstr "יבנדה"
+
+msgctxt "subdivision"
+msgid "Ibaraki"
+msgstr "איבראקי"
+
+msgctxt "subdivision"
+msgid "Ibb"
+msgstr "איב"
+
+msgctxt "subdivision"
+msgid "Idaho"
+msgstr "איידהו"
+
+msgctxt "subdivision"
+msgid "Idlib"
+msgstr "אדליב"
+
+msgctxt "subdivision"
+msgid "Ifrane"
+msgstr "איפראן"
+
+msgctxt "subdivision"
+msgid "Illinois"
+msgstr "אילינוי"
+
+msgctxt "subdivision"
+msgid "Indiana"
+msgstr "אינדיאנה"
+
+msgctxt "subdivision"
+msgid "Inezgane-Ait Melloul"
+msgstr "אנזגאן-אית מלול"
+
+msgctxt "subdivision"
+msgid "Ioba"
+msgstr "יובה"
+
+msgctxt "subdivision"
+msgid "Iowa"
+msgstr "איווה"
+
+msgctxt "subdivision"
+msgid "Irbid"
+msgstr "אירביד"
+
+msgctxt "subdivision"
+msgid "Iringa"
+msgstr "אירינגה"
+
+msgctxt "subdivision"
+msgid "Ishikawa"
+msgstr "אישיקווה"
+
+msgctxt "subdivision"
+msgid "Isingiro"
+msgstr "יסינגרו"
+
+msgctxt "subdivision"
+msgid "Isiolo"
+msgstr "איסולו"
+
+msgctxt "subdivision"
+msgid "Islamabad"
+msgstr "אסלאמאבאד"
+
+msgctxt "subdivision"
+msgid "Ituri"
+msgstr "איטורי"
+
+msgctxt "subdivision"
+msgid "Iwate"
+msgstr "איווטה"
+
+msgctxt "subdivision"
+msgid "Janūb Sīnā'"
+msgstr "דרום סיני"
+
+msgctxt "subdivision"
+msgid "Jarash"
+msgstr "ג׳רש"
+
+msgctxt "subdivision"
+msgid "Jarvis Island"
+msgstr "האי ג׳רביס"
+
+msgctxt "subdivision"
+msgid "Jerada"
+msgstr "ג׳ראדה"
+
+msgctxt "subdivision"
+msgid "Jizzax"
+msgstr "דז׳יזק"
+
+msgctxt "subdivision"
+msgid "Johnston Atoll"
+msgstr "אטול ג׳ונסטון"
+
+msgctxt "subdivision"
+msgid "Jonglei"
+msgstr "ג׳ונגליי"
+
+msgctxt "subdivision"
+msgid "Jowzjān"
+msgstr "ג׳וזג׳אן"
+
+msgctxt "subdivision"
+msgid "Jujuy"
+msgstr "חוחוי"
+
+msgctxt "subdivision"
+msgid "Kadiogo"
+msgstr "קאדיאוגו"
+
+msgctxt "subdivision"
+msgid "Kafr ash Shaykh"
+msgstr "כפר א־שיח׳"
+
+msgctxt "subdivision"
+msgid "Kagawa"
+msgstr "קאגווה"
+
+msgctxt "subdivision"
+msgid "Kagoshima"
+msgstr "קגושימה"
+
+msgctxt "subdivision"
+msgid "Kajiado"
+msgstr "קאיאדו"
+
+msgctxt "subdivision"
+msgid "Kakamega"
+msgstr "קקאמגה"
+
+msgctxt "subdivision"
+msgid "Kanagawa"
+msgstr "קנאגווה"
+
+msgctxt "subdivision"
+msgid "Kandahār"
+msgstr "קנדהאר"
+
+msgctxt "subdivision"
+msgid "Kanem"
+msgstr "קאנם"
+
+msgctxt "subdivision"
+msgid "Kansas"
+msgstr "קנזס"
+
+msgctxt "subdivision"
+msgid "Kanungu"
+msgstr "קנונגו"
+
+msgctxt "subdivision"
+msgid "Kasaï"
+msgstr "קאסאי"
+
+msgctxt "subdivision"
+msgid "Kasaï Central"
+msgstr "קאסאי מרכז"
+
+msgctxt "subdivision"
+msgid "Kasaï Oriental"
+msgstr "קאסאי מזרח"
+
+msgctxt "subdivision"
+msgid "Kentucky"
+msgstr "קנטקי"
+
+msgctxt "subdivision"
+msgid "Kericho"
+msgstr "קריצ׳ו"
+
+msgctxt "subdivision"
+msgid "Kgalagadi"
+msgstr "קלגדי"
+
+msgctxt "subdivision"
+msgid "Kgatleng"
+msgstr "קטלנג"
+
+msgctxt "subdivision"
+msgid "Khouribga"
+msgstr "ח׳וריבגה"
+
+msgctxt "subdivision"
+msgid "Khulna"
+msgstr "קהולנה"
+
+msgctxt "subdivision"
+msgid "Khyber Pakhtunkhwa"
+msgstr "ח׳ייבר פח׳טונח׳ווה"
+
+msgctxt "subdivision"
+msgid "Khánh Hòa"
+msgstr "קהאן הואה"
+
+msgctxt "subdivision"
+msgid "Khōst"
+msgstr "ח׳וסת"
+
+msgctxt "subdivision"
+msgid "Kiambu"
+msgstr "קיאמבו"
+
+msgctxt "subdivision"
+msgid "Kibaale"
+msgstr "קיבלה"
+
+msgctxt "subdivision"
+msgid "Kilifi"
+msgstr "קיליפי"
+
+msgctxt "subdivision"
+msgid "Kingman Reef"
+msgstr "שונית קינגמן"
+
+msgctxt "subdivision"
+msgid "Kinshasa"
+msgstr "קינשאסה"
+
+msgctxt "subdivision"
+msgid "Kirinyaga"
+msgstr "קיריניאגה"
+
+msgctxt "subdivision"
+msgid "Kiruhura"
+msgstr "קירוהורה"
+
+msgctxt "subdivision"
+msgid "Kisii"
+msgstr "קיסיל"
+
+msgctxt "subdivision"
+msgid "Kisumu"
+msgstr "קיסומו"
+
+msgctxt "subdivision"
+msgid "Kitui"
+msgstr "קיטוי"
+
+msgctxt "subdivision"
+msgid "Kiến Giang"
+msgstr "קיינג יאנג"
+
+msgctxt "subdivision"
+msgid "Kochi"
+msgstr "קוצ׳י"
+
+msgctxt "subdivision"
+msgid "Komondjari"
+msgstr "קומונדז׳רי"
+
+msgctxt "subdivision"
+msgid "Kompienga"
+msgstr "קומפינגה"
+
+msgctxt "subdivision"
+msgid "Kon Tum"
+msgstr "קון טום"
+
+msgctxt "subdivision"
+msgid "Kongo Central"
+msgstr "קונגו מרכז"
+
+msgctxt "subdivision"
+msgid "Korçë"
+msgstr "קורצ׳ה"
+
+msgctxt "subdivision"
+msgid "Kossi"
+msgstr "קוסי"
+
+msgctxt "subdivision"
+msgid "Kouritenga"
+msgstr "קוריטנגה"
+
+msgctxt "subdivision"
+msgid "Kukës"
+msgstr "קוקס"
+
+msgctxt "subdivision"
+msgid "Kumamoto"
+msgstr "קוממוטו"
+
+msgctxt "subdivision"
+msgid "Kunaṟ"
+msgstr "כונר"
+
+msgctxt "subdivision"
+msgid "Kunduz"
+msgstr "קונדוז"
+
+msgctxt "subdivision"
+msgid "Kwale"
+msgstr "קוולה"
+
+msgctxt "subdivision"
+msgid "Kwango"
+msgstr "קוונגו"
+
+msgctxt "subdivision"
+msgid "Kwazulu-Natal"
+msgstr "קוואזולו-נטאל"
+
+msgctxt "subdivision"
+msgid "Kweneng"
+msgstr "קווננג"
+
+msgctxt "subdivision"
+msgid "Kwilu"
+msgstr "קבילו"
+
+msgctxt "subdivision"
+msgid "Kyenjojo"
+msgstr "קיינג׳וג׳ו"
+
+msgctxt "subdivision"
+msgid "Kyoto"
+msgstr "קיוטו"
+
+msgctxt "subdivision"
+msgid "Kénitra"
+msgstr "קונייטרה"
+
+msgctxt "subdivision"
+msgid "Kābul"
+msgstr "קאבול"
+
+msgctxt "subdivision"
+msgid "Kāpīsā"
+msgstr "כאפיסא"
+
+msgctxt "subdivision"
+msgid "L'Oriental"
+msgstr "אוריינטל"
+
+msgctxt "subdivision"
+msgid "La Colle"
+msgstr "לה קול"
+
+msgctxt "subdivision"
+msgid "La Condamine"
+msgstr "לה קונדמין"
+
+msgctxt "subdivision"
+msgid "La Guajira"
+msgstr "לה גואחירה"
+
+msgctxt "subdivision"
+msgid "La Massana"
+msgstr "לה מסאנה"
+
+msgctxt "subdivision"
+msgid "La Pampa"
+msgstr "לה פמפה"
+
+msgctxt "subdivision"
+msgid "La Rioja"
+msgstr "לה ריוחה"
+
+msgctxt "subdivision"
+msgid "La Réunion"
+msgstr "ראוניון"
+
+msgctxt "subdivision"
+msgid "La Unión"
+msgstr "לה אוניון"
+
+msgctxt "subdivision"
+msgid "Laghmān"
+msgstr "לגמאן"
+
+msgctxt "subdivision"
+msgid "Lai Châu"
+msgstr "לאי צ׳או"
+
+msgctxt "subdivision"
+msgid "Laikipia"
+msgstr "לאיקיפיה"
+
+msgctxt "subdivision"
+msgid "Lakes"
+msgstr "אגמים"
+
+msgctxt "subdivision"
+msgid "Lamu"
+msgstr "למו"
+
+msgctxt "subdivision"
+msgid "Lara"
+msgstr "לרה"
+
+msgctxt "subdivision"
+msgid "Larache"
+msgstr "אל־עראש"
+
+msgctxt "subdivision"
+msgid "Lavalleja"
+msgstr "לבז׳חה"
+
+msgctxt "subdivision"
+msgid "Laâyoune (EH)"
+msgstr "לעיון (סהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Laâyoune-Sakia El Hamra (EH-partial)"
+msgstr "לעיון-סקיה אל־חמרה (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Laḩij"
+msgstr "לחג׳"
+
+msgctxt "subdivision"
+msgid "Lembá"
+msgstr "למבה"
+
+msgctxt "subdivision"
+msgid "Lerik"
+msgstr "לריק"
+
+msgctxt "subdivision"
+msgid "Lezhë"
+msgstr "לז׳ה"
+
+msgctxt "subdivision"
+msgid "Limburg"
+msgstr "לימבורג"
+
+msgctxt "subdivision"
+msgid "Limpopo"
+msgstr "לימפופו"
+
+msgctxt "subdivision"
+msgid "Littoral"
+msgstr "ליטורל"
+
+msgctxt "subdivision"
+msgid "Liège"
+msgstr "לייז׳"
+
+msgctxt "subdivision"
+msgid "Lobata"
+msgstr "לובטה"
+
+msgctxt "subdivision"
+msgid "Lomami"
+msgstr "לוממי"
+
+msgctxt "subdivision"
+msgid "Long An"
+msgstr "לאונגם אנג"
+
+msgctxt "subdivision"
+msgid "Lop Buri"
+msgstr "לופ בורי"
+
+msgctxt "subdivision"
+msgid "Louisiana"
+msgstr "לואיזיאנה"
+
+msgctxt "subdivision"
+msgid "Lualaba"
+msgstr "לואלבה"
+
+msgctxt "subdivision"
+msgid "Luanda"
+msgstr "לואנדה"
+
+msgctxt "subdivision"
+msgid "Luapula"
+msgstr "לואפולה"
+
+msgctxt "subdivision"
+msgid "Lubombo"
+msgstr "לובומבו"
+
+msgctxt "subdivision"
+msgid "Lusaka"
+msgstr "לוסקה"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "לוקסמבורג"
+
+msgctxt "subdivision"
+msgid "Lào Cai"
+msgstr "לאו קאי"
+
+msgctxt "subdivision"
+msgid "Lâm Đồng"
+msgstr "לם דאונגם"
+
+msgctxt "subdivision"
+msgid "Léraba"
+msgstr "לרבה"
+
+msgctxt "subdivision"
+msgid "Lōgar"
+msgstr "לוגר"
+
+msgctxt "subdivision"
+msgid "Lạng Sơn"
+msgstr "לאנג סן"
+
+msgctxt "subdivision"
+msgid "Machakos"
+msgstr "מצ׳אקוס"
+
+msgctxt "subdivision"
+msgid "Mahilioŭskaja voblasć"
+msgstr "מחוז מוהילב"
+
+msgctxt "subdivision"
+msgid "Mai-Ndombe"
+msgstr "מאי־נדובו"
+
+msgctxt "subdivision"
+msgid "Maine"
+msgstr "מיין"
+
+msgctxt "subdivision"
+msgid "Makueni"
+msgstr "מקואני"
+
+msgctxt "subdivision"
+msgid "Malampa"
+msgstr "מלמפה"
+
+msgctxt "subdivision"
+msgid "Maldonado"
+msgstr "מלדונדו"
+
+msgctxt "subdivision"
+msgid "Mali"
+msgstr "מאלי"
+
+msgctxt "subdivision"
+msgid "Mandera"
+msgstr "מנדרה"
+
+msgctxt "subdivision"
+msgid "Manicaland"
+msgstr "מניקלנד"
+
+msgctxt "subdivision"
+msgid "Maniema"
+msgstr "מניאמה"
+
+msgctxt "subdivision"
+msgid "Manitoba"
+msgstr "מניטובה"
+
+msgctxt "subdivision"
+msgid "Manyara"
+msgstr "מניארה"
+
+msgctxt "subdivision"
+msgid "Manzini"
+msgstr "מנזיני"
+
+msgctxt "subdivision"
+msgid "Marrakech"
+msgstr "מרקש"
+
+msgctxt "subdivision"
+msgid "Marrakech-Safi"
+msgstr "מרקש-סאפי"
+
+msgctxt "subdivision"
+msgid "Marsabit"
+msgstr "מרסאביט"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "מרטיניק"
+
+msgctxt "subdivision"
+msgid "Mashonaland Central"
+msgstr "משונלנד-מרכז"
+
+msgctxt "subdivision"
+msgid "Mashonaland East"
+msgstr "משונלנד-מזרח"
+
+msgctxt "subdivision"
+msgid "Mashonaland West"
+msgstr "משונלנד-מערב"
+
+msgctxt "subdivision"
+msgid "Masindi"
+msgstr "מאסינדי"
+
+msgctxt "subdivision"
+msgid "Massachusetts"
+msgstr "מסצ׳וסטס"
+
+msgctxt "subdivision"
+msgid "Masvingo"
+msgstr "מסבינגו"
+
+msgctxt "subdivision"
+msgid "Matabeleland North"
+msgstr "מטבללנד-צפון"
+
+msgctxt "subdivision"
+msgid "Matabeleland South"
+msgstr "מטבללנד-דרום"
+
+msgctxt "subdivision"
+msgid "Mayotte"
+msgstr "מיוט"
+
+msgctxt "subdivision"
+msgid "Ma‘ān"
+msgstr "מעאן"
+
+msgctxt "subdivision"
+msgid "Ma’rib"
+msgstr "מאריב"
+
+msgctxt "subdivision"
+msgid "Mbeya"
+msgstr "מביה"
+
+msgctxt "subdivision"
+msgid "Meknès"
+msgstr "מקנאס"
+
+msgctxt "subdivision"
+msgid "Mendoza"
+msgstr "מנדוסה"
+
+msgctxt "subdivision"
+msgid "Meru"
+msgstr "מרו"
+
+msgctxt "subdivision"
+msgid "Michigan"
+msgstr "מישיגן"
+
+msgctxt "subdivision"
+msgid "Midelt"
+msgstr "מידלת"
+
+msgctxt "subdivision"
+msgid "Midlands"
+msgstr "מידלנדס"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "אטול מידוויי"
+
+msgctxt "subdivision"
+msgid "Mie"
+msgstr "מיאה"
+
+msgctxt "subdivision"
+msgid "Migori"
+msgstr "מיגורי"
+
+msgctxt "subdivision"
+msgid "Minnesota"
+msgstr "מינסוטה"
+
+msgctxt "subdivision"
+msgid "Miranda"
+msgstr "מירנדה"
+
+msgctxt "subdivision"
+msgid "Misiones"
+msgstr "מיסיונס"
+
+msgctxt "subdivision"
+msgid "Mississippi"
+msgstr "מיסיסיפי"
+
+msgctxt "subdivision"
+msgid "Missouri"
+msgstr "מיזורי"
+
+msgctxt "subdivision"
+msgid "Miyagi"
+msgstr "מיאגי"
+
+msgctxt "subdivision"
+msgid "Miyazaki"
+msgstr "מיאזקי"
+
+msgctxt "subdivision"
+msgid "Mişrātah"
+msgstr "מיסראתה"
+
+msgctxt "subdivision"
+msgid "Mohammadia"
+msgstr "מוחמדיה"
+
+msgctxt "subdivision"
+msgid "Mombasa"
+msgstr "מומבסה"
+
+msgctxt "subdivision"
+msgid "Monaco-Ville"
+msgstr "מונקו ויל"
+
+msgctxt "subdivision"
+msgid "Monagas"
+msgstr "מונגס"
+
+msgctxt "subdivision"
+msgid "Mondol Kiri"
+msgstr "מונדולקירי"
+
+msgctxt "subdivision"
+msgid "Moneghetti"
+msgstr "מונגטי"
+
+msgctxt "subdivision"
+msgid "Mongala"
+msgstr "מונגלה"
+
+msgctxt "subdivision"
+msgid "Mono"
+msgstr "מונו"
+
+msgctxt "subdivision"
+msgid "Monte-Carlo"
+msgstr "מונטה קרלו"
+
+msgctxt "subdivision"
+msgid "Montevideo"
+msgstr "מונטווידאו"
+
+msgctxt "subdivision"
+msgid "Morazán"
+msgstr "מורסאן"
+
+msgctxt "subdivision"
+msgid "Mouhoun"
+msgstr "מוהון"
+
+msgctxt "subdivision"
+msgid "Moulay Yacoub"
+msgstr "מולאי יעקוב"
+
+msgctxt "subdivision"
+msgid "Moxico"
+msgstr "מוזיקו"
+
+msgctxt "subdivision"
+msgid "Mpumalanga"
+msgstr "מפומלנגה"
+
+msgctxt "subdivision"
+msgid "Muchinga"
+msgstr "מוצ׳ינגה"
+
+msgctxt "subdivision"
+msgid "Murang'a"
+msgstr "מורנגה"
+
+msgctxt "subdivision"
+msgid "Murzuq"
+msgstr "מורזוק"
+
+msgctxt "subdivision"
+msgid "Mé-Zóchi"
+msgstr "מה-זושי"
+
+msgctxt "subdivision"
+msgid "Médiouna"
+msgstr "מדיונה"
+
+msgctxt "subdivision"
+msgid "Mérida"
+msgstr "מרידה"
+
+msgctxt "subdivision"
+msgid "Mādabā"
+msgstr "מידבא"
+
+msgctxt "subdivision"
+msgid "M’diq-Fnideq"
+msgstr "מדיק-פנידק"
+
+msgctxt "subdivision"
+msgid "Nador"
+msgstr "נאדור"
+
+msgctxt "subdivision"
+msgid "Nagano"
+msgstr "נאגנו"
+
+msgctxt "subdivision"
+msgid "Nagasaki"
+msgstr "נגסאקי"
+
+msgctxt "subdivision"
+msgid "Nahouri"
+msgstr "נאורי"
+
+msgctxt "subdivision"
+msgid "Nairobi City"
+msgstr "ניירובי"
+
+msgctxt "subdivision"
+msgid "Nakuru"
+msgstr "נקורו"
+
+msgctxt "subdivision"
+msgid "Nam Định"
+msgstr "נאם דינג"
+
+msgctxt "subdivision"
+msgid "Namangan"
+msgstr "נמנגן"
+
+msgctxt "subdivision"
+msgid "Namentenga"
+msgstr "נמנטנגה"
+
+msgctxt "subdivision"
+msgid "Namibe"
+msgstr "נמיבה"
+
+msgctxt "subdivision"
+msgid "Namur"
+msgstr "נאמור"
+
+msgctxt "subdivision"
+msgid "Nandi"
+msgstr "ננדי"
+
+msgctxt "subdivision"
+msgid "Nangarhār"
+msgstr "ננגרהאר"
+
+msgctxt "subdivision"
+msgid "Nanumea"
+msgstr "ננומאה"
+
+msgctxt "subdivision"
+msgid "Nara"
+msgstr "נארה"
+
+msgctxt "subdivision"
+msgid "Nariño"
+msgstr "נריניו"
+
+msgctxt "subdivision"
+msgid "Narok"
+msgstr "נרוק"
+
+msgctxt "subdivision"
+msgid "Naryn"
+msgstr "נרין"
+
+msgctxt "subdivision"
+msgid "Navassa Island"
+msgstr "האי נבאסה"
+
+msgctxt "subdivision"
+msgid "Navoiy"
+msgstr "נבוי"
+
+msgctxt "subdivision"
+msgid "Nayala"
+msgstr "נאיאלה"
+
+msgctxt "subdivision"
+msgid "Nebraska"
+msgstr "נברסקה"
+
+msgctxt "subdivision"
+msgid "Neuquén"
+msgstr "נאוקן"
+
+msgctxt "subdivision"
+msgid "Nevada"
+msgstr "נבדה"
+
+msgctxt "subdivision"
+msgid "New Brunswick"
+msgstr "ניו ברונסוויק"
+
+msgctxt "subdivision"
+msgid "New Hampshire"
+msgstr "ניו המפשייר"
+
+msgctxt "subdivision"
+msgid "New Jersey"
+msgstr "ניו ג׳רזי"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "ניו מקסיקו"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "ניו סאות׳ ויילס"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "ניו יורק"
+
+msgctxt "subdivision"
+msgid "Newfoundland and Labrador"
+msgstr "ניופאונדלנד ולברדור"
+
+msgctxt "subdivision"
+msgid "Nghệ An"
+msgstr "נגה אן"
+
+msgctxt "subdivision"
+msgid "Niger"
+msgstr "ניז׳ר"
+
+msgctxt "subdivision"
+msgid "Niigata"
+msgstr "ניאיגטה"
+
+msgctxt "subdivision"
+msgid "Ninh Bình"
+msgstr "נינג בינג"
+
+msgctxt "subdivision"
+msgid "Ninh Thuận"
+msgstr "נין טהואנג"
+
+msgctxt "subdivision"
+msgid "Niutao"
+msgstr "ניוטאו"
+
+msgctxt "subdivision"
+msgid "Nonthaburi"
+msgstr "נונתאבורי"
+
+msgctxt "subdivision"
+msgid "Nord"
+msgstr "צפון"
+
+msgctxt "subdivision"
+msgid "Nord-Kivu"
+msgstr "קיוו צפון"
+
+msgctxt "subdivision"
+msgid "Nord-Ubangi"
+msgstr "אובנגי צפון"
+
+msgctxt "subdivision"
+msgid "Normandie"
+msgstr "נורמנדי"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "הצפון"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "קרוליינה הצפונית"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "דקוטה הצפונית"
+
+msgctxt "subdivision"
+msgid "North-Western"
+msgstr "צפון-מערב"
+
+msgctxt "subdivision"
+msgid "Northern Cape"
+msgstr "הכף הצפוני"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "איי מריאנה הצפוניים"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "הטריטוריה הצפונית"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "הטריטוריות הצפון־מערביות"
+
+msgctxt "subdivision"
+msgid "Nouaceur"
+msgstr "נואסר"
+
+msgctxt "subdivision"
+msgid "Noumbiel"
+msgstr "נומביאל"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Aquitaine"
+msgstr "אקיטן החדשה"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Calédonie"
+msgstr "קלדוניה החדשה"
+
+msgctxt "subdivision"
+msgid "Nova Scotia"
+msgstr "נובה סקוטיה"
+
+msgctxt "subdivision"
+msgid "Nueva Esparta"
+msgstr "נואבה אספרטה"
+
+msgctxt "subdivision"
+msgid "Nui"
+msgstr "נואי"
+
+msgctxt "subdivision"
+msgid "Nukufetau"
+msgstr "נוקופטאו"
+
+msgctxt "subdivision"
+msgid "Nukulaelae"
+msgstr "נוקולאלאה"
+
+msgctxt "subdivision"
+msgid "Nunavut"
+msgstr "נונאווט"
+
+msgctxt "subdivision"
+msgid "Nyamira"
+msgstr "ניאמירה"
+
+msgctxt "subdivision"
+msgid "Nyandarua"
+msgstr "ניאנדרואה"
+
+msgctxt "subdivision"
+msgid "Nyeri"
+msgstr "ניירי"
+
+msgctxt "subdivision"
+msgid "Nālūt"
+msgstr "נאלות"
+
+msgctxt "subdivision"
+msgid "Nīmrōz"
+msgstr "נימרוז"
+
+msgctxt "subdivision"
+msgid "Nūristān"
+msgstr "נורסתאן"
+
+msgctxt "subdivision"
+msgid "Occitanie"
+msgstr "אוקסיטניה"
+
+msgctxt "subdivision"
+msgid "Ohio"
+msgstr "אוהיו"
+
+msgctxt "subdivision"
+msgid "Oita"
+msgstr "אויטה"
+
+msgctxt "subdivision"
+msgid "Okayama"
+msgstr "אוקיאמה"
+
+msgctxt "subdivision"
+msgid "Okinawa"
+msgstr "אוקינאווה"
+
+msgctxt "subdivision"
+msgid "Oklahoma"
+msgstr "אוקלהומה"
+
+msgctxt "subdivision"
+msgid "Ontario"
+msgstr "אונטריו"
+
+msgctxt "subdivision"
+msgid "Orange Walk"
+msgstr "אורנג׳ ווק"
+
+msgctxt "subdivision"
+msgid "Ordino"
+msgstr "אורדינו"
+
+msgctxt "subdivision"
+msgid "Ordubad"
+msgstr "אורדובד"
+
+msgctxt "subdivision"
+msgid "Oregon"
+msgstr "אורגון"
+
+msgctxt "subdivision"
+msgid "Osaka"
+msgstr "אוסקה"
+
+msgctxt "subdivision"
+msgid "Osh"
+msgstr "אוש"
+
+msgctxt "subdivision"
+msgid "Ouarzazate"
+msgstr "ורזאזאת"
+
+msgctxt "subdivision"
+msgid "Oued Ed-Dahab (EH)"
+msgstr "ואד א־ד׳הב (סהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Ouezzane"
+msgstr "וזאן"
+
+msgctxt "subdivision"
+msgid "Oujda-Angad"
+msgstr "וג׳דה-אנגאד"
+
+msgctxt "subdivision"
+msgid "Ouémé"
+msgstr "אואם"
+
+msgctxt "subdivision"
+msgid "Paktiyā"
+msgstr "פכתיא"
+
+msgctxt "subdivision"
+msgid "Paktīkā"
+msgstr "פכתיכא"
+
+msgctxt "subdivision"
+msgid "Palauli"
+msgstr "פלאולי"
+
+msgctxt "subdivision"
+msgid "Palmyra Atoll"
+msgstr "אטול פלמיירה"
+
+msgctxt "subdivision"
+msgid "Panjshayr"
+msgstr "פנג׳שיר"
+
+msgctxt "subdivision"
+msgid "Paro"
+msgstr "פארו"
+
+msgctxt "subdivision"
+msgid "Parwān"
+msgstr "פרוואן"
+
+msgctxt "subdivision"
+msgid "Pathum Thani"
+msgstr "פתום טאני"
+
+msgctxt "subdivision"
+msgid "Pays-de-la-Loire"
+msgstr "פיי דה לה לואר"
+
+msgctxt "subdivision"
+msgid "Paysandú"
+msgstr "פאיסנדו"
+
+msgctxt "subdivision"
+msgid "Pennsylvania"
+msgstr "פנסילבניה"
+
+msgctxt "subdivision"
+msgid "Phnom Penh"
+msgstr "פנום פן"
+
+msgctxt "subdivision"
+msgid "Phra Nakhon Si Ayutthaya"
+msgstr "איוטהאיה"
+
+msgctxt "subdivision"
+msgid "Phú Thọ"
+msgstr "פו טהו"
+
+msgctxt "subdivision"
+msgid "Phú Yên"
+msgstr "פו יין"
+
+msgctxt "subdivision"
+msgid "Plateau"
+msgstr "פלטו"
+
+msgctxt "subdivision"
+msgid "Polynésie française"
+msgstr "פולינזיה הצרפתית"
+
+msgctxt "subdivision"
+msgid "Port of Spain"
+msgstr "פורט אוף ספיין"
+
+msgctxt "subdivision"
+msgid "Portuguesa"
+msgstr "פורטוגסה"
+
+msgctxt "subdivision"
+msgid "Preah Vihear"
+msgstr "פראה ויהר"
+
+msgctxt "subdivision"
+msgid "Prey Veaeng"
+msgstr "פריי וונג"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "אי הנסיך אדוארד"
+
+msgctxt "subdivision"
+msgid "Provence-Alpes-Côte-d’Azur"
+msgstr "פרובאנס-אלפ-קוט ד׳אזור"
+
+msgctxt "subdivision"
+msgid "Príncipe"
+msgstr "פרינסיפה"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "פוארטו ריקו"
+
+msgctxt "subdivision"
+msgid "Punakha"
+msgstr "פונקה"
+
+msgctxt "subdivision"
+msgid "Puntarenas"
+msgstr "פונטרנס"
+
+msgctxt "subdivision"
+msgid "Pénama"
+msgstr "פנמה"
+
+msgctxt "subdivision"
+msgid "Qashqadaryo"
+msgstr "קשקדריה"
+
+msgctxt "subdivision"
+msgid "Qax"
+msgstr "קאח"
+
+msgctxt "subdivision"
+msgid "Qazax"
+msgstr "קאזאח"
+
+msgctxt "subdivision"
+msgid "Qinā"
+msgstr "קינא"
+
+msgctxt "subdivision"
+msgid "Qobustan"
+msgstr "גובוסטאן"
+
+msgctxt "subdivision"
+msgid "Quba"
+msgstr "קובה"
+
+msgctxt "subdivision"
+msgid "Qubadlı"
+msgstr "קובטלי"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "קוויבק"
+
+msgctxt "subdivision"
+msgid "Queensland"
+msgstr "קווינסלנד"
+
+msgctxt "subdivision"
+msgid "Quindío"
+msgstr "קינדיו"
+
+msgctxt "subdivision"
+msgid "Qusar"
+msgstr "קוסאר"
+
+msgctxt "subdivision"
+msgid "Quảng Bình"
+msgstr "קואנג בין"
+
+msgctxt "subdivision"
+msgid "Quảng Nam"
+msgstr "קואנג נאם"
+
+msgctxt "subdivision"
+msgid "Quảng Ngãi"
+msgstr "קואנג נגאי"
+
+msgctxt "subdivision"
+msgid "Quảng Ninh"
+msgstr "קואנג נינג"
+
+msgctxt "subdivision"
+msgid "Quảng Trị"
+msgstr "קואנג צ׳י"
+
+msgctxt "subdivision"
+msgid "Qəbələ"
+msgstr "גבלה"
+
+msgctxt "subdivision"
+msgid "Rabat"
+msgstr "רבאט"
+
+msgctxt "subdivision"
+msgid "Rabat-Salé-Kénitra"
+msgstr "רבאט-סלא-קניטרה"
+
+msgctxt "subdivision"
+msgid "Rajshahi"
+msgstr "ראג׳שאהי"
+
+msgctxt "subdivision"
+msgid "Raymah"
+msgstr "רימה"
+
+msgctxt "subdivision"
+msgid "Ra’s al Khaymah"
+msgstr "ראס אל-ח׳ימה"
+
+msgctxt "subdivision"
+msgid "Rehamna"
+msgstr "רחאמנה"
+
+msgctxt "subdivision"
+msgid "Rhode Island"
+msgstr "רוד איילנד"
+
+msgctxt "subdivision"
+msgid "Rivera"
+msgstr "ריברה"
+
+msgctxt "subdivision"
+msgid "Rocha"
+msgstr "רוצ׳ה"
+
+msgctxt "subdivision"
+msgid "Rukungiri"
+msgstr "רוקונגירי"
+
+msgctxt "subdivision"
+msgid "Río Negro"
+msgstr "ריו נגרו"
+
+msgctxt "subdivision"
+msgid "Rīf Dimashq"
+msgstr "ריף דמשק"
+
+msgctxt "subdivision"
+msgid "Saatlı"
+msgstr "סאטלי"
+
+msgctxt "subdivision"
+msgid "Sabhā"
+msgstr "סבהא"
+
+msgctxt "subdivision"
+msgid "Sabirabad"
+msgstr "סביראבד"
+
+msgctxt "subdivision"
+msgid "Safi"
+msgstr "סאפי"
+
+msgctxt "subdivision"
+msgid "Saga"
+msgstr "סאגה"
+
+msgctxt "subdivision"
+msgid "Sahel"
+msgstr "סאחל"
+
+msgctxt "subdivision"
+msgid "Saint Andrew"
+msgstr "סנט אנדרו"
+
+msgctxt "subdivision"
+msgid "Saint James"
+msgstr "סנט ג׳יימס"
+
+msgctxt "subdivision"
+msgid "Saint Joseph"
+msgstr "סנט ג׳וזף"
+
+msgctxt "subdivision"
+msgid "Saint Lucy"
+msgstr "סנט לוסי"
+
+msgctxt "subdivision"
+msgid "Saint Mary"
+msgstr "סנט מרי"
+
+msgctxt "subdivision"
+msgid "Saint Michael"
+msgstr "סנט מייקל"
+
+msgctxt "subdivision"
+msgid "Saint Paul"
+msgstr "סיינט פול"
+
+msgctxt "subdivision"
+msgid "Saint Thomas"
+msgstr "סנט תומאס"
+
+msgctxt "subdivision"
+msgid "Saint-Martin"
+msgstr "סן מרטן"
+
+msgctxt "subdivision"
+msgid "Saint-Pierre-et-Miquelon"
+msgstr "סן-פייר ומיקלון"
+
+msgctxt "subdivision"
+msgid "Saitama"
+msgstr "סאיטאמה"
+
+msgctxt "subdivision"
+msgid "Salta"
+msgstr "סלטה"
+
+msgctxt "subdivision"
+msgid "Salto"
+msgstr "סלטו"
+
+msgctxt "subdivision"
+msgid "Salyan"
+msgstr "סאליאן"
+
+msgctxt "subdivision"
+msgid "Salzburg"
+msgstr "זלצבורג"
+
+msgctxt "subdivision"
+msgid "Salé"
+msgstr "סלא"
+
+msgctxt "subdivision"
+msgid "Samangān"
+msgstr "סמנגאן"
+
+msgctxt "subdivision"
+msgid "Samarqand"
+msgstr "סמרקנד"
+
+msgctxt "subdivision"
+msgid "Samburu"
+msgstr "סאמבורו"
+
+msgctxt "subdivision"
+msgid "Samdrup Jongkhar"
+msgstr "סמדרו ג׳ונגר"
+
+msgctxt "subdivision"
+msgid "Samut Prakan"
+msgstr "סמוט פרקן"
+
+msgctxt "subdivision"
+msgid "Samux"
+msgstr "סאמוך"
+
+msgctxt "subdivision"
+msgid "San Andrés, Providencia y Santa Catalina"
+msgstr "סן אנדרס, פרובידנסיה וסנטה קטלינה"
+
+msgctxt "subdivision"
+msgid "San Fernando"
+msgstr "סן פרננדו"
+
+msgctxt "subdivision"
+msgid "San Juan"
+msgstr "סן חואן"
+
+msgctxt "subdivision"
+msgid "San Luis"
+msgstr "סן לואיס"
+
+msgctxt "subdivision"
+msgid "San Miguel"
+msgstr "סן מיגל"
+
+msgctxt "subdivision"
+msgid "San Salvador"
+msgstr "סן סלבדור"
+
+msgctxt "subdivision"
+msgid "San Vicente"
+msgstr "סן ויסנטה"
+
+msgctxt "subdivision"
+msgid "Sangre Grande"
+msgstr "סנגרה גראנדה"
+
+msgctxt "subdivision"
+msgid "Sankuru"
+msgstr "סנקורו"
+
+msgctxt "subdivision"
+msgid "Sanma"
+msgstr "סנמה"
+
+msgctxt "subdivision"
+msgid "Sant Julià de Lòria"
+msgstr "סן ג׳וליה דה לוריה"
+
+msgctxt "subdivision"
+msgid "Santa Ana"
+msgstr "סנטה אנה"
+
+msgctxt "subdivision"
+msgid "Santa Cruz"
+msgstr "סנטה קרוס"
+
+msgctxt "subdivision"
+msgid "Santa Fe"
+msgstr "סנטה פה"
+
+msgctxt "subdivision"
+msgid "Santiago del Estero"
+msgstr "סנטיאגו דל אסטרו"
+
+msgctxt "subdivision"
+msgid "Sar-e Pul"
+msgstr "סר-י פול"
+
+msgctxt "subdivision"
+msgid "Sarpang"
+msgstr "שרפנג"
+
+msgctxt "subdivision"
+msgid "Saskatchewan"
+msgstr "ססקצ׳ואן"
+
+msgctxt "subdivision"
+msgid "Satupa'itea"
+msgstr "סטופאיטאה"
+
+msgctxt "subdivision"
+msgid "Sefrou"
+msgstr "צפרו"
+
+msgctxt "subdivision"
+msgid "Sergipe"
+msgstr "סרז׳יפה"
+
+msgctxt "subdivision"
+msgid "Settat"
+msgstr "סטאת"
+
+msgctxt "subdivision"
+msgid "Sevastopol"
+msgstr "סבסטופול"
+
+msgctxt "subdivision"
+msgid "Shabwah"
+msgstr "שבוה"
+
+msgctxt "subdivision"
+msgid "Shiga"
+msgstr "שיגה"
+
+msgctxt "subdivision"
+msgid "Shimane"
+msgstr "שימאנה"
+
+msgctxt "subdivision"
+msgid "Shiselweni"
+msgstr "שיסלווני"
+
+msgctxt "subdivision"
+msgid "Shizuoka"
+msgstr "שיזואוקה"
+
+msgctxt "subdivision"
+msgid "Shkodër"
+msgstr "שקודרה"
+
+msgctxt "subdivision"
+msgid "Shéfa"
+msgstr "שפה"
+
+msgctxt "subdivision"
+msgid "Siaya"
+msgstr "סיאיה"
+
+msgctxt "subdivision"
+msgid "Sidi Bennour"
+msgstr "סידי בנור"
+
+msgctxt "subdivision"
+msgid "Sidi Ifni"
+msgstr "סידי איפני"
+
+msgctxt "subdivision"
+msgid "Sidi Kacem"
+msgstr "סידי קאסם"
+
+msgctxt "subdivision"
+msgid "Sidi Slimane"
+msgstr "סידי סלימאן"
+
+msgctxt "subdivision"
+msgid "Sigave"
+msgstr "סיגאבה"
+
+msgctxt "subdivision"
+msgid "Sikkim"
+msgstr "סיקים"
+
+msgctxt "subdivision"
+msgid "Sindh"
+msgstr "סינד"
+
+msgctxt "subdivision"
+msgid "Sing Buri"
+msgstr "סינג בורי"
+
+msgctxt "subdivision"
+msgid "Siparia"
+msgstr "סיפאריה"
+
+msgctxt "subdivision"
+msgid "Sirdaryo"
+msgstr "סירדריה"
+
+msgctxt "subdivision"
+msgid "Siyəzən"
+msgstr "סיאזאן"
+
+msgctxt "subdivision"
+msgid "Skhirate-Témara"
+msgstr "צח׳יראת תמארה"
+
+msgctxt "subdivision"
+msgid "Sonsonate"
+msgstr "סונסונטה"
+
+msgctxt "subdivision"
+msgid "Soriano"
+msgstr "סוריאנו"
+
+msgctxt "subdivision"
+msgid "Souss-Massa"
+msgstr "סוס-מאסה"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "אוסטרליה הדרומית"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "קרוליינה הדרומית"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "דקוטה הדרומית"
+
+msgctxt "subdivision"
+msgid "Southern"
+msgstr "הדרום"
+
+msgctxt "subdivision"
+msgid "Stann Creek"
+msgstr "סטאן קריק"
+
+msgctxt "subdivision"
+msgid "Sud-Kivu"
+msgstr "קיוו דרום"
+
+msgctxt "subdivision"
+msgid "Sud-Ouest"
+msgstr "דרום־מערב"
+
+msgctxt "subdivision"
+msgid "Sud-Ubangi"
+msgstr "אובנגי דרום"
+
+msgctxt "subdivision"
+msgid "Sumqayıt"
+msgstr "סומגאיט"
+
+msgctxt "subdivision"
+msgid "Surt"
+msgstr "סירת"
+
+msgctxt "subdivision"
+msgid "Surxondaryo"
+msgstr "סורחנדריה"
+
+msgctxt "subdivision"
+msgid "Sylhet"
+msgstr "סילט"
+
+msgctxt "subdivision"
+msgid "Sóc Trăng"
+msgstr "שאוקפ צ׳אנג"
+
+msgctxt "subdivision"
+msgid "Sūhāj"
+msgstr "סוהאג"
+
+msgctxt "subdivision"
+msgid "Sơn La"
+msgstr "סן לה"
+
+msgctxt "subdivision"
+msgid "Sədərək"
+msgstr "סדרק"
+
+msgctxt "subdivision"
+msgid "Tacuarembó"
+msgstr "טקוארמבו"
+
+msgctxt "subdivision"
+msgid "Taféa"
+msgstr "טפאע"
+
+msgctxt "subdivision"
+msgid "Taichung"
+msgstr "טאיג׳ונג"
+
+msgctxt "subdivision"
+msgid "Taipei"
+msgstr "טאיפיי"
+
+msgctxt "subdivision"
+msgid "Taita/Taveta"
+msgstr "טייטה-טאבתה"
+
+msgctxt "subdivision"
+msgid "Taitung"
+msgstr "טאיטונג"
+
+msgctxt "subdivision"
+msgid "Takhār"
+msgstr "תח׳אר"
+
+msgctxt "subdivision"
+msgid "Talas"
+msgstr "טלס"
+
+msgctxt "subdivision"
+msgid "Tall Abīb"
+msgstr "תל אביב"
+
+msgctxt "subdivision"
+msgid "Tan-Tan (EH-partial)"
+msgstr "טאנטאן (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Tana River"
+msgstr "נהר טנה"
+
+msgctxt "subdivision"
+msgid "Tanganyika"
+msgstr "טנגניקה"
+
+msgctxt "subdivision"
+msgid "Tanger-Assilah"
+msgstr "טנג׳יר-אצילה"
+
+msgctxt "subdivision"
+msgid "Tanger-Tétouan-Al Hoceïma"
+msgstr "טנג׳יר-תטואן-אל־חוקיימה"
+
+msgctxt "subdivision"
+msgid "Taounate"
+msgstr "תאונאת"
+
+msgctxt "subdivision"
+msgid "Taourirt"
+msgstr "תאורירת"
+
+msgctxt "subdivision"
+msgid "Tarfaya (EH-partial)"
+msgstr "טרפאיה (חלקית בסהרה המערבית)"
+
+msgctxt "subdivision"
+msgid "Tasmania"
+msgstr "טסמניה"
+
+msgctxt "subdivision"
+msgid "Tata"
+msgstr "טאטא"
+
+msgctxt "subdivision"
+msgid "Taza"
+msgstr "תאזה"
+
+msgctxt "subdivision"
+msgid "Temburong"
+msgstr "טמבורונג"
+
+msgctxt "subdivision"
+msgid "Tennessee"
+msgstr "טנסי"
+
+msgctxt "subdivision"
+msgid "Terres australes françaises"
+msgstr "הארצות הדרומיות והאנטרקטיות של צרפת"
+
+msgctxt "subdivision"
+msgid "Texas"
+msgstr "טקסס"
+
+msgctxt "subdivision"
+msgid "Thanh Hóa"
+msgstr "טהאינג הואה"
+
+msgctxt "subdivision"
+msgid "Tharaka-Nithi"
+msgstr "ת׳ארקה-נית׳י"
+
+msgctxt "subdivision"
+msgid "Thimphu"
+msgstr "טהימפו"
+
+msgctxt "subdivision"
+msgid "Thái Bình"
+msgstr "טהאי בינג"
+
+msgctxt "subdivision"
+msgid "Thái Nguyên"
+msgstr "טהאי נגויין"
+
+msgctxt "subdivision"
+msgid "Thừa Thiên-Huế"
+msgstr "טהיאה טהיין-הואה"
+
+msgctxt "subdivision"
+msgid "Tierra del Fuego"
+msgstr "טיירה דל פואגו"
+
+msgctxt "subdivision"
+msgid "Tinghir"
+msgstr "טינריר"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "טירנה"
+
+msgctxt "subdivision"
+msgid "Tiznit"
+msgstr "תיזנית"
+
+msgctxt "subdivision"
+msgid "Tiền Giang"
+msgstr "טיין יאנג"
+
+msgctxt "subdivision"
+msgid "Tocantins"
+msgstr "טוקנטינס"
+
+msgctxt "subdivision"
+msgid "Tochigi"
+msgstr "טוצ׳יגי"
+
+msgctxt "subdivision"
+msgid "Tokushima"
+msgstr "טוקושימה"
+
+msgctxt "subdivision"
+msgid "Tokyo"
+msgstr "טוקיו"
+
+msgctxt "subdivision"
+msgid "Toledo"
+msgstr "טולדו"
+
+msgctxt "subdivision"
+msgid "Torba"
+msgstr "טורבה"
+
+msgctxt "subdivision"
+msgid "Toshkent"
+msgstr "טשקנט"
+
+msgctxt "subdivision"
+msgid "Tottori"
+msgstr "טוטורי"
+
+msgctxt "subdivision"
+msgid "Tovuz"
+msgstr "תאוז"
+
+msgctxt "subdivision"
+msgid "Toyama"
+msgstr "טויאמה"
+
+msgctxt "subdivision"
+msgid "Trans Nzoia"
+msgstr "טראנס נזויה"
+
+msgctxt "subdivision"
+msgid "Trashigang"
+msgstr "טשיגנג"
+
+msgctxt "subdivision"
+msgid "Treinta y Tres"
+msgstr "טריינטה אי טרס"
+
+msgctxt "subdivision"
+msgid "Trujillo"
+msgstr "טרוחיו"
+
+msgctxt "subdivision"
+msgid "Trà Vinh"
+msgstr "צ׳ה וין"
+
+msgctxt "subdivision"
+msgid "Tshopo"
+msgstr "טשופו"
+
+msgctxt "subdivision"
+msgid "Tsirang"
+msgstr "שירנג"
+
+msgctxt "subdivision"
+msgid "Tuamasaga"
+msgstr "טואמסגה"
+
+msgctxt "subdivision"
+msgid "Tucumán"
+msgstr "טוקומן"
+
+msgctxt "subdivision"
+msgid "Turkana"
+msgstr "טורקנה"
+
+msgctxt "subdivision"
+msgid "Tutong"
+msgstr "טוטונג"
+
+msgctxt "subdivision"
+msgid "Tuyên Quang"
+msgstr "טויין קואנג"
+
+msgctxt "subdivision"
+msgid "Táchira"
+msgstr "טאצ׳ירה"
+
+msgctxt "subdivision"
+msgid "Tây Ninh"
+msgstr "טאי נין"
+
+msgctxt "subdivision"
+msgid "Tétouan"
+msgstr "תטואן"
+
+msgctxt "subdivision"
+msgid "Tāʻizz"
+msgstr "תעז"
+
+msgctxt "subdivision"
+msgid "Tərtər"
+msgstr "טרטר"
+
+msgctxt "subdivision"
+msgid "Uasin Gishu"
+msgstr "אואסין גישו"
+
+msgctxt "subdivision"
+msgid "Ucar"
+msgstr "אוג׳אר"
+
+msgctxt "subdivision"
+msgid "Umm al Qaywayn"
+msgstr "אום אל-קיוין"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "האיים המרוחקים הקטנים של ארצות הברית"
+
+msgctxt "subdivision"
+msgid "Unity"
+msgstr "האיחוד"
+
+msgctxt "subdivision"
+msgid "Upper Nile"
+msgstr "הנילוס העליון"
+
+msgctxt "subdivision"
+msgid "Uruzgān"
+msgstr "אורוזגאן"
+
+msgctxt "subdivision"
+msgid "Usulután"
+msgstr "אוסולוטאן"
+
+msgctxt "subdivision"
+msgid "Utah"
+msgstr "יוטה"
+
+msgctxt "subdivision"
+msgid "Uvea"
+msgstr "אובאה"
+
+msgctxt "subdivision"
+msgid "Uíge"
+msgstr "אויגה"
+
+msgctxt "subdivision"
+msgid "Va'a-o-Fonoti"
+msgstr "ווה או פונוטי"
+
+msgctxt "subdivision"
+msgid "Vaisigano"
+msgstr "ואיסיגנו"
+
+msgctxt "subdivision"
+msgid "Vaitupu"
+msgstr "ואיטופו"
+
+msgctxt "subdivision"
+msgid "Vermont"
+msgstr "ורמונט"
+
+msgctxt "subdivision"
+msgid "Viciebskaja voblasć"
+msgstr "מחוז ויטבסק"
+
+msgctxt "subdivision"
+msgid "Victoria"
+msgstr "ויקטוריה"
+
+msgctxt "subdivision"
+msgid "Vihiga"
+msgstr "ויהיגה"
+
+msgctxt "subdivision"
+msgid "Virginia"
+msgstr "וירג׳יניה"
+
+msgctxt "subdivision"
+msgid "Vlorë"
+msgstr "ולורה"
+
+msgctxt "subdivision"
+msgid "Vorarlberg"
+msgstr "פורארלברג"
+
+msgctxt "subdivision"
+msgid "Vĩnh Long"
+msgstr "וין לאונגם"
+
+msgctxt "subdivision"
+msgid "Vĩnh Phúc"
+msgstr "וינג פוקפ"
+
+msgctxt "subdivision"
+msgid "Wajir"
+msgstr "ואג׳יר"
+
+msgctxt "subdivision"
+msgid "Wakayama"
+msgstr "וקאיאמה"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "האי וייק"
+
+msgctxt "subdivision"
+msgid "Wakefield"
+msgstr "וייקפילד"
+
+msgctxt "subdivision"
+msgid "Wallis-et-Futuna"
+msgstr "ואליס ופוטונה"
+
+msgctxt "subdivision"
+msgid "Wangdue Phodrang"
+msgstr "ואנגדי פודרנג"
+
+msgctxt "subdivision"
+msgid "Wardak"
+msgstr "מיידאן וורדכ"
+
+msgctxt "subdivision"
+msgid "Warrap"
+msgstr "ואראפ"
+
+msgctxt "subdivision"
+msgid "Washington"
+msgstr "וושינגטון"
+
+msgctxt "subdivision"
+msgid "West Pokot"
+msgstr "פוקוט מערב"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "מערב וירג׳יניה"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "האוסטרליה המערבית"
+
+msgctxt "subdivision"
+msgid "Western Cape"
+msgstr "הכף המערבי"
+
+msgctxt "subdivision"
+msgid "Wisconsin"
+msgstr "ויסקונסין"
+
+msgctxt "subdivision"
+msgid "Wyoming"
+msgstr "ויומינג"
+
+msgctxt "subdivision"
+msgid "Wādī al Ḩayāt"
+msgstr "ואדי אל־חיאה"
+
+msgctxt "subdivision"
+msgid "Xankəndi"
+msgstr "סטפנקרט"
+
+msgctxt "subdivision"
+msgid "Xaçmaz"
+msgstr "חאצ׳מאז"
+
+msgctxt "subdivision"
+msgid "Xocalı"
+msgstr "חוג׳אלי"
+
+msgctxt "subdivision"
+msgid "Xocavənd"
+msgstr "חוג׳אבנד"
+
+msgctxt "subdivision"
+msgid "Xorazm"
+msgstr "חורזם"
+
+msgctxt "subdivision"
+msgid "Xızı"
+msgstr "חיז׳י"
+
+msgctxt "subdivision"
+msgid "Yamagata"
+msgstr "יאמאגטה"
+
+msgctxt "subdivision"
+msgid "Yamaguchi"
+msgstr "ימאגוצ׳י"
+
+msgctxt "subdivision"
+msgid "Yamanashi"
+msgstr "יאמאנאשי"
+
+msgctxt "subdivision"
+msgid "Yaracuy"
+msgstr "יארקוי"
+
+msgctxt "subdivision"
+msgid "Yardımlı"
+msgstr "יארדימלי"
+
+msgctxt "subdivision"
+msgid "Yatenga"
+msgstr "יטנגה"
+
+msgctxt "subdivision"
+msgid "Yevlax"
+msgstr "ייבלאח"
+
+msgctxt "subdivision"
+msgid "Youssoufia"
+msgstr "יוסופיה"
+
+msgctxt "subdivision"
+msgid "Yukon"
+msgstr "יוקון"
+
+msgctxt "subdivision"
+msgid "Yunlin"
+msgstr "יונלין"
+
+msgctxt "subdivision"
+msgid "Yên Bái"
+msgstr "יין באי"
+
+msgctxt "subdivision"
+msgid "Zagora"
+msgstr "זאגורה"
+
+msgctxt "subdivision"
+msgid "Zaire"
+msgstr "זאיר"
+
+msgctxt "subdivision"
+msgid "Zaqatala"
+msgstr "זגטאלה"
+
+msgctxt "subdivision"
+msgid "Zhemgang"
+msgstr "שמגנג"
+
+msgctxt "subdivision"
+msgid "Zou"
+msgstr "זאו"
+
+msgctxt "subdivision"
+msgid "Zulia"
+msgstr "סוליה"
+
+msgctxt "subdivision"
+msgid "Zābul"
+msgstr "זאבול"
+
+msgctxt "subdivision"
+msgid "Zəngilan"
+msgstr "זנגלן"
+
+msgctxt "subdivision"
+msgid "Zərdab"
+msgstr "זרדוב"
+
+msgctxt "subdivision"
+msgid "Équateur"
+msgstr "אקווטור"
+
+msgctxt "subdivision"
+msgid "Île-de-France"
+msgstr "איל-דה-פראנס"
+
+msgctxt "subdivision"
+msgid "Điện Biên"
+msgstr "דיין ביין"
+
+msgctxt "subdivision"
+msgid "Đà Nẵng"
+msgstr "דה נאנג"
+
+msgctxt "subdivision"
+msgid "Đắk Lắk"
+msgstr "דאקלאק"
+
+msgctxt "subdivision"
+msgid "Đắk Nông"
+msgstr "דאק נאונגם"
+
+msgctxt "subdivision"
+msgid "Đồng Nai"
+msgstr "דג׳ונג נאי"
+
+msgctxt "subdivision"
+msgid "Đồng Tháp"
+msgstr "דאונגם טהאפ"
+
+msgctxt "subdivision"
+msgid "Şabran"
+msgstr "שבראן"
+
+msgctxt "subdivision"
+msgid "Şahbuz"
+msgstr "שחבוז"
+
+msgctxt "subdivision"
+msgid "Şamaxı"
+msgstr "שמאחי"
+
+msgctxt "subdivision"
+msgid "Şanʻā’"
+msgstr "צנעא"
+
+msgctxt "subdivision"
+msgid "Şirvan"
+msgstr "שירוואן"
+
+msgctxt "subdivision"
+msgid "Şuşa"
+msgstr "שושה"
+
+msgctxt "subdivision"
+msgid "Şāʻdah"
+msgstr "צעדה"
+
+msgctxt "subdivision"
+msgid "Şəki"
+msgstr "שקי"
+
+msgctxt "subdivision"
+msgid "Şəmkir"
+msgstr "שמקיר"
+
+msgctxt "subdivision"
+msgid "Şərur"
+msgstr "שארור"
+
+msgctxt "subdivision"
+msgid "Ţarābulus"
+msgstr "טריפולי"
+
+msgctxt "subdivision"
+msgid "Ţarţūs"
+msgstr "טרטוס"
+
+msgctxt "subdivision"
+msgid "Ḩajjah"
+msgstr "חג׳ה"
+
+msgctxt "subdivision"
+msgid "Ḩalab"
+msgstr "חלב"
+
+msgctxt "subdivision"
+msgid "Ḩamāh"
+msgstr "חמאה"
+
+msgctxt "subdivision"
+msgid "Ḩaḑramawt"
+msgstr "חדרמאות"
+
+msgctxt "subdivision"
+msgid "Ḩimş"
+msgstr "חומס"
+
+msgctxt "subdivision"
+msgid "‘Adan"
+msgstr "עדן"
+
+msgctxt "subdivision"
+msgid "‘Ajlūn"
+msgstr "עג׳לון"
+
+msgctxt "subdivision"
+msgid "‘Ajmān"
+msgstr "עג׳מאן"
+
+msgctxt "subdivision"
+msgid "‘Amrān"
+msgstr "עמראן"

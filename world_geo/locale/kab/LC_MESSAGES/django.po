@@ -1,0 +1,624 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Afɣanistan"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Albanya"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Dzayer"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "Angiya"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua ed Barbuda"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Tarjentint"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Arminya"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Usṭralya"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Tutrict"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Azerbijan"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Baḥrayn"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Bangladec"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Byilurusya"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Biljik"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Butan"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Busnya ed Hirziguvina"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "Butswana"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Bulgarya"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamirun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Tagduda n Tefriqt Talemmast"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Ččad"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Cili"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Kulumbya"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Qamar"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Kusta Rika"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kruwatya"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Kuba"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Qubrus"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Danmark"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Jibuti"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Maṣer"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ginya Tasebgast"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Iritirya"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Ityupya"
+
+msgctxt "country"
+msgid "France"
+msgstr "Fransa"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "Gabun"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Jurjya"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Lalman"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Ɣana"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "Adrar n Ṭariq"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Legrig"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Gwatimala"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Ginya"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Ginya-Bissau"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Island"
+
+msgctxt "country"
+msgid "India"
+msgstr "Lhend"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Indunisya"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Σiraq"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "Israyil"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Ṭelyan"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Japun"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Urdun"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Lekwit"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Kirgizistan"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Liṭṭunya"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Lubnan"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Liberya"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Litwanya"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Malizya"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Imeldiwen"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "Malṭa"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Muritanya"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksik"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Muldavya"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Munaku"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Merruk"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Muzambik"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "Birmanya"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Namibya"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Timura n Wadda"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Ziland Tamaynut"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Nikaragwa"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "Nijir"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Nijirya"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Nurvij"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "Ɛuman"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filippin"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Pulunya"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Qaṭar"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Rumanya"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts ed Nevis"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent ed Grenadines"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "San Marin"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Tagelda Tasaɛudit"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Serbi"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapur"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Sluvakya"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Ṣumal"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Tafriqt n Wenẓul"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "Kurya n Wenẓul"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Spanya"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Sswid"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Tunes"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ukrayin"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Limarat Taɛrabin Yeddukklen"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Legliz"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Urugway"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Aneẓruf Utrim"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Yamen"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Zambya"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Tigzirin Åland"
+
+msgctxt "subdivision"
+msgid "Alger"
+msgstr "Lezzayer"
+
+msgctxt "subdivision"
+msgid "Annaba"
+msgstr "Ɛennaba"
+
+msgctxt "subdivision"
+msgid "Aïn Defla"
+msgstr "Ɛin Ddefla"
+
+msgctxt "subdivision"
+msgid "Aïn Témouchent"
+msgstr "Ɛin Timucent"
+
+msgctxt "subdivision"
+msgid "Biskra"
+msgstr "Bessekra"
+
+msgctxt "subdivision"
+msgid "Bordj Badji Mokhtar"
+msgstr "Burǧ Baǧi Mextar"
+
+msgctxt "subdivision"
+msgid "Bordj Bou Arréridj"
+msgstr "Burǧ Bu Ɛririǧ"
+
+msgctxt "subdivision"
+msgid "Bouira"
+msgstr "Tubiret"
+
+msgctxt "subdivision"
+msgid "Boumerdès"
+msgstr "Bumerdas"
+
+msgctxt "subdivision"
+msgid "Béchar"
+msgstr "Beccaṛ"
+
+msgctxt "subdivision"
+msgid "Béjaïa"
+msgstr "Bgayet"
+
+msgctxt "subdivision"
+msgid "Béni Abbès"
+msgstr "Bni Abbas"
+
+msgctxt "subdivision"
+msgid "Chlef"
+msgstr "Clef"
+
+msgctxt "subdivision"
+msgid "Constantine"
+msgstr "Qsemṭina"
+
+msgctxt "subdivision"
+msgid "Djanet"
+msgstr "Ǧanet"
+
+msgctxt "subdivision"
+msgid "Djelfa"
+msgstr "Ǧelfa"
+
+msgctxt "subdivision"
+msgid "El Bayadh"
+msgstr "Lbayyeḍ"
+
+msgctxt "subdivision"
+msgid "El Meghaier"
+msgstr "Lemɣeyyer"
+
+msgctxt "subdivision"
+msgid "El Meniaa"
+msgstr "Lemniɛa"
+
+msgctxt "subdivision"
+msgid "El Oued"
+msgstr "Lwed"
+
+msgctxt "subdivision"
+msgid "El Tarf"
+msgstr "Ṭṭaref"
+
+msgctxt "subdivision"
+msgid "Ghardaïa"
+msgstr "Ɣerdaya"
+
+msgctxt "subdivision"
+msgid "Guelma"
+msgstr "Galma"
+
+msgctxt "subdivision"
+msgid "In Guezzam"
+msgstr "Ɛin Gezzam"
+
+msgctxt "subdivision"
+msgid "In Salah"
+msgstr "Ɛin Saleḥ"
+
+msgctxt "subdivision"
+msgid "Khenchela"
+msgstr "Xencla"
+
+msgctxt "subdivision"
+msgid "Laghouat"
+msgstr "Leɣwaṭ"
+
+msgctxt "subdivision"
+msgid "M'sila"
+msgstr "Msila"
+
+msgctxt "subdivision"
+msgid "Mascara"
+msgstr "Mɛaskaṛ"
+
+msgctxt "subdivision"
+msgid "Mostaganem"
+msgstr "Mestɣanem"
+
+msgctxt "subdivision"
+msgid "Médéa"
+msgstr "Mdiyya"
+
+msgctxt "subdivision"
+msgid "Naama"
+msgstr "Nnɛama"
+
+msgctxt "subdivision"
+msgid "Occitanie"
+msgstr "Uksiṭanya"
+
+msgctxt "subdivision"
+msgid "Oran"
+msgstr "Wahran"
+
+msgctxt "subdivision"
+msgid "Ouargla"
+msgstr "Wergla"
+
+msgctxt "subdivision"
+msgid "Ouled Djellal"
+msgstr "Wled Ǧellal"
+
+msgctxt "subdivision"
+msgid "Oum el Bouaghi"
+msgstr "Um lebwaqi"
+
+msgctxt "subdivision"
+msgid "Relizane"
+msgstr "Ɣilizan"
+
+msgctxt "subdivision"
+msgid "Saïda"
+msgstr "Sɛida"
+
+msgctxt "subdivision"
+msgid "Sidi Bel Abbès"
+msgstr "Sidi Bel Ɛebbas"
+
+msgctxt "subdivision"
+msgid "Souk Ahras"
+msgstr "Suq Ahras"
+
+msgctxt "subdivision"
+msgid "Sétif"
+msgstr "Sṭif"
+
+msgctxt "subdivision"
+msgid "Tamanrasset"
+msgstr "Tamenɣest"
+
+msgctxt "subdivision"
+msgid "Tiaret"
+msgstr "Tyaret"
+
+msgctxt "subdivision"
+msgid "Timimoun"
+msgstr "Timimun"
+
+msgctxt "subdivision"
+msgid "Tindouf"
+msgstr "Tinduf"
+
+msgctxt "subdivision"
+msgid "Tissemsilt"
+msgstr "Tisemsilt"
+
+msgctxt "subdivision"
+msgid "Tizi Ouzou"
+msgstr "Tizi Wezzu"
+
+msgctxt "subdivision"
+msgid "Tlemcen"
+msgstr "Tlemsan"
+
+msgctxt "subdivision"
+msgid "Touggourt"
+msgstr "Tuggurt"
+
+msgctxt "subdivision"
+msgid "Tébessa"
+msgstr "Tibest"

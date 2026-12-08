@@ -4,7 +4,9 @@ import hashlib
 from functools import wraps
 
 from django.http import Http404, JsonResponse
-from django.utils.cache import get_conditional_response, patch_cache_control
+from django.conf import settings
+from django.utils.cache import get_conditional_response, patch_cache_control, patch_vary_headers
+from django.utils.translation import pgettext
 from django.views.decorators.http import require_GET
 
 from . import conf
@@ -34,6 +36,9 @@ def browser_cached(view):
             return response
         response["ETag"] = '"%s"' % hashlib.md5(response.content, usedforsecurity=False).hexdigest()
         patch_cache_control(response, public=True, max_age=seconds)
+        if settings.USE_I18N:
+            # Names are translated, so a shared cache must keep one copy per language.
+            patch_vary_headers(response, ["Accept-Language"])
         return get_conditional_response(request, etag=response["ETag"], response=response)
 
     return wrapper
@@ -47,8 +52,9 @@ def countries(request):
     continent = request.GET.get("continent", "").upper()
     if continent:
         qs = qs.filter(continent=continent) if continent in Continent.values else qs.none()
-    rows = qs.values_list("code", "name", "flag")
-    return JsonResponse({"results": [{"id": c, "name": n, "flag": f} for c, n, f in rows]})
+    rows = [{"id": c, "name": pgettext("country", n), "flag": f} for c, n, f in qs.values_list("code", "name", "flag")]
+    rows = conf.by_translated_name(rows, lambda r: r["name"], lambda r: r["id"])
+    return JsonResponse({"results": rows})
 
 
 @require_GET
@@ -58,6 +64,7 @@ def country(request, code):
     if obj is None:
         raise Http404("No such country")
     data = {f: getattr(obj, f) for f in DETAIL_FIELDS}
+    data["translated_name"] = obj.translated_name
     data["languages"] = obj.language_list
     data["neighbours"] = sorted(n.code for n in obj.neighbours.all() if not n.retired)
     data["subdivisions"] = conf.subdivisions(obj).count()
@@ -72,5 +79,8 @@ def states(request):
     if len(code) != 2 or not conf.countries().filter(code=code).exists():
         return JsonResponse({"results": []})
     qs = conf.subdivisions(code, all_levels=request.GET.get("all") == "1")
-    rows = qs.values_list("pk", "name", "code", "type")
-    return JsonResponse({"results": [{"id": i, "name": n, "code": c, "type": t} for i, n, c, t in rows]})
+    rows = [
+        {"id": i, "name": pgettext("subdivision", n), "code": c, "type": t}
+        for i, n, c, t in qs.values_list("pk", "name", "code", "type")
+    ]
+    return JsonResponse({"results": conf.by_translated_name(rows, lambda r: r["name"])})

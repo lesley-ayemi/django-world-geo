@@ -8,6 +8,7 @@ from django.contrib.auth.models import User
 from django.core import checks
 from django.core.management import call_command
 from django.db import connection
+from django.utils import translation
 
 from tests.models import Customer, Supplier
 from world_geo import loader
@@ -214,6 +215,75 @@ def test_errors_are_not_cached(client):
     response = client.get("/world-geo/countries/QQ/")
     assert response.status_code == 404
     assert not response.has_header("Cache-Control")
+
+
+# --- Translations -----------------------------------------------------------------------
+
+def test_names_follow_the_active_language():
+    de, ga = Country.objects.get(code="DE"), Subdivision.objects.get(code="US-GA")
+    with translation.override("fr"):
+        assert (str(de), de.translated_name, de.name) == ("Allemagne", "Allemagne", "Germany")
+        assert str(Subdivision.objects.get(code="DE-BY")) == "Bavière"
+    with translation.override("en"):
+        assert str(de) == "Germany"
+    # One English name, two meanings: the gettext contexts keep them apart.
+    with translation.override("ru"):
+        assert str(Country.objects.get(code="GE")) == "Грузия"
+        assert str(ga) == "Джорджия"
+
+
+def test_missing_translations_fall_back():
+    with translation.override("es-mx"):  # no es_MX catalogue: Django falls back to es
+        assert str(Country.objects.get(code="DE")) == "Alemania"
+    with translation.override("yo"):  # no Yoruba names in iso-codes: English
+        assert str(Country.objects.get(code="DE")) == "Germany"
+
+
+def test_endpoints_translate_and_sort_by_the_translated_name(client):
+    rows = client.get("/world-geo/countries/", HTTP_ACCEPT_LANGUAGE="de").json()["results"]
+    names = [r["name"] for r in rows]
+    assert "Deutschland" in names and "Germany" not in names
+    assert names.index("Deutschland") < names.index("Frankreich")
+    # Accents don't push a name to the end: "Ägypten" sorts with the As.
+    assert names.index("Ägypten") < names.index("Bahamas")
+
+    response = client.get("/world-geo/countries/DE/", HTTP_ACCEPT_LANGUAGE="fr")
+    assert response.json()["name"] == "Germany" and response.json()["translated_name"] == "Allemagne"
+    assert "Accept-Language" in response["Vary"]
+
+    states = client.get("/world-geo/states/?country=DE", HTTP_ACCEPT_LANGUAGE="fr").json()["results"]
+    assert "Bavière" in [s["name"] for s in states]
+    assert [s["name"] for s in states] == sorted((s["name"] for s in states), key=str.casefold)
+
+
+def test_etag_differs_per_language(client):
+    en = client.get("/world-geo/countries/", HTTP_ACCEPT_LANGUAGE="en")
+    fr = client.get("/world-geo/countries/", HTTP_ACCEPT_LANGUAGE="fr", HTTP_IF_NONE_MATCH=en["ETag"])
+    assert fr.status_code == 200 and fr["ETag"] != en["ETag"]
+
+
+def test_form_choices_are_translated_and_sorted(settings):
+    settings.WORLD_GEO_FIRST = ["ZA", "NG"]
+    with translation.override("fr"):
+        labels = [label for value, label in LocationForm().fields["country"].choices if value]
+        assert labels[:2] == ["Afrique du Sud", "Nigeria"]  # WORLD_GEO_FIRST, in its own order
+        labels = labels[2:]
+        assert "Allemagne" in labels
+        assert labels.index("Algérie") < labels.index("Allemagne") < labels.index("Belgique")
+
+        form = LocationForm({"country": "DE"})
+        states = [label for value, label in form.fields["state"].choices if value]
+        assert "Bavière" in states and states == sorted(states, key=str.casefold)
+        assert "Bavière" in str(form["state"])
+
+
+def test_shipped_catalogues():
+    from importlib import resources
+
+    locale = resources.files("world_geo").joinpath("locale")
+    langs = {p.name for p in locale.iterdir() if p.joinpath("LC_MESSAGES", "django.mo").is_file()}
+    assert len(langs) >= 80
+    assert {"fr", "de", "es", "ru", "ja", "ar", "zh_Hans", "pt_BR"} <= langs
 
 
 # --- Forms ------------------------------------------------------------------------------

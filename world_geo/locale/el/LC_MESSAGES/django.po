@@ -1,0 +1,1668 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "Αφγανιστάν"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "Αλβανία"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "Αλγερία"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Αμερικανική Σαμόα"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "Ανδόρρα"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "Ανγκόλα"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "Ανγκουίλα"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Ανταρκτική"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Αντίγκουα και Μπαρμπούντα"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "Αργεντινή"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "Αρμενία"
+
+msgctxt "country"
+msgid "Aruba"
+msgstr "Αρούμπα"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "Αυστραλία"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "Αυστρία"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "Αζερμπαϊτζάν"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "Μπαχάμες"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "Μπαχρέιν"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "Μπανγκλαντές"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "Μπαρμπάντος"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "Λευκορωσία"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "Βέλγιο"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "Μπελίζ"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "Μπενίν"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "Βερμούδες"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "Μπουτάν"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "Βολιβία"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Μποναίρ, Άγιος Ευστράτιος και Σάμπα"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Βοσνία και Ερζεγοβίνη"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "Μποτσουάνα"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Νήσος Μπουβέ"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "Βραζιλία"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Βρετανικό Έδαφος Ινδικού Ωκεανού"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "Μπρουνέι Νταρουσαλάμ"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "Βουλγαρία"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "Μπουρκίνα Φάσο"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "Μπουρούντι"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "Πράσινο Ακρωτήριο"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Καμπότζη"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Καμερούν"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Καναδάς"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Νησιά Κέιμαν"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Δημοκρατία Κεντρικής Αφρικής"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Τσαντ"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "Χιλή"
+
+msgctxt "country"
+msgid "China"
+msgstr "Κίνα"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Νήσοι Χριστουγέννων"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Νήσοι Κόκος (Κήλινγκ)"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "Κολομβία"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "Κομόρες"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Κονγκό"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "Κονγκό, Λαϊκή Δημοκρατία του"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Νήσοι Κουκ"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "Κόστα Ρίκα"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Κροατία"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "Κούβα"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "Κουρασάο"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "Κύπρος"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "Τσεχία"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "Ακτή Ελεφαντοστού"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "Δανία"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "Τζιμπουτί"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "Ντομίνικα"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Δομινικανή Δημοκρατία"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "Ισημερινός"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Αίγυπτος"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "Ελ Σαλβαδόρ"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Ισημερινή Γουινέα"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "Ερυθραία"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "Εσθονία"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "Εσουατίνι"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "Αιθιοπία"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Νήσοι Φώκλαντ (Μαλβίνες)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Νησιά Φερόε"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "Φίτζι"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "Φινλανδία"
+
+msgctxt "country"
+msgid "France"
+msgstr "Γαλλία"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Γαλλική Γουιάνα"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Γαλλική Πολυνησία"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "Γαλλικά Νότια Εδάφη"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "Γκαμπόν"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "Γκάμπια"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "Γεωργία"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Γερμανία"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "Γκάνα"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "Γιβραλτάρ"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Ελλάδα"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "Γροιλανδία"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "Γρενάδα"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "Γουαδελούπη"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "Γκουάμ"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "Γουατεμάλα"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "Γκέρνσεϊ"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "Γουινέα"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Γουινέα-Μπισσάου"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "Γουιάνα"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "Αϊτή"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Νήσος Χερντ και Νήσοι ΜακΝτόναλντ"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "Αγία Έδρα (το Κράτος της Πόλεως του Βατικανού)"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "Ονδούρα"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "Χονγκ Κονγκ"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Ουγγαρία"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "Ισλανδία"
+
+msgctxt "country"
+msgid "India"
+msgstr "Ινδία"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "Ινδονησία"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "Ιράκ"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "Ιρλανδία"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "Νήσος του Μαν"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "Ισραήλ"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Ιταλία"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Τζαμάικα"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Ιαπωνία"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "Τζέρσεϊ"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "Ιορδανία"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "Καζακστάν"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "Κένυα"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "Κιριμπάτι"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "Κουβέιτ"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "Κιργιζία"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "Λετονία"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Λίβανος"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "Λεσότο"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "Λιβερία"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "Λιβύη"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "Λίχτενσταϊν"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "Λιθουανία"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Λουξεμβούργο"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "Μακάο"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Μαδαγασκάρη"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "Μαλάουι"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "Μαλαισία"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Μαλδίβες"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "Μάλι"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "Μάλτα"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Νήσοι Μάρσαλ"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "Μαρτινίκα"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "Μαυριτανία"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "Μαυρίκιος"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "Μαγιότ"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Μεξικό"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "Μικρονησία, Ομόσπονδες Πολιτείες της"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "Μολδαβία"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "Μονακό"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "Μογγολία"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "Μαυροβούνιο"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "Μοντσεράτ"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Μαρόκο"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Μοζαμβίκη"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "Μιανμάρ"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "Ναμίμπια"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "Ναουρού"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "Νεπάλ"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Ολλανδία"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "Νέα Καληδονία"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "Νέα Ζηλανδία"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "Νικαράγουα"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "Νίγηρας"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "Νιγηρία"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "Νιούεϊ"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Νήσος Νόρφολκ"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "Βόρεια Μακεδονία"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Βόρειες Μαριάνες Νήσοι"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "Νορβηγία"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "Ομάν"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "Πακιστάν"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "Παλάου"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "Παλαιστίνη"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "Παναμάς"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "Παπούα Νέα Γουινέα"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "Παραγουάη"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "Περού"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Φιλιππίνες"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "Πίτκαϊρν"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "Πολωνία"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Πορτογαλία"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "Πουέρτο Ρίκο"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "Κατάρ"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "Ρουμανία"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "Ρωσική Ομοσπονδία"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "Ρουάντα"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "Ρεϋνιόν"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "Άγιος Βαρθολομαίος"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Σεντ Ελένα, Ασενσιόν και Τριστάν ντα Κούνχα"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Άγιος Χριστόφορος και Νέβις"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "Αγία Λουκία"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "Άγιος Μαρτίνος (Γαλλικό τμήμα)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Σαιν Πιερ και Μικελόν"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Άγιος Βικέντιος και Γρεναδίνες"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "Σαμόα"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "Άγιος Μαρίνος"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Σάο Τομέ και Πρίνσιπε"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Σαουδική Αραβία"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "Σενεγάλη"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "Σερβία"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "Σεϋχέλλες"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Σιέρα Λεόνε"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Σιγκαπούρη"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Άγιος Μαρτίνος (Ολλανδικό τμήμα)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "Σλοβακία"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "Σλοβενία"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Νήσοι Σολομώντα"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "Σομαλία"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Νότια Αφρική"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Νήσοι Νότια Γεωργία και Νότιες Σάντουιτς"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Νότιο Σουδάν"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Ισπανία"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "Σρι Λάνκα"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "Σουδάν"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Σουρινάμ"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "Σβάλμπαρντ και Γιαν Μαγέν"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "Σουηδία"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "Ελβετία"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "Ταϊβάν"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Τατζικιστάν"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "Τανζανία"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "Ταϊλάνδη"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "Τιμόρ-Λέστε"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "Τόγκο"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "Τοκελάου"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "Τόνγκα"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Τρινιντάντ και Τομπάγκο"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "Τυνησία"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "Τουρκμενιστάν"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Τερκς και Κάικος Νήσοι"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "Τουβαλού"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "Ουγκάντα"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "Ουκρανία"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Ηνωμένα Αραβικά Εμιράτα"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "Ηνωμένο Βασίλειο"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Ηνωμένες Πολιτείες"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Απομακρυσμένες Νησίδες των Ηνωμένων Πολιτειών"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "Ουρουγουάη"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "Ουζμπεκιστάν"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "Βανουάτου"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "Βενεζουέλα"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "Βιετνάμ"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "Παρθένοι Νήσοι, Βρετανικές"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "Παρθένοι Νήσοι, Η.Π.Α."
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Ουαλίς και Φουτούνα"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Δυτική Σαχάρα"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Υεμένη"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "Ζάμπια"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "Ζιμπάμπουε"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Νήσοι Ώλαντ"
+
+msgctxt "subdivision"
+msgid "Alabama"
+msgstr "Αλαμπάμα"
+
+msgctxt "subdivision"
+msgid "Alaska"
+msgstr "Αλάσκα"
+
+msgctxt "subdivision"
+msgid "Alberta"
+msgstr "Αλμπέρτα"
+
+msgctxt "subdivision"
+msgid "Alessandria"
+msgstr "Αλεξάνδρεια"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "Αμερικανική Σαμόα"
+
+msgctxt "subdivision"
+msgid "Ancona"
+msgstr "Ανκόνα"
+
+msgctxt "subdivision"
+msgid "Arkansas"
+msgstr "Άρκανσω"
+
+msgctxt "subdivision"
+msgid "Arta"
+msgstr "Άρτα"
+
+msgctxt "subdivision"
+msgid "Aruba"
+msgstr "Αρούμπα"
+
+msgctxt "subdivision"
+msgid "Atlántico"
+msgstr "Ατλαντικός"
+
+msgctxt "subdivision"
+msgid "Bari"
+msgstr "Μπάρι"
+
+msgctxt "subdivision"
+msgid "Belize"
+msgstr "Μπελίζ"
+
+msgctxt "subdivision"
+msgid "Berat"
+msgstr "Μπεράτ"
+
+msgctxt "subdivision"
+msgid "Bergamo"
+msgstr "Πέργαμος"
+
+msgctxt "subdivision"
+msgid "Berry Islands"
+msgstr "Νησιά Μπέρι"
+
+msgctxt "subdivision"
+msgid "Blagoevgrad"
+msgstr "Μπλαγκόεβγκραντ"
+
+msgctxt "subdivision"
+msgid "Bologna"
+msgstr "Μπολόνια"
+
+msgctxt "subdivision"
+msgid "Bretagne"
+msgstr "Βρετάνη"
+
+msgctxt "subdivision"
+msgid "Brindisi"
+msgstr "Πρίντιζι"
+
+msgctxt "subdivision"
+msgid "British Columbia"
+msgstr "Βρετανική Κολούμπια"
+
+msgctxt "subdivision"
+msgid "Burgas"
+msgstr "Μπουργκάς"
+
+msgctxt "subdivision"
+msgid "Cagliari"
+msgstr "Κάλιαρι"
+
+msgctxt "subdivision"
+msgid "Calabria"
+msgstr "Καλαβρία"
+
+msgctxt "subdivision"
+msgid "Catania"
+msgstr "Κατάνια"
+
+msgctxt "subdivision"
+msgid "Central"
+msgstr "Κεντρική"
+
+msgctxt "subdivision"
+msgid "Centre"
+msgstr "Κέντρο"
+
+msgctxt "subdivision"
+msgid "Connecticut"
+msgstr "Κονεκτικάτ"
+
+msgctxt "subdivision"
+msgid "Corse"
+msgstr "Κορσική"
+
+msgctxt "subdivision"
+msgid "Curaçao"
+msgstr "Κουρασάο"
+
+msgctxt "subdivision"
+msgid "Córdoba"
+msgstr "Κόρδοβα"
+
+msgctxt "subdivision"
+msgid "Delaware"
+msgstr "Ντελαουέρ"
+
+msgctxt "subdivision"
+msgid "Dhaka"
+msgstr "Ντάκα"
+
+msgctxt "subdivision"
+msgid "Dibër"
+msgstr "Ντίμπρα"
+
+msgctxt "subdivision"
+msgid "District of Columbia"
+msgstr "Περιφέρεια της Κολούμπια"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "Τζιμπουτί"
+
+msgctxt "subdivision"
+msgid "Durrës"
+msgstr "Δυρράχιο"
+
+msgctxt "subdivision"
+msgid "East"
+msgstr "Ανατολή"
+
+msgctxt "subdivision"
+msgid "Eastern"
+msgstr "Ανατολική"
+
+msgctxt "subdivision"
+msgid "Elbasan"
+msgstr "Ελμπασάν"
+
+msgctxt "subdivision"
+msgid "Far North"
+msgstr "Άπω Βορράς"
+
+msgctxt "subdivision"
+msgid "Federacija Bosne i Hercegovine"
+msgstr "Ομοσπονδία Βοσνίας και Ερζεγοβίνης"
+
+msgctxt "subdivision"
+msgid "Fermo"
+msgstr "Φίρμο"
+
+msgctxt "subdivision"
+msgid "Ferrara"
+msgstr "Φεράρα"
+
+msgctxt "subdivision"
+msgid "Fier"
+msgstr "Φιέρι"
+
+msgctxt "subdivision"
+msgid "Firenze"
+msgstr "Φλωρεντία"
+
+msgctxt "subdivision"
+msgid "Gabrovo"
+msgstr "Γκάμπροβο"
+
+msgctxt "subdivision"
+msgid "Genova"
+msgstr "Γένοβα"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "Γεωργία"
+
+msgctxt "subdivision"
+msgid "Gjirokastër"
+msgstr "Αργυρόκαστρο"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "Γουαδελούπη"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "Γκουάμ"
+
+msgctxt "subdivision"
+msgid "Guatemala"
+msgstr "Γουατεμάλα"
+
+msgctxt "subdivision"
+msgid "Haskovo"
+msgstr "Χάσκοβο"
+
+msgctxt "subdivision"
+msgid "Hawaii"
+msgstr "Χαβάη"
+
+msgctxt "subdivision"
+msgid "Idaho"
+msgstr "Άινταχο"
+
+msgctxt "subdivision"
+msgid "Illinois"
+msgstr "Ίλλινοϊς"
+
+msgctxt "subdivision"
+msgid "Indiana"
+msgstr "Ιντιάνα"
+
+msgctxt "subdivision"
+msgid "Iowa"
+msgstr "Αϊόβα"
+
+msgctxt "subdivision"
+msgid "Kansas"
+msgstr "Κάνσας"
+
+msgctxt "subdivision"
+msgid "Kentucky"
+msgstr "Κεντάκι"
+
+msgctxt "subdivision"
+msgid "Korçë"
+msgstr "Κορυτσά"
+
+msgctxt "subdivision"
+msgid "Kukës"
+msgstr "Κουκς"
+
+msgctxt "subdivision"
+msgid "Lezhë"
+msgstr "Λέζα"
+
+msgctxt "subdivision"
+msgid "Liguria"
+msgstr "Λιγουρία"
+
+msgctxt "subdivision"
+msgid "Livorno"
+msgstr "Λιβόρνο"
+
+msgctxt "subdivision"
+msgid "Lombardia"
+msgstr "Λομβαρδία"
+
+msgctxt "subdivision"
+msgid "Louisiana"
+msgstr "Λουϊζιάνα"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "Λουξεμβούργο"
+
+msgctxt "subdivision"
+msgid "Maine"
+msgstr "Μέιν"
+
+msgctxt "subdivision"
+msgid "Mali"
+msgstr "Μάλι"
+
+msgctxt "subdivision"
+msgid "Manitoba"
+msgstr "Μανιτόμπα"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "Μαρτινίκα"
+
+msgctxt "subdivision"
+msgid "Massachusetts"
+msgstr "Μασσαχουσέτη"
+
+msgctxt "subdivision"
+msgid "Mayotte"
+msgstr "Μαγιότ"
+
+msgctxt "subdivision"
+msgid "Michigan"
+msgstr "Μίσιγκαν"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "Νήσοι Μίντγουεϊ"
+
+msgctxt "subdivision"
+msgid "Milano"
+msgstr "Μιλάνο"
+
+msgctxt "subdivision"
+msgid "Minnesota"
+msgstr "Μινεσότα"
+
+msgctxt "subdivision"
+msgid "Mississippi"
+msgstr "Μισσισίπι"
+
+msgctxt "subdivision"
+msgid "Missouri"
+msgstr "Μιζούρι"
+
+msgctxt "subdivision"
+msgid "Modena"
+msgstr "Μοντένα"
+
+msgctxt "subdivision"
+msgid "Mon"
+msgstr "Μον"
+
+msgctxt "subdivision"
+msgid "Montana"
+msgstr "Μοντάνα"
+
+msgctxt "subdivision"
+msgid "Moore's Island"
+msgstr "Νησί του Μουρ"
+
+msgctxt "subdivision"
+msgid "Napoli"
+msgstr "Νάπολη"
+
+msgctxt "subdivision"
+msgid "Nebraska"
+msgstr "Νεμπράσκα"
+
+msgctxt "subdivision"
+msgid "Nevada"
+msgstr "Νεβάδα"
+
+msgctxt "subdivision"
+msgid "New Brunswick"
+msgstr "Νιου Μπρύνσβικ"
+
+msgctxt "subdivision"
+msgid "New Hampshire"
+msgstr "Νιου Χαμσάιρ"
+
+msgctxt "subdivision"
+msgid "New Jersey"
+msgstr "Νιου Τζέρσεϋ"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "Νέο Μεξικό"
+
+msgctxt "subdivision"
+msgid "New South Wales"
+msgstr "Νέα Νότια Ουαλία"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "Νέα Υόρκη"
+
+msgctxt "subdivision"
+msgid "Niger"
+msgstr "Νίγηρας"
+
+msgctxt "subdivision"
+msgid "North"
+msgstr "Βορράς"
+
+msgctxt "subdivision"
+msgid "North Carolina"
+msgstr "Βόρεια Καρολίνα"
+
+msgctxt "subdivision"
+msgid "North Dakota"
+msgstr "Βόρεια Ντακότα"
+
+msgctxt "subdivision"
+msgid "North-Western"
+msgstr "Βορειοδυτικά"
+
+msgctxt "subdivision"
+msgid "Northern"
+msgstr "Βόρεια"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "Βόρειες Μαριάνες Νήσοι"
+
+msgctxt "subdivision"
+msgid "Northern Territory"
+msgstr "Βόρειο Έδαφος"
+
+msgctxt "subdivision"
+msgid "Northwest Territories"
+msgstr "Βορειοδυτικά Εδάφη"
+
+msgctxt "subdivision"
+msgid "Nouvelle-Calédonie"
+msgstr "Νέα Καληδονία"
+
+msgctxt "subdivision"
+msgid "Nova Scotia"
+msgstr "Νέα Σκωτία"
+
+msgctxt "subdivision"
+msgid "Occitanie"
+msgstr "Οξιτανία"
+
+msgctxt "subdivision"
+msgid "Ohio"
+msgstr "Οχάιο"
+
+msgctxt "subdivision"
+msgid "Oklahoma"
+msgstr "Οκλαχόμα"
+
+msgctxt "subdivision"
+msgid "Ontario"
+msgstr "Οντάριο"
+
+msgctxt "subdivision"
+msgid "Oregon"
+msgstr "Όρεγκον"
+
+msgctxt "subdivision"
+msgid "Padova"
+msgstr "Πάντοβα"
+
+msgctxt "subdivision"
+msgid "Palermo"
+msgstr "Παλέρμο"
+
+msgctxt "subdivision"
+msgid "Parma"
+msgstr "Πάρμα"
+
+msgctxt "subdivision"
+msgid "Pennsylvania"
+msgstr "Πενσυλβάνια"
+
+msgctxt "subdivision"
+msgid "Perugia"
+msgstr "Περούτζια"
+
+msgctxt "subdivision"
+msgid "Pescara"
+msgstr "Πεσκάρα"
+
+msgctxt "subdivision"
+msgid "Pisa"
+msgstr "Πίζα"
+
+msgctxt "subdivision"
+msgid "Pleven"
+msgstr "Πλέβεν"
+
+msgctxt "subdivision"
+msgid "Plovdiv"
+msgstr "Φιλιππούπολη"
+
+msgctxt "subdivision"
+msgid "Polynésie française"
+msgstr "Γαλλική Πολυνησία"
+
+msgctxt "subdivision"
+msgid "Prince Edward Island"
+msgstr "Νήσος Πρίγκιπα Εδουάρδου"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "Πουέρτο Ρίκο"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "Κεμπέκ"
+
+msgctxt "subdivision"
+msgid "Rhode Island"
+msgstr "Ρόντ Άιλαντ"
+
+msgctxt "subdivision"
+msgid "Rimini"
+msgstr "Ρίμινι"
+
+msgctxt "subdivision"
+msgid "Roma"
+msgstr "Ρώμη"
+
+msgctxt "subdivision"
+msgid "Saint David"
+msgstr "Άγιος Δαβίδ"
+
+msgctxt "subdivision"
+msgid "Saint Luke"
+msgstr "Άγιος Λουκάς"
+
+msgctxt "subdivision"
+msgid "Saint Mark"
+msgstr "Άγιος Μάρκος"
+
+msgctxt "subdivision"
+msgid "Saint Patrick"
+msgstr "Άγιος Πατρίκιος"
+
+msgctxt "subdivision"
+msgid "Saint-Pierre-et-Miquelon"
+msgstr "Άγιος Πέτρος και Μικελόν"
+
+msgctxt "subdivision"
+msgid "Saskatchewan"
+msgstr "Σασκάτσουαν"
+
+msgctxt "subdivision"
+msgid "Sicilia"
+msgstr "Σικελία"
+
+msgctxt "subdivision"
+msgid "Sikkim"
+msgstr "Σίκιμ"
+
+msgctxt "subdivision"
+msgid "Siracusa"
+msgstr "Συρακούσες"
+
+msgctxt "subdivision"
+msgid "Sofia"
+msgstr "Σόφια"
+
+msgctxt "subdivision"
+msgid "South"
+msgstr "Νότος"
+
+msgctxt "subdivision"
+msgid "South Australia"
+msgstr "Νότια Αυστραλία"
+
+msgctxt "subdivision"
+msgid "South Carolina"
+msgstr "Νότια Καρολίνα"
+
+msgctxt "subdivision"
+msgid "South Dakota"
+msgstr "Νότια Ντακότα"
+
+msgctxt "subdivision"
+msgid "South Eleuthera"
+msgstr "Νότια Ελεύθερα"
+
+msgctxt "subdivision"
+msgid "Southern"
+msgstr "Σάουθερν"
+
+msgctxt "subdivision"
+msgid "Stara Zagora"
+msgstr "Στάρα Ζαγόρα"
+
+msgctxt "subdivision"
+msgid "Taranto"
+msgstr "Τάραντας"
+
+msgctxt "subdivision"
+msgid "Tasmania"
+msgstr "Τασμανία"
+
+msgctxt "subdivision"
+msgid "Tennessee"
+msgstr "Τεννεσσί"
+
+msgctxt "subdivision"
+msgid "Terres australes françaises"
+msgstr "Γαλλικά νότια εδάφη"
+
+msgctxt "subdivision"
+msgid "Texas"
+msgstr "Τέξας"
+
+msgctxt "subdivision"
+msgid "Tiranë"
+msgstr "Τίρανα"
+
+msgctxt "subdivision"
+msgid "Toledo"
+msgstr "Τολέδο"
+
+msgctxt "subdivision"
+msgid "Torino"
+msgstr "Τορίνο"
+
+msgctxt "subdivision"
+msgid "Toscana"
+msgstr "Τοσκάνη"
+
+msgctxt "subdivision"
+msgid "Trieste"
+msgstr "Τεργέστη"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "Απομακρυσμένες Νησίδες των Ηνωμένων Πολιτειών"
+
+msgctxt "subdivision"
+msgid "Upper East"
+msgstr "Άνω Ανατολή"
+
+msgctxt "subdivision"
+msgid "Upper West"
+msgstr "Άνω Δύση"
+
+msgctxt "subdivision"
+msgid "Utah"
+msgstr "Γιούτα"
+
+msgctxt "subdivision"
+msgid "Varna"
+msgstr "Βάρνα"
+
+msgctxt "subdivision"
+msgid "Veliko Tarnovo"
+msgstr "Βελίκο Τίρνοβο"
+
+msgctxt "subdivision"
+msgid "Venezia"
+msgstr "Βενετία"
+
+msgctxt "subdivision"
+msgid "Vermont"
+msgstr "Βερμόντ"
+
+msgctxt "subdivision"
+msgid "Verona"
+msgstr "Βερόνα"
+
+msgctxt "subdivision"
+msgid "Victoria"
+msgstr "Βικτωρία"
+
+msgctxt "subdivision"
+msgid "Virginia"
+msgstr "Βιρτζίνια"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "Νήσος Γουέικ"
+
+msgctxt "subdivision"
+msgid "Washington"
+msgstr "Ουάσινγκτον"
+
+msgctxt "subdivision"
+msgid "West"
+msgstr "Δύση"
+
+msgctxt "subdivision"
+msgid "West Virginia"
+msgstr "Δυτική Βιρτζίνια"
+
+msgctxt "subdivision"
+msgid "Western"
+msgstr "Δυτική"
+
+msgctxt "subdivision"
+msgid "Western Australia"
+msgstr "Δυτική Αυστραλία"
+
+msgctxt "subdivision"
+msgid "Wisconsin"
+msgstr "Ουισκόνσιν"
+
+msgctxt "subdivision"
+msgid "Wyoming"
+msgstr "Ουαϊόμινγκ"
+
+msgctxt "subdivision"
+msgid "Zaire"
+msgstr "Ζαΐρ"

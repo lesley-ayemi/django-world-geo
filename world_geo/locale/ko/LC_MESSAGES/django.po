@@ -1,0 +1,1324 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "아프가니스탄"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "알바니아"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "알제리"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "아메리칸사모아"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "안도라"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "앙골라"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "앵귈라"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "남극"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "앤티가 바부다"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "아르헨티나"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "아르메니아"
+
+msgctxt "country"
+msgid "Aruba"
+msgstr "아루바"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "오스트레일리아"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "오스트리아"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "아제르바이잔"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "바하마"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "바레인"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "방글라데시"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "바베이도스"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "벨라루스"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "벨기에"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "벨리즈"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "베냉"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "버뮤다"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "부탄"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "볼리비아"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "보네르, 신트외스타티위스, 사바 섬"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "보스니아 헤르체고비나"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "보츠와나"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "부베 섬"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "브라질"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "영국령 인도양 지역"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "브루나이 다루살람"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "불가리아"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "부르키나파소"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "부룬디"
+
+msgctxt "country"
+msgid "Cabo Verde"
+msgstr "카보베르데"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "캄보디아"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "카메룬"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "캐나다"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "케이맨 제도"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "중앙아프리카 공화국"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "차드"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "칠레"
+
+msgctxt "country"
+msgid "China"
+msgstr "중국"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "크리스마스 섬"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "코코스 제도"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "콜롬비아"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "코모로"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "콩고"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "콩고 민주 공화국"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "쿡 제도"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "코스타리카"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "크로아티아"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "쿠바"
+
+msgctxt "country"
+msgid "Curaçao"
+msgstr "퀴라소"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "키프로스"
+
+msgctxt "country"
+msgid "Czechia"
+msgstr "체코"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "코트디부아르"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "덴마크"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "지부티"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "도미니카 연방"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "도미니카 공화국"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "에콰도르"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "이집트"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "엘살바도르"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "적도 기니"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "에리트레아"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "에스토니아"
+
+msgctxt "country"
+msgid "Eswatini"
+msgstr "에스와티니"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "에티오피아"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "포클랜드 제도 (말비나스)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "페로 제도"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "피지"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "핀란드"
+
+msgctxt "country"
+msgid "France"
+msgstr "프랑스"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "프랑스령 기아나"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "프랑스령 폴리네시아"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "프랑스령 남 자치구역"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "가봉"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "감비아"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "조지아"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "독일"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "가나"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "지브롤터"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "그리스"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "그린란드"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "그레나다"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "과들루프"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "괌"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "과테말라"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "건지 섬"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "기니"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "기니비사우"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "가이아나"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "아이티"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "허드 맥도널드 제도"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "바티칸 시티 (Holy See)"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "온두라스"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "홍콩"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "헝가리"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "아이슬란드"
+
+msgctxt "country"
+msgid "India"
+msgstr "인도"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "인도네시아"
+
+msgctxt "country"
+msgid "Iran"
+msgstr "이란"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "이라크"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "아일랜드"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "맨 섬"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "이스라엘"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "이탈리아"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "자메이카"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "일본"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "저지 섬"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "요르단"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "카자흐스탄"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "케냐"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "키리바시"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "쿠웨이트"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "키르기스스탄"
+
+msgctxt "country"
+msgid "Laos"
+msgstr "라오스"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "라트비아"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "레바논"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "레소토"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "라이베리아"
+
+msgctxt "country"
+msgid "Libya"
+msgstr "리비아"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "리히텐슈타인"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "리투아니아"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "룩셈부르크"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "마카오"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "마다가스카르"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "말라위"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "말레이시아"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "몰디브"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "말리"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "몰타"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "마셜 제도"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "마르티니크"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "모리타니"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "모리셔스"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "마요트"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "멕시코"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "미크로네시아 연방"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "몰도바"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "모나코"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "몽골"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "몬테네그로"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "몬트세랫"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "모로코"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "모잠비크"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "미얀마"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "나미비아"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "나우루"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "네팔"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "네덜란드"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "누벨칼레도니"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "뉴질랜드"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "니카라과"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "니제르"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "나이지리아"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "니우에"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "노퍽 섬"
+
+msgctxt "country"
+msgid "North Korea"
+msgstr "조선민주주의인민공화국"
+
+msgctxt "country"
+msgid "North Macedonia"
+msgstr "북마케도니아"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "북마리아나 제도"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "노르웨이"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "오만"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "파키스탄"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "팔라우"
+
+msgctxt "country"
+msgid "Palestine, State of"
+msgstr "팔레스타인"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "파나마"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "파푸아뉴기니"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "파라과이"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "페루"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "필리핀"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "핏케언 제도"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "폴란드"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "포르투갈"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "푸에르토리코"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "카타르"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "루마니아"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "러시아 연방"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "르완다"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "레위니옹"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "생바르텔레미"
+
+msgctxt "country"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "세인트헬레나 어센션 트리스탄다쿠냐"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "세인트키츠 네비스"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "세인트루시아"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "생마르탱 (프랑스령)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "생피에르 미클롱"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "세인트빈센트 그레나딘"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "사모아"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "산마리노"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "상투메 프린시페"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "사우디아라비아"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "세네갈"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "세르비아"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "세이셸"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "시에라리온"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "싱가포르"
+
+msgctxt "country"
+msgid "Sint Maarten (Dutch part)"
+msgstr "신트마르턴 (네덜란드령)"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "슬로바키아"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "슬로베니아"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "솔로몬 제도"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "소말리아"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "남아프리카 공화국"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "사우스조지아 사우스샌드위치 제도"
+
+msgctxt "country"
+msgid "South Korea"
+msgstr "대한민국"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "남수단"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "스페인"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "스리랑카"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "수단"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "수리남"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "스발바르 얀마옌 제도"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "스웨덴"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "스위스"
+
+msgctxt "country"
+msgid "Syria"
+msgstr "시리아"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "타이완"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "타지키스탄"
+
+msgctxt "country"
+msgid "Tanzania"
+msgstr "탄자니아"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "태국"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "동티모르"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "토고"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "토켈라우"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "통가"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "트리니다드 토바고"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "튀니지"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "투르크메니스탄"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "터크스 케이커스 제도"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "투발루"
+
+msgctxt "country"
+msgid "Türkiye"
+msgstr "튀르키예"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "우간다"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "우크라이나"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "아랍에미리트"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "영국"
+
+msgctxt "country"
+msgid "United States"
+msgstr "미국"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "미국령 군소 제도"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "우루과이"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "우즈베키스탄"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "바누아투"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "베네수엘라"
+
+msgctxt "country"
+msgid "Vietnam"
+msgstr "베트남"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "버진 제도, 영국령"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "버진 제도, 미국령"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "왈리스 퓌튀나"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "서사하라"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "예멘"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "잠비아"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "짐바브웨"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "올란드 제도"
+
+msgctxt "subdivision"
+msgid "Alabama"
+msgstr "알라바마어"
+
+msgctxt "subdivision"
+msgid "Alaska"
+msgstr "알라스카"
+
+msgctxt "subdivision"
+msgid "American Samoa"
+msgstr "아메리칸사모아"
+
+msgctxt "subdivision"
+msgid "Aruba"
+msgstr "아루바"
+
+msgctxt "subdivision"
+msgid "Belize"
+msgstr "벨리즈"
+
+msgctxt "subdivision"
+msgid "Bolívar"
+msgstr "베네수엘라 볼리바르"
+
+msgctxt "subdivision"
+msgid "Busan-gwangyeoksi"
+msgstr "부산"
+
+msgctxt "subdivision"
+msgid "Canillo"
+msgstr "카닐료"
+
+msgctxt "subdivision"
+msgid "Chungcheongbuk-do"
+msgstr "충청북도"
+
+msgctxt "subdivision"
+msgid "Chungcheongnam-do"
+msgstr "충청남도"
+
+msgctxt "subdivision"
+msgid "Connecticut"
+msgstr "커넥티컷"
+
+msgctxt "subdivision"
+msgid "Curaçao"
+msgstr "퀴라소"
+
+msgctxt "subdivision"
+msgid "Daegu-gwangyeoksi"
+msgstr "대구"
+
+msgctxt "subdivision"
+msgid "Daejeon-gwangyeoksi"
+msgstr "대전"
+
+msgctxt "subdivision"
+msgid "Delaware"
+msgstr "델라웨어어"
+
+msgctxt "subdivision"
+msgid "Djibouti"
+msgstr "지부티"
+
+msgctxt "subdivision"
+msgid "Gangwon-teukbyeoljachido"
+msgstr "강원도"
+
+msgctxt "subdivision"
+msgid "Georgia"
+msgstr "조지아"
+
+msgctxt "subdivision"
+msgid "Gorontalo"
+msgstr "고론탈로어"
+
+msgctxt "subdivision"
+msgid "Guadeloupe"
+msgstr "과들루프"
+
+msgctxt "subdivision"
+msgid "Guam"
+msgstr "괌"
+
+msgctxt "subdivision"
+msgid "Guatemala"
+msgstr "과테말라"
+
+msgctxt "subdivision"
+msgid "Gwangju-gwangyeoksi"
+msgstr "광주"
+
+msgctxt "subdivision"
+msgid "Gyeonggi-do"
+msgstr "경기도"
+
+msgctxt "subdivision"
+msgid "Gyeongsangbuk-do"
+msgstr "경상북도"
+
+msgctxt "subdivision"
+msgid "Gyeongsangnam-do"
+msgstr "경상남도"
+
+msgctxt "subdivision"
+msgid "Hawaii"
+msgstr "하와이"
+
+msgctxt "subdivision"
+msgid "Illinois"
+msgstr "일리노이"
+
+msgctxt "subdivision"
+msgid "Incheon-gwangyeoksi"
+msgstr "인천"
+
+msgctxt "subdivision"
+msgid "Indiana"
+msgstr "인디아나"
+
+msgctxt "subdivision"
+msgid "Jeju-teukbyeoljachido"
+msgstr "제주도"
+
+msgctxt "subdivision"
+msgid "Jeollabuk-do"
+msgstr "전라북도"
+
+msgctxt "subdivision"
+msgid "Jeollanam-do"
+msgstr "전라남도"
+
+msgctxt "subdivision"
+msgid "Kaeseong"
+msgstr "개성"
+
+msgctxt "subdivision"
+msgid "Kangweonto"
+msgstr "강원도"
+
+msgctxt "subdivision"
+msgid "Kansas"
+msgstr "캔사스"
+
+msgctxt "subdivision"
+msgid "Kentucky"
+msgstr "켄터키"
+
+msgctxt "subdivision"
+msgid "Lempira"
+msgstr "온두라스 렘피라"
+
+msgctxt "subdivision"
+msgid "Louisiana"
+msgstr "루이지아나"
+
+msgctxt "subdivision"
+msgid "Luxembourg"
+msgstr "룩셈부르크"
+
+msgctxt "subdivision"
+msgid "Mali"
+msgstr "말리"
+
+msgctxt "subdivision"
+msgid "Martinique"
+msgstr "마르티니크"
+
+msgctxt "subdivision"
+msgid "Massachusetts"
+msgstr "매사츄세츠"
+
+msgctxt "subdivision"
+msgid "Mayotte"
+msgstr "마요트"
+
+msgctxt "subdivision"
+msgid "Michigan"
+msgstr "미시간"
+
+msgctxt "subdivision"
+msgid "Midway Islands"
+msgstr "미드웨이 제도"
+
+msgctxt "subdivision"
+msgid "Minnesota"
+msgstr "미네소타"
+
+msgctxt "subdivision"
+msgid "Mississippi"
+msgstr "미시시피"
+
+msgctxt "subdivision"
+msgid "Missouri"
+msgstr "미조리"
+
+msgctxt "subdivision"
+msgid "Nampho"
+msgstr "남포"
+
+msgctxt "subdivision"
+msgid "Nevada"
+msgstr "네바다"
+
+msgctxt "subdivision"
+msgid "New Hampshire"
+msgstr "뉴헴프셔"
+
+msgctxt "subdivision"
+msgid "New Jersey"
+msgstr "뉴저지"
+
+msgctxt "subdivision"
+msgid "New Mexico"
+msgstr "뉴멕시코"
+
+msgctxt "subdivision"
+msgid "New York"
+msgstr "뉴욕"
+
+msgctxt "subdivision"
+msgid "Niger"
+msgstr "니제르"
+
+msgctxt "subdivision"
+msgid "Northern Mariana Islands"
+msgstr "북마리아나 제도"
+
+msgctxt "subdivision"
+msgid "Ohio"
+msgstr "오하이오"
+
+msgctxt "subdivision"
+msgid "Oklahoma"
+msgstr "오클라호마"
+
+msgctxt "subdivision"
+msgid "Ontario"
+msgstr "온타리오"
+
+msgctxt "subdivision"
+msgid "Oregon"
+msgstr "오레곤"
+
+msgctxt "subdivision"
+msgid "Pangasinan"
+msgstr "팡가시난어"
+
+msgctxt "subdivision"
+msgid "Puerto Rico"
+msgstr "푸에르토리코"
+
+msgctxt "subdivision"
+msgid "Quebec"
+msgstr "퀘벡"
+
+msgctxt "subdivision"
+msgid "Raseon"
+msgstr "라선"
+
+msgctxt "subdivision"
+msgid "Sejong"
+msgstr "세종시"
+
+msgctxt "subdivision"
+msgid "Seoul-teukbyeolsi"
+msgstr "서울"
+
+msgctxt "subdivision"
+msgid "Shan"
+msgstr "샨어"
+
+msgctxt "subdivision"
+msgid "Sikkim"
+msgstr "시킴"
+
+msgctxt "subdivision"
+msgid "Sucre"
+msgstr "SUCRE"
+
+msgctxt "subdivision"
+msgid "Tennessee"
+msgstr "테네시"
+
+msgctxt "subdivision"
+msgid "Texas"
+msgstr "텍사스"
+
+msgctxt "subdivision"
+msgid "Ulsan-gwangyeoksi"
+msgstr "울산"
+
+msgctxt "subdivision"
+msgid "United States Minor Outlying Islands"
+msgstr "미국령 군소 제도"
+
+msgctxt "subdivision"
+msgid "Utah"
+msgstr "유타"
+
+msgctxt "subdivision"
+msgid "Vermont"
+msgstr "버몬트"
+
+msgctxt "subdivision"
+msgid "Virginia"
+msgstr "버지니아"
+
+msgctxt "subdivision"
+msgid "Wake Island"
+msgstr "웨이크 제도"
+
+msgctxt "subdivision"
+msgid "Washington"
+msgstr "워싱턴"
+
+msgctxt "subdivision"
+msgid "Zaire"
+msgstr "자이레"

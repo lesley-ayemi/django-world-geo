@@ -1,0 +1,292 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "Samoa Amerika"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "Antartika"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "Antigua dan Barbuda"
+
+msgctxt "country"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Belanda Caribbean"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia dan Herzegovina"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "Kepulauan Bouvet"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "Wilayah Lautan Hindi British"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "Kemboja"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "Kamerun"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "Kanada"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "Kepulauan Cayman"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "Republik Afrika Tengah"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "Cad"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "Kepulauan Christmas"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "Kepulauan Cocos (Keeling)"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "Kongo"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "Kepulauan Cook"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "Kroatia"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "Republik Dominican"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "Mesir"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "Guinea Khatulistiwa"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Kepulauan Falkland (Malvinas)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "Kepulauan Faroe"
+
+msgctxt "country"
+msgid "France"
+msgstr "Perancis"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "Guiana Perancis"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "Polinesia Perancis"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "Jerman"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "Yunani"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "Guinea Bissau"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "Pulau Heard dan Kepulauan McDonald"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "Hungari"
+
+msgctxt "country"
+msgid "India"
+msgstr "Hindia"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "Itali"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "Jamaika"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "Jepun"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "Lubnan"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "Luksembourg"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "Maldiv"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "Kepulauan Marshall"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "Meksiko"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "Maghribi"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "Mozambik"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "Belanda"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "Pulau Norfolk"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "Kepulauan Mariana Utara"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "Filipina"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "Feringgi"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts dan Nevis"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre dan Miquelon"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent dan Grenadines"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome dan Principe"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "Arab Saudi"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "Siera Leon"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "Singapura"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "Kepulauan Solomon"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "Afrika Selatan"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Georgia Selatan dan Kepulauan Sandwich Selatan"
+
+msgctxt "country"
+msgid "South Sudan"
+msgstr "Sudan Selatan"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "Sepanyol"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "Surinam"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "Tadjikistan"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad dan Tobago"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "Kepulauan Turks dan Caicos"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "Emiriah Arab Bersatu"
+
+msgctxt "country"
+msgid "United States"
+msgstr "Amerika Syarikat"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "Kepulauan Terpencil Kecil Amerika Syarikat"
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "Wallis dan Futuna"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "Sahara Barat"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "Yaman"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "Kepulauan Åland"

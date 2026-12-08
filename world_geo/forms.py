@@ -4,14 +4,36 @@ from django import forms
 from django.core.exceptions import ValidationError
 
 from . import conf
-from .models import Subdivision
+from .models import Country, Subdivision
 from .widgets import ChainedSelect
 
 CODE = re.compile(r"^[A-Za-z]{2}$")
 
 
 def _name(obj):
-    return obj.name
+    return obj.translated_name
+
+
+class TranslatedChoiceIterator(forms.models.ModelChoiceIterator):
+    """Options sorted by translated name, so French users see "Allemagne" under A.
+
+    Countries listed in ``WORLD_GEO_FIRST`` stay at the top, in the order given.
+    """
+
+    def __iter__(self):
+        if self.field.empty_label is not None:
+            yield ("", self.field.empty_label)
+        objs = list(self.queryset)
+        is_country = bool(objs) and isinstance(objs[0], Country)
+        code = (lambda o: o.pk) if is_country else None
+        for obj in conf.by_translated_name(objs, self.field.label_from_instance, code):
+            yield self.choice(obj)
+
+
+def _translate(field):
+    field.label_from_instance = _name
+    field.iterator = TranslatedChoiceIterator
+    field.widget.choices = field.choices
 
 
 class ChainedLocationMixin:
@@ -39,14 +61,14 @@ class ChainedLocationMixin:
         if country_name:
             field = self.fields[country_name]
             field.queryset = conf.countries()
-            field.label_from_instance = _name
+            _translate(field)
         if state_name:
             code = self._world_geo_value(country_name) if country_name else None
             field = self.fields[state_name]
             field.queryset = (
                 conf.subdivisions(code, self.world_geo_all_levels) if code else Subdivision.objects.none()
             )
-            field.label_from_instance = _name
+            _translate(field)
             if country_name:
                 old = field.widget
                 field.widget = ChainedSelect(

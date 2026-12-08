@@ -1,0 +1,928 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-world-geo (iso-codes 4.20.1)\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "country"
+msgid "Afghanistan"
+msgstr "അഫ്ഗാനിസ്താന്‍"
+
+msgctxt "country"
+msgid "Albania"
+msgstr "അല്‍ബേനിയ"
+
+msgctxt "country"
+msgid "Algeria"
+msgstr "അള്‍ജീരിയ"
+
+msgctxt "country"
+msgid "American Samoa"
+msgstr "അമേരിക്കന്‍ സമോവ"
+
+msgctxt "country"
+msgid "Andorra"
+msgstr "അന്‍ഡോറ"
+
+msgctxt "country"
+msgid "Angola"
+msgstr "അംഗോള"
+
+msgctxt "country"
+msgid "Anguilla"
+msgstr "ആംഗ്വില്ല"
+
+msgctxt "country"
+msgid "Antarctica"
+msgstr "അന്റാര്‍ട്ടിക്ക"
+
+msgctxt "country"
+msgid "Antigua and Barbuda"
+msgstr "ആന്റിഗ്വയും ബര്‍മുഡയും"
+
+msgctxt "country"
+msgid "Argentina"
+msgstr "അര്‍ജന്റീന"
+
+msgctxt "country"
+msgid "Armenia"
+msgstr "അര്‍മീനിയ"
+
+msgctxt "country"
+msgid "Aruba"
+msgstr "അറൂബ"
+
+msgctxt "country"
+msgid "Australia"
+msgstr "ഓസ്ട്രേലിയ"
+
+msgctxt "country"
+msgid "Austria"
+msgstr "ഓസ്ട്രിയ"
+
+msgctxt "country"
+msgid "Azerbaijan"
+msgstr "അസര്‍ബൈജാന്‍"
+
+msgctxt "country"
+msgid "Bahamas"
+msgstr "ബഹാമാസ്"
+
+msgctxt "country"
+msgid "Bahrain"
+msgstr "ബഹറൈന്‍"
+
+msgctxt "country"
+msgid "Bangladesh"
+msgstr "ബംഗ്ലാദേശ്"
+
+msgctxt "country"
+msgid "Barbados"
+msgstr "ബാര്‍ബഡോസ്"
+
+msgctxt "country"
+msgid "Belarus"
+msgstr "ബെലാറസ്"
+
+msgctxt "country"
+msgid "Belgium"
+msgstr "ബെല്‍ജിയം"
+
+msgctxt "country"
+msgid "Belize"
+msgstr "ബെലൈസ്"
+
+msgctxt "country"
+msgid "Benin"
+msgstr "ബെനിന്‍"
+
+msgctxt "country"
+msgid "Bermuda"
+msgstr "ബര്‍മുഡ"
+
+msgctxt "country"
+msgid "Bhutan"
+msgstr "ബൂട്ടാന്‍"
+
+msgctxt "country"
+msgid "Bolivia"
+msgstr "ബൊളീവിയ"
+
+msgctxt "country"
+msgid "Bosnia and Herzegovina"
+msgstr "ബോസ്നിയയും ഹെര്‍സഗോവിനയും"
+
+msgctxt "country"
+msgid "Botswana"
+msgstr "ബോട്സ്വാന"
+
+msgctxt "country"
+msgid "Bouvet Island"
+msgstr "ബൌവെ ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Brazil"
+msgstr "ബ്രസീല്‍"
+
+msgctxt "country"
+msgid "British Indian Ocean Territory"
+msgstr "ബ്രിട്ടീഷ് ഇന്ത്യന്‍ മഹാസമുദ്ര പ്രദേശം"
+
+msgctxt "country"
+msgid "Brunei Darussalam"
+msgstr "ബ്രൂണെയ് ദാറുസ്സലാം"
+
+msgctxt "country"
+msgid "Bulgaria"
+msgstr "ബള്‍ഗേറിയ"
+
+msgctxt "country"
+msgid "Burkina Faso"
+msgstr "ബുര്‍ക്കിന ഫാസോ"
+
+msgctxt "country"
+msgid "Burundi"
+msgstr "ബുറുണ്ടി"
+
+msgctxt "country"
+msgid "Cambodia"
+msgstr "കമ്പോഡിയ"
+
+msgctxt "country"
+msgid "Cameroon"
+msgstr "കാമറൂണ്‍"
+
+msgctxt "country"
+msgid "Canada"
+msgstr "കാനഡ"
+
+msgctxt "country"
+msgid "Cayman Islands"
+msgstr "കയ്‌മാന്‍ ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Central African Republic"
+msgstr "മദ്ധ്യ അഫ്രിക്കന്‍ റിപ്പബ്ലിക്"
+
+msgctxt "country"
+msgid "Chad"
+msgstr "ഛാഡ്"
+
+msgctxt "country"
+msgid "Chile"
+msgstr "ചിലി"
+
+msgctxt "country"
+msgid "China"
+msgstr "ചൈന"
+
+msgctxt "country"
+msgid "Christmas Island"
+msgstr "ക്രിസ്തുമസ് ദ്വീപ്"
+
+msgctxt "country"
+msgid "Cocos (Keeling) Islands"
+msgstr "കൊകോസ് (കീലിങ്ങ്) ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Colombia"
+msgstr "കൊളംബിയ"
+
+msgctxt "country"
+msgid "Comoros"
+msgstr "കൊമോറോസ്"
+
+msgctxt "country"
+msgid "Congo"
+msgstr "കോംഗോ"
+
+msgctxt "country"
+msgid "Congo, The Democratic Republic of the"
+msgstr "കോംഗോ ഡെമോക്രാറ്റിക് റിപ്പബ്ലിക്"
+
+msgctxt "country"
+msgid "Cook Islands"
+msgstr "കുക്ക് ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Costa Rica"
+msgstr "കോസ്റ്റ റിക"
+
+msgctxt "country"
+msgid "Croatia"
+msgstr "ക്രോയേഷ്യ"
+
+msgctxt "country"
+msgid "Cuba"
+msgstr "ക്യൂബ"
+
+msgctxt "country"
+msgid "Cyprus"
+msgstr "സൈപ്രസ്"
+
+msgctxt "country"
+msgid "Côte d'Ivoire"
+msgstr "കോട്ടെ ഡി ലവര്‍"
+
+msgctxt "country"
+msgid "Denmark"
+msgstr "ഡെന്മാര്‍ക്ക്"
+
+msgctxt "country"
+msgid "Djibouti"
+msgstr "ജിബൂട്ടി"
+
+msgctxt "country"
+msgid "Dominica"
+msgstr "ഡൊമിനിക"
+
+msgctxt "country"
+msgid "Dominican Republic"
+msgstr "ഡൊമിനികന്‍ റിപ്പബ്ലിക്"
+
+msgctxt "country"
+msgid "Ecuador"
+msgstr "ഇക്വഡോര്‍"
+
+msgctxt "country"
+msgid "Egypt"
+msgstr "ഈജിപ്ത്"
+
+msgctxt "country"
+msgid "El Salvador"
+msgstr "എല്‍ സാല്‍വഡോര്‍"
+
+msgctxt "country"
+msgid "Equatorial Guinea"
+msgstr "ഇക്വടോറിയല്‍ ഗിനിയ"
+
+msgctxt "country"
+msgid "Eritrea"
+msgstr "എറിട്രിയ"
+
+msgctxt "country"
+msgid "Estonia"
+msgstr "എസ്തോണിയ"
+
+msgctxt "country"
+msgid "Ethiopia"
+msgstr "എത്യോപ്യ"
+
+msgctxt "country"
+msgid "Falkland Islands (Malvinas)"
+msgstr "ഫാക്‍ലാന്‍ഡ് ദ്വീപുകള്‍ (മാള്‍വിനാസ്)"
+
+msgctxt "country"
+msgid "Faroe Islands"
+msgstr "ഫറവോ ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Fiji"
+msgstr "ഫിജി"
+
+msgctxt "country"
+msgid "Finland"
+msgstr "ഫിന്‍ലന്‍ഡ്"
+
+msgctxt "country"
+msgid "France"
+msgstr "ഫ്രാന്‍സ്"
+
+msgctxt "country"
+msgid "French Guiana"
+msgstr "ഫ്രഞ്ച് ഗയാന"
+
+msgctxt "country"
+msgid "French Polynesia"
+msgstr "ഫ്രഞ്ച് പോളിനേഷ്യ"
+
+msgctxt "country"
+msgid "French Southern Territories"
+msgstr "ഫ്രഞ്ച് തെക്കന്‍ പ്രദേശങ്ങള്‍"
+
+msgctxt "country"
+msgid "Gabon"
+msgstr "ഗാബോണ്‍"
+
+msgctxt "country"
+msgid "Gambia"
+msgstr "ഗാംബിയ"
+
+msgctxt "country"
+msgid "Georgia"
+msgstr "ജോര്‍ജിയ"
+
+msgctxt "country"
+msgid "Germany"
+msgstr "ജര്‍മനി"
+
+msgctxt "country"
+msgid "Ghana"
+msgstr "ഘാന"
+
+msgctxt "country"
+msgid "Gibraltar"
+msgstr "ജിബ്രാള്‍ട്ടര്‍"
+
+msgctxt "country"
+msgid "Greece"
+msgstr "ഗ്രീസ്"
+
+msgctxt "country"
+msgid "Greenland"
+msgstr "ഗ്രീന്‍ ലാന്‍ഡ്"
+
+msgctxt "country"
+msgid "Grenada"
+msgstr "ഗ്രനഡ"
+
+msgctxt "country"
+msgid "Guadeloupe"
+msgstr "ഗ്വാഡെലോപ്"
+
+msgctxt "country"
+msgid "Guam"
+msgstr "ഗുവാം"
+
+msgctxt "country"
+msgid "Guatemala"
+msgstr "ഗ്വാട്ടിമാല"
+
+msgctxt "country"
+msgid "Guernsey"
+msgstr "ജേണ്‍സി"
+
+msgctxt "country"
+msgid "Guinea"
+msgstr "ഗിനിയ"
+
+msgctxt "country"
+msgid "Guinea-Bissau"
+msgstr "ഗിനിയ-ബിസ്സാവു"
+
+msgctxt "country"
+msgid "Guyana"
+msgstr "ഗയാന"
+
+msgctxt "country"
+msgid "Haiti"
+msgstr "ഹൈതി"
+
+msgctxt "country"
+msgid "Heard Island and McDonald Islands"
+msgstr "ഹെര്‍ഡ് ദ്വീപും മക്ഡൊണാള്‍ഡ് ദ്വീപുകളും"
+
+msgctxt "country"
+msgid "Holy See (Vatican City State)"
+msgstr "ഹോളി സീ (വത്തിക്കാന്‍ സിറ്റി സ്റ്റേറ്റ്)"
+
+msgctxt "country"
+msgid "Honduras"
+msgstr "ഹോണ്ടുറാസ്"
+
+msgctxt "country"
+msgid "Hong Kong"
+msgstr "ഹോങ് കോങ്"
+
+msgctxt "country"
+msgid "Hungary"
+msgstr "ഹംഗറി"
+
+msgctxt "country"
+msgid "Iceland"
+msgstr "ഐസ്‌ലാന്‍ഡ്"
+
+msgctxt "country"
+msgid "India"
+msgstr "ഇന്ത്യ"
+
+msgctxt "country"
+msgid "Indonesia"
+msgstr "ഇന്തോനേഷ്യ"
+
+msgctxt "country"
+msgid "Iraq"
+msgstr "ഇറാഖ്"
+
+msgctxt "country"
+msgid "Ireland"
+msgstr "അയര്‍ലണ്ട്"
+
+msgctxt "country"
+msgid "Isle of Man"
+msgstr "ഐല്‍ ഓഫ് മാന്‍"
+
+msgctxt "country"
+msgid "Israel"
+msgstr "ഇസ്രായേല്‍"
+
+msgctxt "country"
+msgid "Italy"
+msgstr "ഇറ്റലി"
+
+msgctxt "country"
+msgid "Jamaica"
+msgstr "ജമൈക്ക"
+
+msgctxt "country"
+msgid "Japan"
+msgstr "ജപ്പാന്‍"
+
+msgctxt "country"
+msgid "Jersey"
+msgstr "ജെര്‍സി"
+
+msgctxt "country"
+msgid "Jordan"
+msgstr "ജോര്‍ഡാന്‍"
+
+msgctxt "country"
+msgid "Kazakhstan"
+msgstr "കസാഖിസ്താന്‍"
+
+msgctxt "country"
+msgid "Kenya"
+msgstr "കെനിയ"
+
+msgctxt "country"
+msgid "Kiribati"
+msgstr "കിരിബാറ്റി"
+
+msgctxt "country"
+msgid "Kuwait"
+msgstr "കുവൈത്ത്"
+
+msgctxt "country"
+msgid "Kyrgyzstan"
+msgstr "കിര്‍ഗിസ്താന്‍"
+
+msgctxt "country"
+msgid "Latvia"
+msgstr "ലാത്വിയ"
+
+msgctxt "country"
+msgid "Lebanon"
+msgstr "ലെബനോണ്‍"
+
+msgctxt "country"
+msgid "Lesotho"
+msgstr "ലെസോത്തോ"
+
+msgctxt "country"
+msgid "Liberia"
+msgstr "ലൈബീരിയ"
+
+msgctxt "country"
+msgid "Liechtenstein"
+msgstr "ലിചെസ്റ്റൈന്‍"
+
+msgctxt "country"
+msgid "Lithuania"
+msgstr "ലിത്വാനിയ"
+
+msgctxt "country"
+msgid "Luxembourg"
+msgstr "ലക്സെംബര്‍ഗ്"
+
+msgctxt "country"
+msgid "Macao"
+msgstr "മകാവോ"
+
+msgctxt "country"
+msgid "Madagascar"
+msgstr "മഡഗാസ്കര്‍"
+
+msgctxt "country"
+msgid "Malawi"
+msgstr "മലാവി"
+
+msgctxt "country"
+msgid "Malaysia"
+msgstr "മലേഷ്യ"
+
+msgctxt "country"
+msgid "Maldives"
+msgstr "മാല്‍ഡീവ്സ്"
+
+msgctxt "country"
+msgid "Mali"
+msgstr "മാലി"
+
+msgctxt "country"
+msgid "Malta"
+msgstr "മാള്‍ട്ട"
+
+msgctxt "country"
+msgid "Marshall Islands"
+msgstr "മാര്‍ഷല്‍ ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Martinique"
+msgstr "മാര്‍ട്ടിനിക്ക്"
+
+msgctxt "country"
+msgid "Mauritania"
+msgstr "മൌറിട്ടാനിയ"
+
+msgctxt "country"
+msgid "Mauritius"
+msgstr "മൌറീഷ്യസ്"
+
+msgctxt "country"
+msgid "Mayotte"
+msgstr "മയോട്ടെ"
+
+msgctxt "country"
+msgid "Mexico"
+msgstr "മെക്സികോ"
+
+msgctxt "country"
+msgid "Micronesia, Federated States of"
+msgstr "മൈക്രോനേഷ്യ, ഫെഡറേറ്റഡ് സ്റ്റേറ്റ്സ് ഓഫ്"
+
+msgctxt "country"
+msgid "Moldova"
+msgstr "മോള്‍ഡോവ"
+
+msgctxt "country"
+msgid "Monaco"
+msgstr "മൊണാക്കോ"
+
+msgctxt "country"
+msgid "Mongolia"
+msgstr "മംഗോളിയ"
+
+msgctxt "country"
+msgid "Montenegro"
+msgstr "മോണ്ടിനെഗ്രോ"
+
+msgctxt "country"
+msgid "Montserrat"
+msgstr "മോണ്ട്സെറാറ്റ്"
+
+msgctxt "country"
+msgid "Morocco"
+msgstr "മൊറോക്കോ"
+
+msgctxt "country"
+msgid "Mozambique"
+msgstr "മൊസാമ്പിക്"
+
+msgctxt "country"
+msgid "Myanmar"
+msgstr "മ്യാന്മാര്‍"
+
+msgctxt "country"
+msgid "Namibia"
+msgstr "നമീബിയ"
+
+msgctxt "country"
+msgid "Nauru"
+msgstr "നൌറു"
+
+msgctxt "country"
+msgid "Nepal"
+msgstr "നേപാള്‍"
+
+msgctxt "country"
+msgid "Netherlands"
+msgstr "നെതര്‍ലന്‍ഡ്സ്"
+
+msgctxt "country"
+msgid "New Caledonia"
+msgstr "ന്യൂ കാലിഡോമിയ"
+
+msgctxt "country"
+msgid "New Zealand"
+msgstr "ന്യൂസിലാന്‍ഡ്"
+
+msgctxt "country"
+msgid "Nicaragua"
+msgstr "നികരാഗ്വ"
+
+msgctxt "country"
+msgid "Niger"
+msgstr "നൈജര്‍"
+
+msgctxt "country"
+msgid "Nigeria"
+msgstr "നൈജീരിയ"
+
+msgctxt "country"
+msgid "Niue"
+msgstr "നിയു"
+
+msgctxt "country"
+msgid "Norfolk Island"
+msgstr "നോര്‍ഫോക് ദ്വീപ്"
+
+msgctxt "country"
+msgid "Northern Mariana Islands"
+msgstr "വടക്കന്‍ മരിയാന ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Norway"
+msgstr "നോര്‍വേ"
+
+msgctxt "country"
+msgid "Oman"
+msgstr "ഒമാന്‍"
+
+msgctxt "country"
+msgid "Pakistan"
+msgstr "പാകിസ്താന്‍"
+
+msgctxt "country"
+msgid "Palau"
+msgstr "പലാവു"
+
+msgctxt "country"
+msgid "Panama"
+msgstr "പനാമ"
+
+msgctxt "country"
+msgid "Papua New Guinea"
+msgstr "പാപുവ ന്യൂ ഗിനിയ"
+
+msgctxt "country"
+msgid "Paraguay"
+msgstr "പരാഗ്വേ"
+
+msgctxt "country"
+msgid "Peru"
+msgstr "പെറു"
+
+msgctxt "country"
+msgid "Philippines"
+msgstr "ഫിലിപ്പൈന്‍സ്"
+
+msgctxt "country"
+msgid "Pitcairn"
+msgstr "പിറ്റ്കയേണ്‍"
+
+msgctxt "country"
+msgid "Poland"
+msgstr "പോളണ്ട്"
+
+msgctxt "country"
+msgid "Portugal"
+msgstr "പോര്‍ച്ചുഗല്‍"
+
+msgctxt "country"
+msgid "Puerto Rico"
+msgstr "പ്യൂര്‍ട്ടോ റികോ"
+
+msgctxt "country"
+msgid "Qatar"
+msgstr "ഖത്തര്‍"
+
+msgctxt "country"
+msgid "Romania"
+msgstr "റൊമാനിയ"
+
+msgctxt "country"
+msgid "Russian Federation"
+msgstr "റഷ്യന്‍ ഫെഡറേഷന്‍"
+
+msgctxt "country"
+msgid "Rwanda"
+msgstr "റുവാണ്ട"
+
+msgctxt "country"
+msgid "Réunion"
+msgstr "റീയൂണിയന്‍"
+
+msgctxt "country"
+msgid "Saint Barthélemy"
+msgstr "സെയിന്റ് ബാര്‍ത്തെലേമി"
+
+msgctxt "country"
+msgid "Saint Kitts and Nevis"
+msgstr "സെയിന്റ് കിറ്റ്സും നെവിസും"
+
+msgctxt "country"
+msgid "Saint Lucia"
+msgstr "സെയിന്റ് ലുസിയ"
+
+msgctxt "country"
+msgid "Saint Martin (French part)"
+msgstr "സെയിന്റ് മാര്‍ട്ടിന്‍ (ഫ്രഞ്ച് ഭാഗം)"
+
+msgctxt "country"
+msgid "Saint Pierre and Miquelon"
+msgstr "സെയിന്റ് പിയറിയും മിക്വലെനും"
+
+msgctxt "country"
+msgid "Saint Vincent and the Grenadines"
+msgstr "സെയിന്റ് വിന്‍സന്റും ഗ്രനഡൈന്‍സും"
+
+msgctxt "country"
+msgid "Samoa"
+msgstr "സമോവ"
+
+msgctxt "country"
+msgid "San Marino"
+msgstr "സന്‍ മരിനോ"
+
+msgctxt "country"
+msgid "Sao Tome and Principe"
+msgstr "സാവോ ടോമും പ്രിന്‍സിപ്പിയും"
+
+msgctxt "country"
+msgid "Saudi Arabia"
+msgstr "സൌദി അറേബ്യ"
+
+msgctxt "country"
+msgid "Senegal"
+msgstr "സെനഗല്‍"
+
+msgctxt "country"
+msgid "Serbia"
+msgstr "സെര്‍ബിയ"
+
+msgctxt "country"
+msgid "Seychelles"
+msgstr "സെയ്ഷെല്‍സ്"
+
+msgctxt "country"
+msgid "Sierra Leone"
+msgstr "സിയേറ ലിയോണ്‍"
+
+msgctxt "country"
+msgid "Singapore"
+msgstr "സിംഗപ്പൂര്‍"
+
+msgctxt "country"
+msgid "Slovakia"
+msgstr "സ്ലോവാക്യ"
+
+msgctxt "country"
+msgid "Slovenia"
+msgstr "സ്ലോവേനിയ"
+
+msgctxt "country"
+msgid "Solomon Islands"
+msgstr "സോളമന്‍ ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Somalia"
+msgstr "സോമാലിയ"
+
+msgctxt "country"
+msgid "South Africa"
+msgstr "സൌത്ത് ആഫ്രിക്ക"
+
+msgctxt "country"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "തെക്കന്‍ ജോര്‍ജിയയും തെക്കന്‍ സാന്‍ഡ്‌വിച്ചും ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Spain"
+msgstr "സ്പെയിന്‍"
+
+msgctxt "country"
+msgid "Sri Lanka"
+msgstr "ശ്രീലങ്ക"
+
+msgctxt "country"
+msgid "Sudan"
+msgstr "സുഡാന്‍"
+
+msgctxt "country"
+msgid "Suriname"
+msgstr "സൂരിനാം"
+
+msgctxt "country"
+msgid "Svalbard and Jan Mayen"
+msgstr "സ്വാല്‍ബാര്‍ഡും യാന്‍ മായെനും"
+
+msgctxt "country"
+msgid "Sweden"
+msgstr "സ്വീഡന്‍"
+
+msgctxt "country"
+msgid "Switzerland"
+msgstr "സ്വിറ്റ്സര്‍ലാന്‍ഡ്"
+
+msgctxt "country"
+msgid "Taiwan"
+msgstr "തായ്‌വാന്‍"
+
+msgctxt "country"
+msgid "Tajikistan"
+msgstr "താജികിസ്താന്‍"
+
+msgctxt "country"
+msgid "Thailand"
+msgstr "തായ്‌ലന്‍ഡ്"
+
+msgctxt "country"
+msgid "Timor-Leste"
+msgstr "തിമൂര്‍-ലെസ്തെ"
+
+msgctxt "country"
+msgid "Togo"
+msgstr "ടോഗോ"
+
+msgctxt "country"
+msgid "Tokelau"
+msgstr "ടെകേലു"
+
+msgctxt "country"
+msgid "Tonga"
+msgstr "ടോങ്ക"
+
+msgctxt "country"
+msgid "Trinidad and Tobago"
+msgstr "ട്രിനിഡാഡും ടൊബാഗോയും"
+
+msgctxt "country"
+msgid "Tunisia"
+msgstr "ടുണീഷ്യ"
+
+msgctxt "country"
+msgid "Turkmenistan"
+msgstr "തുര്‍ക്‌മെനിസ്താന്‍"
+
+msgctxt "country"
+msgid "Turks and Caicos Islands"
+msgstr "തുര്‍ക്ക്സും കൈകോസും ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Tuvalu"
+msgstr "ടുവാലു"
+
+msgctxt "country"
+msgid "Uganda"
+msgstr "ഉഗാണ്ട"
+
+msgctxt "country"
+msgid "Ukraine"
+msgstr "ഉക്രൈന്‍"
+
+msgctxt "country"
+msgid "United Arab Emirates"
+msgstr "ഐക്യ അറബ് എമിറേറ്റുകള്‍"
+
+msgctxt "country"
+msgid "United Kingdom"
+msgstr "യുണൈറ്റഡ് കിങ്ഡം"
+
+msgctxt "country"
+msgid "United States"
+msgstr "ഐക്യനാടുകള്‍"
+
+msgctxt "country"
+msgid "United States Minor Outlying Islands"
+msgstr "യുണെറ്റഡ് സ്റ്റേറ്റ്സ് മൈനര്‍ ഔട്ട്‌ലയിങ്ങ് ദ്വീപുകള്‍"
+
+msgctxt "country"
+msgid "Uruguay"
+msgstr "ഉറുഗ്വേ"
+
+msgctxt "country"
+msgid "Uzbekistan"
+msgstr "ഉസ്ബേക്കിസ്താന്‍"
+
+msgctxt "country"
+msgid "Vanuatu"
+msgstr "വന്വാട്ടു"
+
+msgctxt "country"
+msgid "Venezuela"
+msgstr "വെനിസ്വേല"
+
+msgctxt "country"
+msgid "Virgin Islands, British"
+msgstr "വിര്‍ജിന്‍ ദ്വീപുകള്‍, ബ്രിട്ടീഷ്"
+
+msgctxt "country"
+msgid "Virgin Islands, U.S."
+msgstr "വിര്‍ജിന്‍ ദ്വീപുകള്‍, യു.എസ്."
+
+msgctxt "country"
+msgid "Wallis and Futuna"
+msgstr "വാലിസും ഫ്യൂചുനയും"
+
+msgctxt "country"
+msgid "Western Sahara"
+msgstr "പടിഞ്ഞാറന്‍ സഹാറ"
+
+msgctxt "country"
+msgid "Yemen"
+msgstr "യെമന്‍"
+
+msgctxt "country"
+msgid "Zambia"
+msgstr "സാംബിയ"
+
+msgctxt "country"
+msgid "Zimbabwe"
+msgstr "സിംബാബ്‌വേ"
+
+msgctxt "country"
+msgid "Åland Islands"
+msgstr "ലണ്ട് ദ്വീപുകള്‍"
