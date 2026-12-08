@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-08
+
 ### Added
 
 - The JSON endpoints send `Cache-Control` and `ETag` headers, so browsers and CDNs reuse responses for a day and then revalidate with a `304 Not Modified`. Change the time with the new `WORLD_GEO_CACHE_SECONDS` setting, or set it to `None` to turn the headers off.
@@ -38,6 +40,7 @@ First release.
 - A guide to moving from django-countries.
 - Support for Django 4.2, 5.2, 6.0 and 6.1 on Python 3.10 to 3.14.
 
-[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/lesley-ayemi/django-world-geo/releases/tag/v0.1.0
