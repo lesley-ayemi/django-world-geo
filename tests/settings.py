@@ -3,6 +3,12 @@ import os
 SECRET_KEY = "test"
 INSTALLED_APPS = ["django.contrib.contenttypes", "django.contrib.auth", "django.contrib.admin",
                   "django.contrib.sessions", "django.contrib.messages", "world_geo", "tests"]
+try:
+    import rest_framework  # noqa: F401  (optional: the DRF tests skip without it)
+except ImportError:
+    pass
+else:
+    INSTALLED_APPS.append("rest_framework")
 MIDDLEWARE = ["django.contrib.sessions.middleware.SessionMiddleware",
               "django.middleware.locale.LocaleMiddleware",
               "django.contrib.auth.middleware.AuthenticationMiddleware",

@@ -17,7 +17,7 @@ The sister package to [django-naija-geo](https://github.com/lesley-ayemi/django-
 | Several countries per row | `multiple=True` stores `"NG,GH,KE"` in one text column | A real many-to-many: filter, join and index it |
 | Country details | Names, codes, flag | Plus capital, continent, currency, dial code, TLD, languages, postal-code regex, population, area, neighbours |
 | Database integrity | Any two letters are accepted | Foreign keys: the database rejects unknown codes |
-| JSON for frontends | DRF field only | `/countries/`, `/countries/NG/`, `/states/?country=NG` |
+| APIs | A DRF serializer field | DRF fields for country and state, plus ready-made `/countries/` and `/states/?country=NG` endpoints |
 | Codes ISO withdraws | Vanish from the list | Kept and marked `retired`, so your records never break |
 | Translated names | Countries | Countries in 84 languages, and states and provinces where iso-codes has them |
 
@@ -134,6 +134,34 @@ WORLD_GEO_CACHE_SECONDS = None   # no caching headers; leave it to your own midd
 
 After an edit, browsers may show the old list until their copy expires.
 
+## Django REST Framework
+
+```bash
+pip install "django-world-geo[drf]"
+```
+
+```python
+from rest_framework import serializers
+from world_geo.serializer_fields import CountryField, LocationSerializerMixin, SubdivisionField
+
+class CustomerSerializer(LocationSerializerMixin, serializers.ModelSerializer):
+    country = CountryField()                                    # "NG"
+    state = SubdivisionField(required=False, allow_null=True)   # "NG-LA"
+    ships_to = CountryField(many=True)                          # ["GH", "KE"], for a CountriesField
+
+    class Meta:
+        model = Customer
+        fields = ["name", "country", "state", "ships_to"]
+```
+
+- **Codes in and out.** `CountryField` reads and writes the alpha-2 code, and `SubdivisionField` the ISO 3166-2 code. Input is case-insensitive and also accepts an object with a `code` key, so a client can send back exactly what it received. `SubdivisionField` also takes the numeric `id` from the `/states/` endpoint, so a frontend can post the value straight from the chained dropdown.
+- **Names too:** `CountryField(country_dict=True)` returns `{"code": "NG", "name": "Nigeria", "flag": "🇳🇬"}`, and `SubdivisionField(subdivision_dict=True)` returns `{"code": "NG-LA", "name": "Lagos", "type": "State"}`. Names follow the active language.
+- **Checked against the country:** `LocationSerializerMixin` rejects a state that isn't in the chosen country. On a partial update it compares against the saved record, so sending only `{"state": "US-TX"}` for a Nigerian customer still fails. Rename the fields with `world_geo_fields`, as on the form mixin.
+- **Same rules as the forms:** retired codes and countries left out by `WORLD_GEO_ONLY` are rejected with a clear message, such as `“QQ” is not a valid country code.`
+- **Browsable API:** the dropdowns list translated names and post codes.
+
+Works with DRF 3.15 and later. (DRF 3.18 needs Django 5.2 or later; on Django 4.2, pip installs an earlier DRF for you.)
+
 ## Translations
 
 Country and state names follow the active language, the same way Django's own text does. Turn on `LocaleMiddleware` and users see "Allemagne" in French, "Deutschland" in German and "ドイツ" in Japanese, in the dropdowns and the JSON endpoints alike:
@@ -242,7 +270,6 @@ To rebuild the dataset from source, follow the steps at the top of `tools/build_
 ## Roadmap
 
 - Cities, as an optional download from GeoNames
-- A Django REST Framework serializer field
 - Plugging django-naija-geo's LGAs and wards in under Nigeria's states
 
 ## Licence
