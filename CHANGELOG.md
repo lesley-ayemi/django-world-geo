@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- The JSON endpoints send `Cache-Control` and `ETag` headers, so browsers and CDNs reuse responses for a day and then revalidate with a `304 Not Modified`. Change the time with the new `WORLD_GEO_CACHE_SECONDS` setting, or set it to `None` to turn the headers off.
+
 ## [0.1.1] - 2026-12-08
 
 ### Added

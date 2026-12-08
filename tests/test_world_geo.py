@@ -176,6 +176,46 @@ def test_only_and_first_settings(client, settings):
     assert not LocationForm({"country": "FR"}).is_valid()
 
 
+# --- Caching ----------------------------------------------------------------------------
+
+@pytest.mark.parametrize("url", ["/world-geo/countries/", "/world-geo/countries/NG/", "/world-geo/states/?country=NG"])
+def test_endpoints_are_browser_cacheable(client, url):
+    response = client.get(url)
+    assert response.status_code == 200
+    assert set(response["Cache-Control"].split(", ")) == {"public", "max-age=86400"}
+    assert response["ETag"].startswith('"') and response["ETag"].endswith('"')
+
+    again = client.get(url, HTTP_IF_NONE_MATCH=response["ETag"])
+    assert again.status_code == 304
+    assert again.content == b""
+    assert again["ETag"] == response["ETag"]
+
+
+def test_etag_changes_when_the_data_does(client):
+    before = client.get("/world-geo/states/?country=NG")
+    Subdivision.objects.filter(code="NG-LA").update(name="Eko")
+    after = client.get("/world-geo/states/?country=NG", HTTP_IF_NONE_MATCH=before["ETag"])
+    assert after.status_code == 200
+    assert after["ETag"] != before["ETag"]
+    assert "Eko" in after.content.decode()
+
+
+def test_cache_seconds_setting(client, settings):
+    settings.WORLD_GEO_CACHE_SECONDS = 0
+    response = client.get("/world-geo/countries/")
+    assert "max-age=0" in response["Cache-Control"] and response.has_header("ETag")
+
+    settings.WORLD_GEO_CACHE_SECONDS = None
+    response = client.get("/world-geo/countries/")
+    assert not response.has_header("Cache-Control") and not response.has_header("ETag")
+
+
+def test_errors_are_not_cached(client):
+    response = client.get("/world-geo/countries/QQ/")
+    assert response.status_code == 404
+    assert not response.has_header("Cache-Control")
+
+
 # --- Forms ------------------------------------------------------------------------------
 
 class CustomerForm(ChainedLocationMixin, forms.ModelForm):

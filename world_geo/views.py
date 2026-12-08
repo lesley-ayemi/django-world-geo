@@ -1,6 +1,10 @@
 """JSON endpoints used by the chained dropdown widget (and usable by any frontend)."""
 
+import hashlib
+from functools import wraps
+
 from django.http import Http404, JsonResponse
+from django.utils.cache import get_conditional_response, patch_cache_control
 from django.views.decorators.http import require_GET
 
 from . import conf
@@ -13,7 +17,30 @@ DETAIL_FIELDS = [
 ]
 
 
+def browser_cached(view):
+    """Let browsers and CDNs reuse a successful response, then revalidate it cheaply.
+
+    Adds ``Cache-Control: public, max-age=<WORLD_GEO_CACHE_SECONDS>`` and an ``ETag``
+    built from the response body. Once the copy expires, the browser sends the ETag
+    back and gets an empty ``304 Not Modified`` if nothing has changed. The data only
+    changes when the loader runs or someone edits it in the admin, so a day is safe.
+    """
+
+    @wraps(view)
+    def wrapper(request, *args, **kwargs):
+        response = view(request, *args, **kwargs)
+        seconds = conf.cache_seconds()
+        if seconds is None or response.status_code != 200:
+            return response
+        response["ETag"] = '"%s"' % hashlib.md5(response.content, usedforsecurity=False).hexdigest()
+        patch_cache_control(response, public=True, max_age=seconds)
+        return get_conditional_response(request, etag=response["ETag"], response=response)
+
+    return wrapper
+
+
 @require_GET
+@browser_cached
 def countries(request):
     """``?continent=AF`` narrows the list to one continent."""
     qs = conf.countries()
@@ -25,6 +52,7 @@ def countries(request):
 
 
 @require_GET
+@browser_cached
 def country(request, code):
     obj = conf.countries().filter(code=code.upper()).prefetch_related("neighbours").first()
     if obj is None:
@@ -37,6 +65,7 @@ def country(request, code):
 
 
 @require_GET
+@browser_cached
 def states(request):
     """``?country=NG`` lists its top-level subdivisions; add ``&all=1`` for every level."""
     code = request.GET.get("country", "").upper()

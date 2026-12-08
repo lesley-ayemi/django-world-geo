@@ -122,6 +122,17 @@ WORLD_GEO_FIRST = ["NG", "GH"]              # list these first, then the rest Aâ
 | `/world-geo/states/?country=NG` | `{"results": [{"id": 3, "name": "Lagos", "code": "NG-LA", "type": "State"}, ...]}` |
 | `/world-geo/states/?country=FR&all=1` | Every level, not just the top |
 
+Responses are cacheable, because the data only changes when you refresh it or edit it in the admin. Each one carries `Cache-Control: public, max-age=86400` and an `ETag`. Browsers and CDNs reuse a response for a day, then ask whether it has changed and get an empty `304 Not Modified` if it hasn't. So switching back and forth between countries in a form doesn't hit your server again.
+
+```python
+# settings.py
+WORLD_GEO_CACHE_SECONDS = 3600   # an hour instead of a day
+WORLD_GEO_CACHE_SECONDS = 0      # always revalidate (still cheap, thanks to the ETag)
+WORLD_GEO_CACHE_SECONDS = None   # no caching headers; leave it to your own middleware
+```
+
+After an edit, browsers may show the old list until their copy expires.
+
 ## Model fields
 
 - `Country`: `code` (primary key, `"NG"`), `alpha3`, `numeric`, `name` (common name, e.g. "Taiwan"), `iso_name`, `official_name`, `slug`, `flag`, `capital`, `continent`, `tld`, `currency_code`, `currency_name`, `phone_code`, `languages`, `postal_code_format`, `postal_code_regex`, `population`, `area_km2`, `neighbours`, `retired`
