@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-world-geo"
-version = "0.2.0"
+version = "0.3.0"
 description = "Every country and ISO 3166-2 state/province for Django, as real models with dial codes, currencies and chained dropdowns."
 readme = "README.md"
 license = "MIT AND LGPL-2.1-or-later AND CC-BY-4.0"

@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-08
+
 ### Added
 
 - Translated country names in 84 languages, and state and province names where iso-codes has them. Names follow the active language in forms, the JSON endpoints and `str()`, and fall back to English.
@@ -52,7 +54,8 @@ First release.
 - A guide to moving from django-countries.
 - Support for Django 4.2, 5.2, 6.0 and 6.1 on Python 3.10 to 3.14.
 
-[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/lesley-ayemi/django-world-geo/releases/tag/v0.1.0
