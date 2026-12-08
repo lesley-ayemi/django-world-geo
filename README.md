@@ -1,5 +1,6 @@
 # django-world-geo
 
+[![Tests](https://github.com/lesley-ayemi/django-world-geo/actions/workflows/tests.yml/badge.svg)](https://github.com/lesley-ayemi/django-world-geo/actions/workflows/tests.yml)
 [![PyPI](https://img.shields.io/pypi/v/django-world-geo)](https://pypi.org/project/django-world-geo/)
 
 Every country and **ISO 3166-2 state, province and region** for Django, as real database models with dial codes, currencies and chained dropdowns that need no jQuery.
