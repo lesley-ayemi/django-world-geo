@@ -44,6 +44,12 @@ python manage.py migrate        # creates the tables and loads all the data (abo
 
 After upgrading the package, run `migrate` again, or run `python manage.py load_world_geo` to refresh the data. Both are safe to re-run.
 
+Works on SQLite, PostgreSQL and MySQL, all tested in CI. On MySQL:
+
+- Use the `utf8mb4` character set (Django's default connection charset), or the flag emoji won't fit.
+- Keep MySQL 8's default collation, `utf8mb4_0900_ai_ci`. The older `utf8mb4_unicode_ci` treats every emoji as equal, so filtering by `flag` would match every country. Filtering by `code` is fine either way.
+- MySQL can't enforce the "unique among current countries" constraints, so they aren't created there. The loader keeps those values unique anyway, and the package doesn't raise Django's `models.W036` warning about it.
+
 ## Use it in a model
 
 ```python
@@ -185,7 +191,19 @@ If a row holds a code that isn't in ISO 3166-1 (for example a custom `XK` for Ko
 pip install -e ".[test]" && pytest
 ```
 
-The tests check the counts against ISO 3166, metadata for sample countries, that the import is idempotent and retires rather than deletes, the fields, the endpoints, the settings, form validation and the admin.
+The tests use SQLite unless told otherwise. To run them against PostgreSQL or MySQL, install the driver and point them at a server; the user needs permission to create the `test_world_geo` database:
+
+```bash
+pip install "psycopg[binary]"
+DB_ENGINE=postgresql DB_USER=postgres DB_PASSWORD=secret DB_PORT=5432 pytest
+```
+
+```bash
+pip install mysqlclient
+DB_ENGINE=mysql DB_USER=root DB_PASSWORD=secret DB_PORT=3306 pytest
+```
+
+The tests check the counts against ISO 3166, metadata for sample countries, that the import is idempotent and retires rather than deletes, the fields, the endpoints, the settings, form validation, the admin, and that Django's system checks are clean on each database.
 
 To rebuild the dataset from source, follow the steps at the top of `tools/build_data.py`.
 

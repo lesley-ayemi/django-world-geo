@@ -42,3 +42,58 @@ jobs:
 
       - name: Run tests
         run: pytest -q
+
+  databases:
+    name: ${{ matrix.db }} / Django ${{ matrix.django }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        db: [PostgreSQL, MySQL]
+        django: ["4.2", "6.1"]   # the oldest and newest supported releases
+        include:
+          - { django: "4.2", python: "3.12" }
+          - { django: "6.1", python: "3.14" }
+          - { db: PostgreSQL, engine: postgresql, port: 5432, user: postgres, driver: "psycopg[binary]" }
+          - { db: MySQL, engine: mysql, port: 3306, user: root, driver: mysqlclient }
+
+    services:
+      postgres:
+        image: ${{ matrix.db == 'PostgreSQL' && 'postgres:17' || '' }}
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+      mysql:
+        image: ${{ matrix.db == 'MySQL' && 'mysql:8.4' || '' }}
+        env:
+          MYSQL_ROOT_PASSWORD: test
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd "mysqladmin ping -h 127.0.0.1 -ptest" --health-interval 5s --health-timeout 5s --health-retries 20
+
+    env:
+      DB_ENGINE: ${{ matrix.engine }}
+      DB_HOST: 127.0.0.1
+      DB_PORT: ${{ matrix.port }}
+      DB_USER: ${{ matrix.user }}
+      DB_PASSWORD: test
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+
+      - name: Install MySQL client headers
+        if: matrix.db == 'MySQL'
+        run: sudo apt-get update && sudo apt-get install -y libmysqlclient-dev pkg-config
+
+      - name: Install
+        run: pip install -e ".[test]" "Django~=${{ matrix.django }}.0" "${{ matrix.driver }}"
+
+      - name: Run tests
+        run: pytest -q

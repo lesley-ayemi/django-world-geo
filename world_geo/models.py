@@ -67,6 +67,14 @@ class Country(models.Model):
             self.slug = slugify(self.name)
         super().save(*args, **kwargs)
 
+    @classmethod
+    def check(cls, **kwargs):
+        # MySQL can't enforce the conditional unique constraints above, so Django skips them
+        # and warns (models.W036) on every run of every project using this app. The loader
+        # keeps those values unique on its own, so the warning isn't something the project
+        # can act on: drop it here rather than make every MySQL user silence it.
+        return [e for e in super().check(**kwargs) if e.id != "models.W036"]
+
     @property
     def language_list(self):
         """``["en-NG", "ha", "yo", "ig", "ff"]``"""

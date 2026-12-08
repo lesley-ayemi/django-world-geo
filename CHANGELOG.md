@@ -6,6 +6,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- The tests now run on PostgreSQL 17 and MySQL 8.4 as well as SQLite, on the oldest and newest supported Django.
+- Notes in the README on the character set and collation MySQL needs.
+
+### Fixed
+
+- Django no longer warns `models.W036` on MySQL about the conditional unique constraints on `Country`, which MySQL can't create. The loader keeps those values unique there instead.
+
 ## [0.1.0] - 2026-12-08
 
 First release.

@@ -1,9 +1,11 @@
+import io
 import json
 import re
 
 import pytest
 from django import forms
 from django.contrib.auth.models import User
+from django.core import checks
 from django.core.management import call_command
 from django.db import connection
 
@@ -70,7 +72,7 @@ def test_subdivision_names_are_clean_and_parents_link():
 # --- Loader -----------------------------------------------------------------------------
 
 def test_loader_is_idempotent():
-    call_command("load_world_geo", stdout=open("/dev/null", "w"))
+    call_command("load_world_geo", stdout=io.StringIO())
     assert Country.objects.count() == 249
     assert Subdivision.objects.count() == 5046
     assert Country.neighbours.through.objects.filter(from_country_id="NG").count() == 4
@@ -243,6 +245,18 @@ def test_admin_pages_render(client):
                 "/admin/world_geo/subdivision/", "/admin/world_geo/subdivision/?q=lagos"]:
         assert client.get(url).status_code == 200, url
     assert "Nigeria" in client.get("/admin/world_geo/country/?q=nigeria").content.decode()
+
+
+# --- Database backends ------------------------------------------------------------------
+
+def test_system_checks_are_clean_on_this_database():
+    # On MySQL, Django would otherwise warn (models.W036) about the conditional constraints.
+    assert checks.run_checks(databases=["default"]) == []
+
+
+def test_flag_emoji_round_trip():
+    # Needs a 4-byte character set on MySQL (utf8mb4).
+    assert Country.objects.filter(flag="🇳🇬").get().code == "NG"
 
 
 # --- Packaging --------------------------------------------------------------------------
