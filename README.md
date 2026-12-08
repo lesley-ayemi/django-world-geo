@@ -1,5 +1,7 @@
 # django-world-geo
 
+[![PyPI](https://img.shields.io/pypi/v/django-world-geo)](https://pypi.org/project/django-world-geo/)
+
 Every country and **ISO 3166-2 state, province and region** for Django, as real database models with dial codes, currencies and chained dropdowns that need no jQuery.
 
 The sister package to [django-naija-geo](https://github.com/lesley-ayemi/django-naija-geo), which goes down to LGAs and wards for Nigeria.
