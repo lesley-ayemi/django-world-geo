@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-08
+
 ### Added
 
 - Django REST Framework fields in `world_geo.serializer_fields`. `CountryField` (also `many=True`, for a `CountriesField`) reads and writes alpha-2 codes, and `SubdivisionField` ISO 3166-2 codes. Input is case-insensitive, and `country_dict` and `subdivision_dict` return names in the active language. `LocationSerializerMixin` rejects a state from another country, including on partial updates. Install with `pip install "django-world-geo[drf]"`.
@@ -58,7 +60,8 @@ First release.
 - A guide to moving from django-countries.
 - Support for Django 4.2, 5.2, 6.0 and 6.1 on Python 3.10 to 3.14.
 
-[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...v0.1.1
