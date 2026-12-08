@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-08
+
 ### Added
 
 - The tests now run on PostgreSQL 17 and MySQL 8.4 as well as SQLite, on the oldest and newest supported Django.
@@ -32,5 +34,6 @@ First release.
 - A guide to moving from django-countries.
 - Support for Django 4.2, 5.2, 6.0 and 6.1 on Python 3.10 to 3.14.
 
-[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/lesley-ayemi/django-world-geo/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/lesley-ayemi/django-world-geo/releases/tag/v0.1.0
